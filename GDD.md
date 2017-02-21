@@ -17,35 +17,40 @@
 - Play Flow
 
 ####2.2 Mechanics
-###### Physics
-###### Movement
+##### Physics
+##### Movement
 - Controls
 - General Movement
 - Other Movement
-###### Objects
+
+##### Objects
 - Picking Up Objects
 - Moving Objects
+
 ###### Actions
 - Switches and Buttons
 - Picking Up, Carrying and Dropping
 - Portals
+
 ###### Combat
 - Troops damage
 - Formations
 - buff /Debuff system
+
 ###### Economy
 - Cost
-Screenflow
-Screenflow Chart
-Screen Description
-Main Menu
-Options
-Etc
-Game Options
-Replaying and Saving
-Cheats and Easter Eggs(?)
-Story, Setting and Champion
-Story and Narrative
+
+###### Screenflow
+- Screenflow Chart
+- Screen Description
+- Main Menu
+- Options
+- Game Options
+- Replaying and Saving
+- Cheats and Easter Eggs(?)
+
+###3. Story, Setting and Champion
+####3.1 Story and Narrative
 Back Storyboard
 Plot Elements
 Game Progression
