@@ -17,30 +17,30 @@
 - Play Flow
 
 ####2.2 Mechanics
-##### Physics
-##### Movement
+####2.3 Physics
+####2.4 Movement
 - Controls
 - General Movement
 - Other Movement
 
-##### Objects
+####2.5 Objects
 - Picking Up Objects
 - Moving Objects
 
-###### Actions
+####2.6 Actions
 - Switches and Buttons
 - Picking Up, Carrying and Dropping
 - Portals
 
-###### Combat
+####2.7 Combat
 - Troops damage
 - Formations
 - buff /Debuff system
 
-###### Economy
+####2.8 Economy
 - Cost
 
-###### Screenflow
+####2.9 Screenflow
 - Screenflow Chart
 - Screen Description
 - Main Menu
