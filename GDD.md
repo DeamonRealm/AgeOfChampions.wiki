@@ -20,9 +20,9 @@
 - Physics
 - Movement
 
--- Controls
--- General Movement
--- Other Movement
+* Controls
+* General Movement
+* Other Movement
 
 - Objects
 Picking Up Objects
