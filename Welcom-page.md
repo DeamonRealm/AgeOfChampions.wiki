@@ -1,1 +1,10 @@
 Welcome to the Age_of_Empires_II wiki!
+
+[General analysis of the game](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/General-analysis-of-the-game)
+[GDD](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/GDD)
+[UI Document](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/UI-Document)
+[Audio Bible](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Audio-Bible)
+[Art Bible](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Art-Bible)
+[Tech Document](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Tech-Document)
+[QA Plan](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/QA-Plan)
+[Production Plan](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Production-Plan)
