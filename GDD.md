@@ -1,4 +1,4 @@
-1. ###1. Game Overview
+###1. Game Overview
 #### 1.1 Game Concept
 #### 1.2 Feature Set
 #### 1.3 Genre
@@ -17,24 +17,24 @@
 - Play Flow
 
 ####2.2 Mechanics
-- Physics
-- Movement
-> Controls
-> General Movement
+###### Physics
+###### Movement
+- Controls
+- General Movement
 - Other Movement
-- Objects
-Picking Up Objects
-Moving Objects
-Actions
-Switches and Buttons
-Picking Up, Carrying and Dropping
-Portals
-Combat
-Troops damage
-Formations
-buff /Debuff system
-Economy
-Cost
+###### Objects
+- Picking Up Objects
+- Moving Objects
+###### Actions
+- Switches and Buttons
+- Picking Up, Carrying and Dropping
+- Portals
+###### Combat
+- Troops damage
+- Formations
+- buff /Debuff system
+###### Economy
+- Cost
 Screenflow
 Screenflow Chart
 Screen Description
