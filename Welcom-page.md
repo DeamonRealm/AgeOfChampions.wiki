@@ -15,8 +15,8 @@ It can be played solo (vs IA or Campain) or multiplayer. It also has a map gener
   Art-> <a href="https://github.com/Gerard346">Gerard Gil</a> <br>
   Code-> <a href="https://github.com/ferranmartinvila">Ferran Martín</a> <br>
   QA-> <a href="https://github.com/Yulna">Joan Pareja</a><br>
-  Design-> <a href"https://github.com/Vinskky">Sebas Delgado</a><br>
-  UI-> <a href"https://github.com/PereRifa">Pere Rifa</a><br>
+  Design-> <a href="https://github.com/Vinskky">Sebas Delgado</a><br>
+  UI-> <a href="https://github.com/PereRifa">Pere Rifa</a><br>
   <br><br>
   <img src="http://cdn.akamai.steamstatic.com/steam/apps/221380/ss_f196e3b1c70038e09140f12aebcfdf0ef57915b0.600x338.jpg?t=1486591372">
 </p>
