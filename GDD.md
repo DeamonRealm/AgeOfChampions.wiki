@@ -19,9 +19,11 @@
 ####2.2 Mechanics
 - Physics
 - Movement
+
 -- Controls
 -- General Movement
 -- Other Movement
+
 - Objects
 Picking Up Objects
 Moving Objects
