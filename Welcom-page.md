@@ -7,7 +7,20 @@ It is set at the Middle Age an there are 13 civilizations, even though subsequen
 
 It can be played solo (vs IA or Campain) or multiplayer. It also has a map generator where players can create their own maps and play them.
 
-![Left welcome page](http://cdn.akamai.steamstatic.com/steam/apps/221380/ss_f196e3b1c70038e09140f12aebcfdf0ef57915b0.600x338.jpg?t=1486591372)
+
+<p align="center">
+  <b>Students involved:</b><br>
+  Lead-> <a href="https://github.com/Jergar92">Andreu Rojas</a> <br>
+  Manager-> <a href="https://github.com/morgadoCV">Arnau Morgado</a> <br>
+  Art-> <a href="https://github.com/Gerard346">Gerard Gil</a> <br>
+  Code-> <a href="https://github.com/ferranmartinvila">Ferran Martín</a> <br>
+  QA-> <a href="https://github.com/Yulna">Joan Pareja</a><br>
+  Design-> <a href"https://github.com/Vinskky">Sebas Delgado</a><br>
+  UI-> <a href"https://github.com/PereRifa">Pere Rifa</a><br>
+  <br><br>
+  <img src="http://cdn.akamai.steamstatic.com/steam/apps/221380/ss_f196e3b1c70038e09140f12aebcfdf0ef57915b0.600x338.jpg?t=1486591372">
+</p>
+
 
 ###1. [General analysis of the game](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/General-analysis-of-the-game)
 ###2. [GDD](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/GDD)
