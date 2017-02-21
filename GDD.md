@@ -1,26 +1,26 @@
 ###1. Game Overview
-####- 1.1 Game Concept
-####- 1.2 Feature Set
-####- 1.3 Genre
-####- 1.3 Target Audience
-####- 1.4 Game Flow Summary
-####- 1.5 Look and Feel
-####- 1.6 Project Scope
+#### 1.1 Game Concept
+#### 1.2 Feature Set
+#### 1.3 Genre
+#### 1.3 Target Audience
+#### 1.4 Game Flow Summary
+#### 1.5 Look and Feel
+#### 1.6 Project Scope
 - Number of locations
 - Number of NPC’s
-Gameplay and Mechanics
-Gameplay
-Game Progression
-Mission | Challenge Structure
-Objectives
-Play Flow
-Mechanics
-Physics
-Movement
-Controls
-General Movement
-Other Movement
-Objects
+###2. Gameplay and Mechanics
+#### 2.1 Gameplay
+- Game Progression
+- Mission | Challenge Structure
+- Objectives
+- Play Flow
+#### 2.2 Mechanics
+- Physics
+- Movement
+-- Controls
+-- General Movement
+-- Other Movement
+- Objects
 Picking Up Objects
 Moving Objects
 Actions
