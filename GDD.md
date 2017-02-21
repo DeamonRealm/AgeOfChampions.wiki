@@ -8,12 +8,14 @@
 #### 1.6 Project Scope
 - Number of locations
 - Number of NPC’s
+
 ###2. Gameplay and Mechanics
 ####2.1 Gameplay
 - Game Progression
 - Mission | Challenge Structure
 - Objectives
 - Play Flow
+
 ####2.2 Mechanics
 - Physics
 - Movement
