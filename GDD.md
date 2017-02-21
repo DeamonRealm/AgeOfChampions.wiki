@@ -113,23 +113,29 @@
 - Opponent AI
 - Troops AI
 - Objectives AI
-Pathfinding
-Interface
-Visual system
-HUD
-Menus
-Rendering System
-Camera
-Audio
-Music
-FX Sounds
-Game Art
-Concept Art
-Style guide
-Environment
-Tech document (link)
-QA workflow(link)
-Management(link)
+- Pathfinding
+
+###6.Interface
+- Visual system
+- HUD
+- Menus
+- Rendering System
+- Camera
+
+###7.Audio
+- Music
+- FX Sounds
+
+###8. Game Art
+- Concept Art
+- Style guide
+- Environment
+
+###9.Tech document  
+
+###10.QA workflow
+
+###11.Management
 
 
 ## [Preview](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/General-analysis-of-the-game) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/UI-Document)
