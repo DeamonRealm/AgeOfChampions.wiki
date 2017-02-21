@@ -1,4 +1,120 @@
-GDD
+Game Overview
+Game Concept
+Feature Set
+Genre
+Target Audience
+Game Flow Summary
+Look and Feel
+Project Scope
+Number of locations
+Number of NPC’s
+Gameplay and Mechanics
+Gameplay
+Game Progression
+Mission | Challenge Structure
+Objectives
+Play Flow
+Mechanics
+Physics
+Movement
+Controls
+General Movement
+Other Movement
+Objects
+Picking Up Objects
+Moving Objects
+Actions
+Switches and Buttons
+Picking Up, Carrying and Dropping
+Portals
+Combat
+Troops damage
+Formations
+buff /Debuff system
+Economy
+Cost
+Screenflow
+Screenflow Chart
+Screen Description
+Main Menu
+Options
+Etc
+Game Options
+Replaying and Saving
+Cheats and Easter Eggs(?)
+Story, Setting and Champion
+Story and Narrative
+Back Storyboard
+Plot Elements
+Game Progression
+Champion
+Backstory
+Personality
+Look
+Physical Characteristics
+Animations
+Special Abilities
+Relevance to game story
+Relationship to other characters
+Statistics
+King/Queen#1
+Backstory
+Personality
+Look
+Physical Characteristics
+Animations
+Special Abilities
+Relevance to game story
+Relationship to other characters
+Statistics
+King/Queen#2
+Backstory
+Personality
+Look
+Physical Characteristics
+Animations
+Special Abilities
+Relevance to game story
+Relationship to other characters
+Statistics
+Level Design
+Main level
+Synopsis
+Objectives
+Physical description
+Map
+Critical Paths
+Possible encounters
+Pace
+Tutorial 
+Construction
+Recollection
+Economy basics
+Troops 
+Fighting basics
+Misions
+Global Objective
+Artificial Intelligence
+Opponent AI
+Troops AI
+Objectives AI
+Pathfinding
+Interface
+Visual system
+HUD
+Menus
+Rendering System
+Camera
+Audio
+Music
+FX Sounds
+Game Art
+Concept Art
+Style guide
+Environment
+Tech document (link)
+QA workflow(link)
+Management(link)
 
 
 ## [Preview](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/General-analysis-of-the-game) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/UI-Document)
