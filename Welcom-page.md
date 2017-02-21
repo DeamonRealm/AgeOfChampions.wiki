@@ -8,3 +8,5 @@ Welcome to the Age_of_Empires_II wiki!
 ###6. [Tech Document](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Tech-Document)
 ###7. [QA Plan](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/QA-Plan)
 ###8. [Production Plan](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Production-Plan)
+
+[Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/General-analysis-of-the-game)
