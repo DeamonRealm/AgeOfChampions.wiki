@@ -1,6 +1,6 @@
-Game Overview
-Game Concept
-Feature Set
+###1. Game Overview
+##-1.1Game Concept
+##-1.2Feature Set
 Genre
 Target Audience
 Game Flow Summary
