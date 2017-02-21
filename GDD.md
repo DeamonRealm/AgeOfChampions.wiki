@@ -1,13 +1,13 @@
 ###1. Game Overview
-##-1.1Game Concept
-##-1.2Feature Set
-Genre
-Target Audience
-Game Flow Summary
-Look and Feel
-Project Scope
-Number of locations
-Number of NPC’s
+####-1.1 Game Concept
+####-1.2 Feature Set
+####-1.3 Genre
+####-1.3 Target Audience
+####-1.4 Game Flow Summary
+####-1.5 Look and Feel
+####-1.6 Project Scope
+- Number of locations
+- Number of NPC’s
 Gameplay and Mechanics
 Gameplay
 Game Progression
