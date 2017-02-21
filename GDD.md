@@ -50,61 +50,69 @@
 - Cheats and Easter Eggs(?)
 
 ###3. Story, Setting and Champion
+
 ####3.1 Story and Narrative
-Back Storyboard
-Plot Elements
-Game Progression
-Champion
-Backstory
-Personality
-Look
-Physical Characteristics
-Animations
-Special Abilities
-Relevance to game story
-Relationship to other characters
-Statistics
-King/Queen#1
-Backstory
-Personality
-Look
-Physical Characteristics
-Animations
-Special Abilities
-Relevance to game story
-Relationship to other characters
-Statistics
-King/Queen#2
-Backstory
-Personality
-Look
-Physical Characteristics
-Animations
-Special Abilities
-Relevance to game story
-Relationship to other characters
-Statistics
-Level Design
-Main level
-Synopsis
-Objectives
-Physical description
-Map
-Critical Paths
-Possible encounters
-Pace
-Tutorial 
-Construction
-Recollection
-Economy basics
-Troops 
-Fighting basics
-Misions
-Global Objective
-Artificial Intelligence
-Opponent AI
-Troops AI
-Objectives AI
+- Back Storyboard
+- Plot Elements
+- Game Progression
+
+####3.2 Champion
+- Backstory
+- Personality
+- Look
+- Physical Characteristics
+- Animations
+- Special Abilities
+- Relevance to game story
+- Relationship to other characters
+- Statistics
+
+####3.3 King/Queen#1
+- Backstory
+- Personality
+- Look
+- Physical Characteristics
+- Animations
+- Special Abilities
+- Relevance to game story
+- Relationship to other characters
+- Statistics
+
+####3.4 King/Queen#2
+- Backstory
+- Personality
+- Look
+- Physical Characteristics
+- Animations
+- Special Abilities
+- Relevance to game story
+- Relationship to other characters
+- Statistics
+
+###4. Level Design
+
+####4.1 Main level
+- Synopsis
+- Objectives
+- Physical description
+- Map
+- Critical Paths
+- Possible encounters
+
+####4.2 Pace
+- Tutorial 
+- Construction
+- Recollection
+- Economy basics
+- Troops 
+- Fighting basics
+- Misions
+- Global Objective
+
+###5. Artificial Intelligence
+- Opponent AI
+- Troops AI
+- Objectives AI
 Pathfinding
 Interface
 Visual system
