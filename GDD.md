@@ -1,4 +1,4 @@
-###1. Game Overview
+1. ###1. Game Overview
 #### 1.1 Game Concept
 #### 1.2 Feature Set
 #### 1.3 Genre
@@ -19,11 +19,9 @@
 ####2.2 Mechanics
 - Physics
 - Movement
-
-* Controls
-* General Movement
-* Other Movement
-
+> Controls
+> General Movement
+- Other Movement
 - Objects
 Picking Up Objects
 Moving Objects
