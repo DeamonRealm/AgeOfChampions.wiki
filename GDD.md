@@ -21,9 +21,12 @@
 
 ####2.5 Combat
 - Type of troops
+
 - Troops damage
 - Formations
+Square formation
 - buff /Debuff system
+atribute modifier
 - Champion
 
 ####2.6 Economy
