@@ -15,22 +15,22 @@
 - Play Flow
 
 ####2.2 Mechanics
-####2.3 Physics
-####2.4 Movement
+
+####2.3 Movement
 - Controls
 - General Movement
 - Other Movement
 
-####2.5 Objects
+####2.4 Recolection
 - Picking Up Objects
 - Moving Objects
 
-####2.6 Actions
+####2.5 Actions
 - Switches and Buttons
-- Picking Up, Carrying and Dropping
 - Portals
 
 ####2.7 Combat
+- Type of troops
 - Troops damage
 - Formations
 - buff /Debuff system
@@ -64,33 +64,33 @@
 - Misions
 - Global Objective
 
-###5. Artificial Intelligence
+###4. Artificial Intelligence
 - Opponent AI
 - Troops AI
 - Objectives AI
 - Pathfinding
 
-###6.Interface
+###5. Interface
 - Visual system
 - HUD
 - Menus
 - Rendering System
 - Camera
 
-###7.Audio
+###6. Audio
 - Music
 - FX Sounds
 
-###8. Game Art
+###7. Game Art
 - Concept Art
 - Style guide
 - Environment
 
-###9.Tech document  
+###8. Tech document  
 
-###10.QA workflow
+###9. QA workflow
 
-###11.Management
+###10. Management
 
 
 ## [Preview](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/General-analysis-of-the-game) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/UI-Document)
