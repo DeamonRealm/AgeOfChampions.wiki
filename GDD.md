@@ -6,8 +6,6 @@
 #### 1.4 Game Flow Summary
 #### 1.5 Look and Feel
 #### 1.6 Project Scope
-- Number of locations
-- Number of NPC’s
 
 ###2. Gameplay and Mechanics
 ####2.1 Gameplay
@@ -49,49 +47,9 @@
 - Replaying and Saving
 - Cheats and Easter Eggs(?)
 
-###3. Story, Setting and Champion
+###3. Level Design
 
-####3.1 Story and Narrative
-- Back Storyboard
-- Plot Elements
-- Game Progression
-
-####3.2 Champion
-- Backstory
-- Personality
-- Look
-- Physical Characteristics
-- Animations
-- Special Abilities
-- Relevance to game story
-- Relationship to other characters
-- Statistics
-
-####3.3 King/Queen#1
-- Backstory
-- Personality
-- Look
-- Physical Characteristics
-- Animations
-- Special Abilities
-- Relevance to game story
-- Relationship to other characters
-- Statistics
-
-####3.4 King/Queen#2
-- Backstory
-- Personality
-- Look
-- Physical Characteristics
-- Animations
-- Special Abilities
-- Relevance to game story
-- Relationship to other characters
-- Statistics
-
-###4. Level Design
-
-####4.1 Main level
+####3.1 Main level
 - Synopsis
 - Objectives
 - Physical description
@@ -99,10 +57,7 @@
 - Critical Paths
 - Possible encounters
 
-####4.2 Pace
-- Tutorial 
-- Construction
-- Recollection
+####3.2 Pace
 - Economy basics
 - Troops 
 - Fighting basics
