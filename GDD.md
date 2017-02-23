@@ -12,26 +12,24 @@
 ####2.3 Movement
 - Controls
 - General Movement
-- Other Movement
 
-####2.4 Recolection
+####2.4 Actions
+- Switches and Buttons
+- Portals
 - Picking Up Objects
 - Moving Objects
 
-####2.5 Actions
-- Switches and Buttons
-- Portals
-
-####2.7 Combat
+####2.5 Combat
 - Type of troops
 - Troops damage
 - Formations
 - buff /Debuff system
+- Champion
 
-####2.8 Economy
+####2.6 Economy
 - Cost
 
-####2.9 Screenflow
+####2.7 Screenflow
 - Screenflow Chart
 - Screen Description
 - Main Menu
