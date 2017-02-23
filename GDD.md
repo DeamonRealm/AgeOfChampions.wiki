@@ -1,11 +1,4 @@
 ###1. Game Overview
-#### 1.1 Game Concept
-#### 1.2 Feature Set
-#### 1.3 Genre
-#### 1.3 Target Audience
-#### 1.4 Game Flow Summary
-#### 1.5 Look and Feel
-#### 1.6 Project Scope
 
 ###2. Gameplay and Mechanics
 ####2.1 Gameplay
