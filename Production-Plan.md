@@ -36,9 +36,18 @@ The methodology that is used is Scrum and the software used is Trello.
 - Trades on market are avaliable.
 
 ### (3) Gold
-- Two weeks of beta that will be used to solve bugs and polish everything.
+- Two weeks of beta that will be used to solve bugs and polish everything. 
 
 ## Risk and Contingency List
+Tasks are proposed to be done in a wide time laps to have reaction time if there is any problem. Work calendar is just a reference that can be changed if there is any implementation or any problem.
+
+1. If any group member stops coming to meetings the other members won't asume his work. All member tasks will be adjusted and game features can be eliminated.
+
+2. If a member can't do a task in time he must inform the team leader in order to adjust the tasks calendar.
+
+3. If there is a crashing game bug any member should help and try to solve it.
+
+4. If there is a feature not working members must discuss its importance and wheter or not has to be solved for the delivery.
 
 ## Gant chartt
 
