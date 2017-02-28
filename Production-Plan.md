@@ -1,7 +1,7 @@
 # Production Plan
 
 ## Work calendar
-![](http://imgur.com/a/wLa8q)
+![](http://i.imgur.com/kmB7flu.png)
 ## Risk and Contingency List
 
 ## Gant chartt
