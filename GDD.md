@@ -39,7 +39,7 @@ In this era our player wil unlock the next things:
 
 **2) Military Buildings:** [Archery Range](http://ageofempires.wikia.com/wiki/Archery_Range_(Age_of_Empires_II)), [Stable](http://ageofempires.wikia.com/wiki/Stable_(Age_of_Empires_II)) 
 
-**3) Defensive Structure**
+**3) Defensive Structure:** [Watch Tower](http://ageofempires.wikia.com/wiki/Watch_Tower_(Age_of_Empires_II)), [Gate](http://ageofempires.wikia.com/wiki/Gate_(Age_of_Empires_II)), []()
 
 //TODO Define how many buildings units and other atributes will start the player when he joins to the game.
 
