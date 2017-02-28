@@ -6,7 +6,7 @@
 
 ###Build
 The build in which the bug was found.
-If the bug is found in between the releases of 2 builds this part sould be filled with the name of the lastest build realsed at the time.
+
 
 ###Type
 
