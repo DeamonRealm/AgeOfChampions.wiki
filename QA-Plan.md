@@ -1,6 +1,6 @@
 
 
-#**Clasification**
+#**Classification**
 
 ###Title
 
@@ -9,6 +9,7 @@ The build in which the bug was found.
 
 
 ###Type
+Which 
 
 ###Severity    
 The impact the bug has on the game.    
