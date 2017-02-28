@@ -49,6 +49,3 @@ Tasks are proposed to be done in a wide time laps to have reaction time if there
 
 4. If there is a feature not working members must discuss its importance and wheter or not has to be solved for the delivery.
 
-## Gant chartt
-
-## [Preview](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/QA-Plan)
