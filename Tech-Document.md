@@ -1,3 +1,100 @@
-Tech Document
+#Tech Document
 
-## [Preview](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Art-Bible) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/QA-Plan)
+##Code Style
+
+The code will respect all the next rules in order to generate a familiar code style for all the team members:
+
+- Defines are written in snake case and all caps. Ex: #define 
+- Enums are written in snake case and all caps. Ex: enum ENTIY_TYPE
+- Classes are written in camel case. Ex: class AnimationBlock
+- Variables are written in snake case. Ex: void rect_size
+- Functions are written in camel case. Ex: void RectSize()
+- Module files are written in camel case. Ex: FileSystem.h
+- The rest of files are written in snake case. Ex: Iso_Primitive.h
+
+All the classes respect the next structure:
+//Class UML
+
+##Branching Policy
+
+####Several bugs case:
+- If the program has several bugs that have to be solved early on branch will be created to generate a safe framework where solve the critical bugs. Later the created branch will be merged with the master branch.
+
+####Early release data case:
+- If there’s a early release data and is needed to adapt to program temporally to cover all the release contents a release branch will be created. The release branch wouldn’t be merged with the master branch later.
+
+
+##Target Hardware
+###System requirements:
+####Minimum Requirements:
+- OS: 	Window XP 32
+
+- Intel CPU: 	Pentium 4 1.3GHz
+
+- AMD CPU:	Athlon MP
+
+- Nvidia Graphics Card:	GeForce6200
+
+- AMD Graphics Card:	Radeon X1300
+
+- VRAM:		128MB
+
+- Direct X:	DirectX 9
+
+- Hard Disk Space:	1GB
+
+####Recommended Requirements:
+- OS: 	Window Vista 32 or latter
+
+- Intel CPU: 	Celeron E1200 Dual-Core 1.6Hz or better
+
+- AMD CPU:	Athlon 64 X2 Dual Core 3600+ or better
+
+- Nvidia Graphics Card:	GeForce 6600 GT or better
+
+- AMD Graphics Card:	Radeon HD 4350
+
+- VRAM:		256MB
+
+- Direct X:	DirectX 9 or later
+
+- Hard Disk Space:	2GB
+
+##Code Structure
+
+The code is structured around the App class which manages all the modules in the game loop calling their awake, pre-update, update, post-update and cleanup methods.
+
+The next UML is a schematic representation of the game structure, so the UML don’t contain all the methods and attributes of the classes, just the most important to understand the general structure. 
+
+//App UML image or Link
+
+
+##Build Delivery Method
+Builds will be delivered in Github with the name of the version and a short description of the build like the version and the new contents. 
+
+Any build contains a readme text file where all the build contents are defined. Readme structure:
+- Version of the game build
+- Contents of the previous build
+- Build new contents
+- Controls
+
+##Game Versions:
+- (17/02)Villager Sprites
+- (24/02)Map+TC (printed)
+- (03/03)Villager Moving
+- (06/03)Concept Discovery
+- (10/03)Collecting Resources+audio
+- (17/03)Building House + Basic UI
+- (24/03)Units Production
+- (31/03)Basic Formation (IA)
+- (04/03)Attack
+- (06/04)Vertical Slice.
+- (14/04)Villager complete ++ ++ Basic buildings and production
+- (21/04)Path ++ IA
+- (28/04)TC champ+buff/debuff + Enemy TC champ
+- (05/05)Minimap ++ Portals
+- (12/05)Fog of war ++ Audio
+- (15/05)Alfa
+- (19/05)Bugs 
+- (26/05)Bugs
+- (29/05)Gold
