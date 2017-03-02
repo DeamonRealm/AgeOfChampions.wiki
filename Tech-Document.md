@@ -4,14 +4,14 @@
 
 The code will respect all the next rules in order to generate a familiar code style for all the team members:
 
-- Defines are written in snake case and all caps. Ex: #define 
+- Defines are written in snake case and all caps. Ex: #define MAX_VALUE
 - Enums are written in snake case and all caps. Ex: enum ENTIY_TYPE
 - Classes are written in camel case. Ex: class AnimationBlock
 - Variables are written in snake case. Ex: void rect_size
 - Functions are written in camel case. Ex: void RectSize()
 - Module files are written in camel case. Ex: FileSystem.h
 - The rest of files are written in snake case. Ex: Iso_Primitive.h
-- ? method && preproccesor methods
+- Ternary operator can only be used in short lines. Ex: IsEnemy() ? Damage() : Health 
 
 All the classes respect the next structure:
 //Class UML
@@ -67,7 +67,7 @@ The code is structured around the App class which manages all the modules in the
 
 The next UML is a schematic representation of the game structure, so the UML don’t contain all the methods and attributes of the classes, just the most important to understand the general structure. 
 
-//App UML image or Link
+<a href="https://www.draw.io/?state=%7B%22ids%22:%5B%220B8tBPvvSHMzhV3NIYkdOVDd2UTA%22%5D,%22action%22:%22open%22,%22userId%22:%22101675839009470041017%22%7D#G0B8tBPvvSHMzhV3NIYkdOVDd2UTA">Go to UML</a> <br>
 
 
 ##Build Delivery Method
