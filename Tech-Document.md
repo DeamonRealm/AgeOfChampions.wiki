@@ -11,6 +11,7 @@ The code will respect all the next rules in order to generate a familiar code st
 - Functions are written in camel case. Ex: void RectSize()
 - Module files are written in camel case. Ex: FileSystem.h
 - The rest of files are written in snake case. Ex: Iso_Primitive.h
+- ? method && preproccesor methods
 
 All the classes respect the next structure:
 //Class UML
