@@ -68,7 +68,7 @@ The code is structured around the App class which manages all the modules in the
 
 The next UML is a schematic representation of the game structure, so the UML don’t contain all the methods and attributes of the classes, just the most important to understand the general structure. 
 
-<a href='http://www.subirimagenes.com/imagen-uml-9700589.html'><img src='http://s2.subirimagenes.com/imagen/previo/thump_9700589uml.png' alt='subir imagenes' border='0'></a>
+[UML](https://creately.com/diagram/izu1ovms1/oKw4bcZL9oZFohBJAHZbl9iO34=)
 
 ##Build Delivery Method
 Builds will be delivered in Github with the name of the version and a short description of the build like the version and the new contents. 
@@ -79,23 +79,79 @@ Any build contains a readme text file where all the build contents are defined. 
 - Build new contents
 - Controls
 
-##Game Versions:
-- (17/02)Villager Sprites
-- (24/02)Map+TC (printed)
-- (03/03)Villager Moving
-- (06/03)Concept Discovery
-- (10/03)Collecting Resources+audio
-- (17/03)Building House + Basic UI
-- (24/03)Units Production
-- (31/03)Basic Formation (IA)
-- (04/03)Attack
-- (06/04)Vertical Slice.
-- (14/04)Villager complete ++ ++ Basic buildings and production
-- (21/04)Path ++ IA
-- (28/04)TC champ+buff/debuff + Enemy TC champ
-- (05/05)Minimap ++ Portals
-- (12/05)Fog of war ++ Audio
-- (15/05)Alfa
-- (19/05)Bugs 
-- (26/05)Bugs
-- (29/05)Gold
+##Game Versions
+
+###Vertical Slice:
+- Updates
+
+        - All basic units sprites
+
+        - Module Animation
+
+        - Town Center Printed
+
+        - Villager moving (arrow keys)
+
+        - Console
+
+        - Principal Menu UI
+
+- Release Date `06/03/2017`
+
+ 
+ 
+### Alpha:
+- Updates
+
+        - Resources Recollection
+
+        - Building
+
+        - Basic Units Factory
+
+        - Units Selection
+
+        - UI selected units icons
+
+        - Pathfinding 
+
+        - Military Formations
+
+        - Fight System
+
+        - Villager Audios
+
+- Release Date `06/04/2017`
+
+
+### Beta:
+- Updates
+
+        - Enemy AI
+
+        - Champions
+
+        - Fog of War
+
+        - Portals
+
+        - All Audio implemented
+
+        - Minimap 
+
+        - Buffs/Debuffs system
+
+        - Market
+
+
+- Release Date `15/05/2017`
+
+
+### Gold:
+- Updates
+
+        - All detected bugs fixed
+
+        - General polishing
+
+- Release Date `15/05/2017`
