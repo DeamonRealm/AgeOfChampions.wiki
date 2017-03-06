@@ -194,4 +194,4 @@ Information displayed:
 
 ![](http://i.imgur.com/AUZwhtL.png)
 
-## [Preview](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/General-analysis-of-the-game) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Audio-Bible)
+## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/General-analysis-of-the-game) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Audio-Bible)
