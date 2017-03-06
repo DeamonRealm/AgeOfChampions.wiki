@@ -307,7 +307,7 @@ The Crossbowman is an archer unit in Age of Empires II that can be trained at th
   * **Unit Info:**
     * **Type:** Archer
     * **Civilitzation:** All civilizations
-    * **Age:** Feudal Age
+    * **Age:** Castle Age
     * **Trained At:** Archery Range
     * **Training Time:** 27s
   * **Training Cost:** 
