@@ -4,6 +4,8 @@
 
 * [GDD](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/GDD)
 
+  * [Toops](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Troops)
+
 * [UI Document](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/UI-Document)
 
 * [Audio Bible](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Audio-Bible)
