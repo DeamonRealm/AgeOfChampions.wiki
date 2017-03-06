@@ -202,6 +202,65 @@ The Spearman is an infantry unit in Age of Empires II that can be trained at the
     * **Upgrade Cost:** 210 Food, 90 Gold
     * **Upgrade Time:** 45s 
 
+* **Pikeman:**
+
+ ![](http://vignette1.wikia.nocookie.net/ageofempires/images/d/d8/PikemanIcon.jpg/revision/latest?cb=20151202191259)
+
+The Pikeman is an infantry unit in Age of Empires II that can be trained at the Barracks once the Castle Age is reached. They are an excellent cavalry-counter. They are weak against anything outside the cavalry section, but make up for it by being one of the cheapest military unit in the game.
+
+  * **Unit Info:**
+    * **Type:** Infantry
+    * **Civilitzation:** All civilizations
+    * **Age:** Castle Age
+    * **Trained At:** Barracks
+    * **Training Time:** 22s
+  * **Training Cost:** 
+    * **Wood:** 25
+    * **Food:** 35
+  * **Stats:** 
+    * **Hit Points:** 55
+    * **Attack:** 4 melee
+    * **Attack Bonuses:** +25 vs War Elephant | +22 vs Cavalry | +16 vs Camel | +1 vs Eagle Warrior |+1 vs Standard Building
+    * **Rate Of Fire:** 3.05
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 0
+    * **Armor Classes:** Infantry Spearman
+    * **Speed:** 1
+    * **Line Of Sight:** 4
+  * **Unit Evolution:**
+    * **Upgrade From:** Spearman
+    * **Upgrades to:** Halbedier
+    * **Upgrade Cost:** 300 Food, 600 Gold
+    * **Upgrade Time:** 50s
+
+* **Halberdier:**
+
+ ![](http://vignette4.wikia.nocookie.net/ageofempires/images/4/46/HalberdierIcon.jpg/revision/latest?cb=20151202191953)
+
+The Halberdier is an infantry unit in Age of Empires II: The Conquerors that can be trained at the Barracks once the Imperial Age is reached. The Halberdier has a huge attack bonus against cavalry, particularly War Elephants. They are weak against almost anything outside the cavalry section, but make up for it by being one of the cheapest military unit in the game.
+
+  * **Unit Info:**
+    * **Type:** Infantry
+    * **Civilitzation:** All civilizations
+    * **Age:** Imperial Age
+    * **Trained At:** Barracks
+    * **Training Time:** 22s
+  * **Training Cost:** 
+    * **Wood:** 25
+    * **Food:** 35
+  * **Stats:** 
+    * **Hit Points:** 60
+    * **Attack:** 6 melee
+    * **Attack Bonuses:** +32 vs Cavalry | +28 vs War Elephant | +17 vs Camel | +1 vs Eagle Warrior | +1 vs Standard Building
+    * **Rate Of Fire:** 3.05
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 0
+    * **Armor Classes:** Infantry Spearman
+    * **Speed:** 1
+    * **Line Of Sight:** 4
+  * **Unit Evolution:**
+    * **Upgrade From:** Pikeman
+   
 
 ***
 
