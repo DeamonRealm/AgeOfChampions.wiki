@@ -51,35 +51,156 @@ Is a civilian unit in Age of Empires II that can be trained at the Town Center. 
 
 
 ***
+* **Barracks Units**
 
-* **Militia:**
+ * **Militia:**
 
-![](http://vignette1.wikia.nocookie.net/ageofempires/images/f/fb/MilitiaIcon.jpg/revision/latest?cb=20151202184737)
+ ![](http://vignette1.wikia.nocookie.net/ageofempires/images/f/fb/MilitiaIcon.jpg/revision/latest?cb=20151202184737)
 
 The Militia is an infantry unit in Age of Empires II that can be trained at the Barracks. It is the first trainable military unit and the only one available in the Dark Age. The Militia is ineffective after the Dark Age.
 
- * **Unit Info:**
-   * **Type:** Infantry
-   * **Civilitzation:** All civilizations
-   * **Age:** Dark Age
-   * **Trained At:** Barracks
-   * **Training Time:** 21s
- * **Training Cost:** 
-   * **Food:** 60
-   * **Gold:** 20
- * **Stats:** 
-   * **Hit Points:** 40
-   * **Attack:** 4 melee
-   * **Rate Of Fire:** 2.03
-   * **Mele Armor:** 0
-   * **Range:** 0
-   * **Pierce Armor:** 1
-   * **Speed:** 0.9
-   * **Line Of Sight:** 4
- * **Unit Evolution:** 
-   * **Upgrades to:** Man-at-Arms
-   * **Upgrade Cost:** 100 Food, 45 Gold
-   * **Upgrade Time:** 40s 
+  * **Unit Info:**
+    * **Type:** Infantry
+    * **Civilitzation:** All civilizations
+    * **Age:** Dark Age
+    * **Trained At:** Barracks
+    * **Training Time:** 21s
+  * **Training Cost:** 
+    * **Food:** 60
+    * **Gold:** 20
+  * **Stats:** 
+    * **Hit Points:** 40
+    * **Attack:** 4 melee
+    * **Rate Of Fire:** 2.03
+    * **Mele Armor:** 0
+    * **Range:** 0
+    * **Pierce Armor:** 1
+    * **Speed:** 0.9
+    * **Line Of Sight:** 4
+  * **Unit Evolution:** 
+    * **Upgrades to:** Man-at-Arms
+    * **Upgrade Cost:** 100 Food, 45 Gold
+    * **Upgrade Time:** 40s 
+
+* **Man-at-arms:**
+
+ ![](http://vignette4.wikia.nocookie.net/ageofempires/images/7/7c/ManAtArmsIcon.jpg/revision/latest?cb=20151202184742)
+
+The Man-at-Arms is an infantry unit in Age of Empires II that can be trained at the Barracks once the Feudal Age is reached. They hold a strong advantage against most units in the Feudal Age, making them an effective unit at disrupting an opponent's economy.
+
+  * **Unit Info:**
+    * **Type:** Infantry
+    * **Civilitzation:** All civilizations
+    * **Age:** Feudal Age
+    * **Trained At:** Barracks
+    * **Training Time:** 21s
+  * **Training Cost:** 
+    * **Food:** 60
+    * **Gold:** 20
+  * **Stats:** 
+    * **Hit Points:** 45
+    * **Attack:** 6 melee
+    * **Attack Bonuses:** +2 vs Eagle Warrior | +2 vs Standard Building
+    * **Rate Of Fire:** 2.03
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 1
+    * **Armor Classes:** Infantry
+    * **Speed:** 0.9
+    * **Line Of Sight:** 4
+  * **Unit Evolution:** 
+    * **Upgrades from:** Militia
+    * **Upgrades to:** Long Swordman
+    * **Upgrade Cost:** 200 Food, 65 Gold
+    * **Upgrade Time:** 40s 
+
+* **Long Swordman:**
+
+ ![](http://vignette3.wikia.nocookie.net/ageofempires/images/7/71/LongswordsManIcon.jpg/revision/latest?cb=20151202185246)
+
+The Long Swordsman is an infantry unit in Age of Empires II that can be trained at the Barracks once the Castle Age is reached.
+
+  * **Unit Info:**
+    * **Type:** Infantry
+    * **Civilitzation:** All civilizations
+    * **Age:** Castle Age
+    * **Trained At:** Barracks
+    * **Training Time:** 21s
+  * **Training Cost:** 
+    * **Food:** 60
+    * **Gold:** 20
+  * **Stats:** 
+    * **Hit Points:** 60
+    * **Attack:** 9 melee
+    * **Attack Bonuses:** +6 vs Eagle Warrior | +3 vs Standard Building
+    * **Rate Of Fire:** 2.03
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 1
+    * **Armor Classes:** Infantry
+    * **Speed:** 0.9
+    * **Line Of Sight:** 4
+  * **Unit Evolution:** 
+    * **Upgrades from:** Man-at-Arms
+    * **Upgrades to:** Two-Handed Swordman
+    * **Upgrade Cost:** 300 Food, 100 Gold
+    * **Upgrade Time:** 75s
+
+* **Champion:**
+
+ ![](http://vignette3.wikia.nocookie.net/ageofempires/images/7/71/LongswordsManIcon.jpg/revision/latest?cb=20151202185246)
+
+The Champion is an infantry unit in Age of Empires II that can be trained at the Barracks once the Imperial Age is reached. It is the final tier in the Militia line.
+
+  * **Unit Info:**
+    * **Type:** Infantry
+    * **Civilitzation:** All civilizations
+    * **Age:** Imperial Age
+    * **Trained At:** Barracks
+    * **Training Time:** 21s
+  * **Training Cost:** 
+    * **Food:** 60
+    * **Gold:** 20
+  * **Stats:** 
+    * **Hit Points:** 70
+    * **Attack:** 13 melee
+    * **Attack Bonuses:** +8 vs Eagle Warrior | +4 vs Standard Building
+    * **Rate Of Fire:** 2.03
+    * **Mele Armor:** 1
+    * **Pierce Armor:** 1
+    * **Armor Classes:** Infantry
+    * **Speed:** 0.9
+    * **Line Of Sight:** 5
+  * **Unit Evolution:** 
+    * **Upgrades from:** Two-Handed Swordman
+   
+* **Spearman:**
+
+ ![](http://vignette1.wikia.nocookie.net/ageofempires/images/4/45/SpearmanIcon.jpg/revision/latest?cb=20151202191252)
+
+The Spearman is an infantry unit in Age of Empires II that can be trained at the Barracks once the Feudal Age is reached. They are a good early cavalry-counter, but are weak against virtually everything else. If not upgraded, a Spearman is one of only two military units (the other one being the Skirmisher) to lose outright to a Villager with Loom.
+
+  * **Unit Info:**
+    * **Type:** Infantry
+    * **Civilitzation:** All civilizations
+    * **Age:** Feudal Age
+    * **Trained At:** Barracks
+    * **Training Time:** 21s
+  * **Training Cost:** 
+    * **Wood:** 25
+    * **Food:** 35
+  * **Stats:** 
+    * **Hit Points:** 45
+    * **Attack:** 3 melee
+    * **Attack Bonuses:** +15 vs Cavalry | +15 vs War Elephant |+9 vs Camel | +1 vs Eagle Warrior | +1 vs Standard Building
+    * **Rate Of Fire:** 3.03
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 0
+    * **Armor Classes:** Infantry Spearman
+    * **Speed:** 1
+    * **Line Of Sight:** 4
+  * **Unit Evolution:** 
+    * **Upgrades to:** Pikeman
+    * **Upgrade Cost:** 210 Food, 90 Gold
+    * **Upgrade Time:** 45s 
 
 
 ***
