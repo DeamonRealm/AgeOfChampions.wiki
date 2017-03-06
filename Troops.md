@@ -41,7 +41,8 @@ Is a civilian unit in Age of Empires II that can be trained at the Town Center. 
    * **Hit Points:** 25
    * **Attack:** 3 melee
    * **Attack Bonuses:** +6 vs Stone Defense | +3 vs Buildings
-   * **Rate Of Fire:** 2.03   * **Range:** 50
+   * **Rate Of Fire:** 2.03
+   * **Range:** 0
    * **Mele Armor:** 0
    * **Range:** 0
    * **Pierce Armor:** 0
@@ -49,4 +50,37 @@ Is a civilian unit in Age of Empires II that can be trained at the Town Center. 
    * **Line Of Sight:** 4
 
 
+***
+
+* **Militia:**
+
+![](http://vignette1.wikia.nocookie.net/ageofempires/images/f/fb/MilitiaIcon.jpg/revision/latest?cb=20151202184737)
+
+The Militia is an infantry unit in Age of Empires II that can be trained at the Barracks. It is the first trainable military unit and the only one available in the Dark Age. The Militia is ineffective after the Dark Age.
+
+ * **Unit Info:**
+   * **Type:** Infantry
+   * **Civilitzation:** All civilizations
+   * **Age:** Dark Age
+   * **Trained At:** Barracks
+   * **Training Time:** 21s
+ * **Training Cost:** 
+   * **Food:** 60
+   * **Gold:** 20
+ * **Stats:** 
+   * **Hit Points:** 40
+   * **Attack:** 4 melee
+   * **Rate Of Fire:** 2.03
+   * **Mele Armor:** 0
+   * **Range:** 0
+   * **Pierce Armor:** 1
+   * **Speed:** 0.9
+   * **Line Of Sight:** 4
+ * **Unit Evolution:** 
+   * **Upgrades to:** Man-at-Arms
+   * **Upgrade Cost:** 100 Food, 45 Gold
+   * **Upgrade Time:** 40s 
+
+
+***
 
