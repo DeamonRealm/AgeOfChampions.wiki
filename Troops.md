@@ -51,7 +51,7 @@ Is a civilian unit in Age of Empires II that can be trained at the Town Center. 
 
 
 ***
-* **Barracks Units**
+* **Military**
 
  * **Militia:**
 
@@ -263,4 +263,38 @@ The Halberdier is an infantry unit in Age of Empires II: The Conquerors that can
    
 
 ***
+
+* **Archery Range**
+
+ * **Archer:**
+
+ ![](http://vignette2.wikia.nocookie.net/ageofempires/images/8/89/ArcherIcon.jpg/revision/latest?cb=20151203051052)
+
+The Archer is an archer unit in Age of Empires II that can be trained at the Archery Range. While mediocre in terms of attack, HP, and armor, it compensates for that by having a ranged attack, which can easily decimate enemy infantry of early Ages.
+
+  * **Unit Info:**
+    * **Type:** Archer
+    * **Civilitzation:** All civilizations
+    * **Age:** Feudal Age
+    * **Trained At:** Archery Range
+    * **Training Time:** 35s
+  * **Training Cost:** 
+    * **Wood:** 25
+    * **Gold:** 45
+  * **Stats:** 
+    * **Hit Points:** 30
+    * **Attack:** 4 pierce
+    * **Attack Bonuses:** +3 vs Spearman
+    * **Rate Of Fire:** 2.03
+    * **Frame Delay:** 5
+    * **Range:** 4
+    * **Accuracy:** 80%
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 1
+    * **Speed:** 0.96
+    * **Line Of Sight:** 6
+  * **Unit Evolution:** 
+    * **Upgrades to:** Crossbowman
+    * **Upgrade Cost:** 125 Food, 75 Gold
+    * **Upgrade Time:** 35s 
 
