@@ -6,7 +6,7 @@ The code will respect all the next rules in order to generate a familiar code st
 
 - Defines are written in snake case and all caps. `Ex: #define MAX_VALUE`
 - Enums are written in snake case and all caps. `Ex: enum ENTIY_TYPE`
-- Classes are written in camel case. `Ex: class AnimationBlock`
+- Classes can be written in camel case and snake case. `Ex: class AnimationBlock or Animation_Block`
 - Variables are written in snake case. `Ex: unsigned int rect_size`
 - Functions are written in camel case. `Ex: void RectSize()`
 - Module files are written in camel case. `Ex: FileSystem.h`
