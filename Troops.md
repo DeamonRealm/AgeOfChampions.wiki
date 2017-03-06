@@ -266,7 +266,7 @@ The Halberdier is an infantry unit in Age of Empires II: The Conquerors that can
 
 * **Archery Range**
 
- * **Archer:**
+* **Archer:**
 
  ![](http://vignette2.wikia.nocookie.net/ageofempires/images/8/89/ArcherIcon.jpg/revision/latest?cb=20151203051052)
 
@@ -298,7 +298,7 @@ The Archer is an archer unit in Age of Empires II that can be trained at the Arc
     * **Upgrade Cost:** 125 Food, 75 Gold
     * **Upgrade Time:** 35s 
 
- * **Crosbowman:**
+* **Crosbowman:**
 
  ![](http://vignette1.wikia.nocookie.net/ageofempires/images/c/cd/CrossbowmanIcon.jpg/revision/latest?cb=20151203051100)
 
@@ -331,5 +331,99 @@ The Crossbowman is an archer unit in Age of Empires II that can be trained at th
     * **Upgrade Cost:** 350 Food, 300 Gold
     * **Upgrade Time:** 50s 
 
+* **Arbalest:**
+
+ ![](http://vignette1.wikia.nocookie.net/ageofempires/images/f/fb/ArbalestIcon.jpg/revision/latest?cb=20151203051411)
+
+The Arbalest is an archer unit in Age of Empires II that can be trained at the Archery Range once the Imperial Age is reached. It is the final tier in the Archer line.
+
+  * **Unit Info:**
+    * **Type:** Archer
+    * **Civilitzation:** All civilizations
+    * **Age:** Imperial Age
+    * **Trained At:** Archery Range
+    * **Training Time:** 27s
+  * **Training Cost:** 
+    * **Wood:** 25
+    * **Gold:** 45
+  * **Stats:** 
+    * **Hit Points:** 40
+    * **Attack:** 6 pierce
+    * **Attack Bonuses:** +3 vs Spearman
+    * **Rate Of Fire:** 2.03
+    * **Frame Delay:** 5
+    * **Range:** 5
+    * **Accuracy:** 90%
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 0
+    * **Speed:** 0.96
+    * **Line Of Sight:** 7
+  * **Unit Evolution:** 
+    * **Upgrades From:** Crossbowman
+
+* **Skirmisher:**
+
+ ![](http://vignette2.wikia.nocookie.net/ageofempires/images/e/e5/SkirmisherIcon.jpg/revision/latest?cb=20151203052246)
+
+The Skirmisher is an anti-archer ranged unit in Age of Empires II that can be trained at the Archery Range. Skirmishers are similar to the Slinger in Age of Empires.
+
+  * **Unit Info:**
+    * **Type:** Archer
+    * **Civilitzation:** All civilizations
+    * **Age:** Feudal Age
+    * **Trained At:** Archery Range
+    * **Training Time:** 22s
+  * **Training Cost:** 
+    * **Wood:** 35
+    * **Food:** 25
+  * **Stats:** 
+    * **Hit Points:** 30
+    * **Attack:** 2 pierce
+    * **Attack Bonuses:** +3 vs Spearman | +3 vs Spearman
+    * **Rate Of Fire:** 3.05
+    * **Frame Delay:** 5
+    * **Range:** 4
+    * **Accuracy:** 90%
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 3
+    * **Speed:** 0.96
+    * **Line Of Sight:** 6
+  * **Unit Evolution:** 
+    * **Upgrades to:** Elite Skirmisher
+    * **Upgrade Cost:** 200 Wood, 100 Gold
+    * **Upgrade Time:** 50s 
+
+* **Elite Skirmisher:**
+
+ ![](http://vignette2.wikia.nocookie.net/ageofempires/images/e/e5/SkirmisherIcon.jpg/revision/latest?cb=20151203052246)
+
+The Elite Skirmisher is an anti-archer ranged unit in Age of Empires II that can be trained at the Archery Range once the Castle Age is reached. They have an attack bonus against archers and, as opposed to its predecessor, an extra attack bonus against Cavalry Archers. They also have increased hit points, attack power, and pierce armor. This makes Elite Skirmishers more useful against other ranged units even beyond the Castle Age.
+
+  * **Unit Info:**
+    * **Type:** Archer
+    * **Civilitzation:** All civilizations
+    * **Age:** Feudal Age
+    * **Trained At:** Archery Range
+    * **Training Time:** 22s
+  * **Training Cost:** 
+    * **Wood:** 35
+    * **Food:** 25
+  * **Stats:** 
+    * **Hit Points:** 35
+    * **Attack:** 3 pierce
+    * **Attack Bonuses:** +4 vs Spearman | +3 vs Archer | +2 vs Cavalry Archer
+    * **Rate Of Fire:** 3.05
+    * **Frame Delay:** 5
+    * **Range:** 5
+    * **Accuracy:** 90%
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 4
+    * **Speed:** 0.96
+    * **Line Of Sight:** 7
+  * **Unit Evolution:** 
+    * **Upgrades From:** Skirmisher
+    * **Upgrades to:** Imperial Skirmisher
+    * **Upgrade Cost:** 300 Wood, 450 Gold
+    * **Upgrade Time:** 50s 
 
 ***
