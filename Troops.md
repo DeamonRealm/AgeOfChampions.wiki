@@ -298,3 +298,38 @@ The Archer is an archer unit in Age of Empires II that can be trained at the Arc
     * **Upgrade Cost:** 125 Food, 75 Gold
     * **Upgrade Time:** 35s 
 
+ * **Crosbowman:**
+
+ ![](http://vignette1.wikia.nocookie.net/ageofempires/images/c/cd/CrossbowmanIcon.jpg/revision/latest?cb=20151203051100)
+
+The Crossbowman is an archer unit in Age of Empires II that can be trained at the Archery Range once the Castle Age is reached. It is good against infantry and Villagers, but struggles against cavalry, Skirmishers, and siege weapons.
+
+  * **Unit Info:**
+    * **Type:** Archer
+    * **Civilitzation:** All civilizations
+    * **Age:** Feudal Age
+    * **Trained At:** Archery Range
+    * **Training Time:** 27s
+  * **Training Cost:** 
+    * **Wood:** 25
+    * **Gold:** 45
+  * **Stats:** 
+    * **Hit Points:** 35
+    * **Attack:** 5 pierce
+    * **Attack Bonuses:** +3 vs Spearman
+    * **Rate Of Fire:** 2.03
+    * **Frame Delay:** 5
+    * **Range:** 5
+    * **Accuracy:** 85%
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 0
+    * **Speed:** 0.96
+    * **Line Of Sight:** 7
+  * **Unit Evolution:** 
+    * **Upgrades From:** Archer
+    * **Upgrades to:** Arbalest
+    * **Upgrade Cost:** 350 Food, 300 Gold
+    * **Upgrade Time:** 50s 
+
+
+***
