@@ -21,11 +21,11 @@ The color palettes used for all the units are the following ones: (imatges de pa
 
            **-Champions:**
 
-                       -[Mage](https://drive.google.com/open?id=0B6bSeQDw7KQcblRVQzRFM3UtZVU)
+                       -[Mage](https://drive.google.com/open?id=0B6bSeQDw7KQcblRVQzRFM3UtZVU): 
 
-                       -[Archer](https://drive.google.com/open?id=0B6bSeQDw7KQcX1RibEJRV2ZVeU0)
+                       -[Archer](https://drive.google.com/open?id=0B6bSeQDw7KQcX1RibEJRV2ZVeU0):
 
-                       -[Defensor](https://drive.google.com/open?id=0B6bSeQDw7KQca0tXR25BX2lGcWM)
+                       -[Defensor](https://drive.google.com/open?id=0B6bSeQDw7KQca0tXR25BX2lGcWM):
 
         **   -Standard:**
 
