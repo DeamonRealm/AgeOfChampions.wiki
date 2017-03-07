@@ -1,6 +1,5 @@
 ###Audio Bible
 
-##AUDIO
 
 This document describes all the elements of audio that will be include in our game, Age of Champions 2 and when we will use them.
 
