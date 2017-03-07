@@ -14,7 +14,7 @@ The player’s units will be represented by blue, the enemies units will be red.
 
 The color palettes used for all the units are the following ones: (imatges de paletes utilitzades)
 
--**Units: **(link a cada fitxer)
+-**Units**:(link a cada fitxer)
 
            **-Champions:**
 
