@@ -85,7 +85,6 @@ The color palettes used for all the units are the following ones: (imatges de pa
                        -[Building Sequence](https://drive.google.com/open?id=0B6bSeQDw7KQcRHd1NzQtMHhyNmc)
 
 -**Others**: 
-
                        -[Resources](https://drive.google.com/open?id=0B6bSeQDw7KQcUkVua0lvU3RieTA)
 
                        -Animals.
