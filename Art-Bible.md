@@ -14,8 +14,8 @@ The player’s units will be represented by blue, the enemies units will be red.
 
 The color palettes used for all the units are the following ones: (imatges de paletes utilitzades)
 
--Units: (link a cada fitxer)
-           -Champions:
+-**Units: **(link a cada fitxer)
+           **-Champions:**
 
                        -Mage
 
@@ -23,7 +23,8 @@ The color palettes used for all the units are the following ones: (imatges de pa
 
                        -Defensor
 
-           -Standart:
+        **   -Standard:**
+
                        -Spearman
 
                        -Pikeman
@@ -48,7 +49,8 @@ The color palettes used for all the units are the following ones: (imatges de pa
 
                        -Villager
 
-           -Artillery:
+          ** -Artillery:**
+
                        -Siege Ram
 
                        -Siege Onager
@@ -65,18 +67,20 @@ The color palettes used for all the units are the following ones: (imatges de pa
 
                        -Battering Ram
            
--Buildings:
+**-Buildings:**
                        -Feudal
+
+                       -Castle
 
                        -Shared sprites
 
                        -Imperial
 
--Others:
+**-Others:**
 
                        -Animals.
 
-Fonts(quina font hem utilizat).
+**Fonts**(quina font hem utilizat).
 
 ##Technical Guidelines
 The softwares we are going to use during the development are:
