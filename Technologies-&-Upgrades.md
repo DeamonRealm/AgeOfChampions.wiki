@@ -64,4 +64,24 @@ Most of buildings in Age of Empires II have the ability to upgrade and improve u
 
 ***
 
+* **Lumber Camp**
+
+* **Feudal Age:**
+
+ * **Double-Bit Axe:** Cost: 50 Wood 100 Food, Researcht time: 25s, Effect: Once researched, it allows Villagers to gather wood 20% faster.
+
+   ![](http://vignette4.wikia.nocookie.net/ageofempires/images/a/a4/Doublebitaxe.jpg/revision/latest?cb=20120701092337)
+
+* **Castle Age:**
+
+ * **Bow Saw:** Cost: 100 Wood 150 Food, Researcht time: 50s, Effect: Once researched, it allows Villagers to gather wood 20% faster.
+
+   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/a/a4/Bowsaw.jpg/revision/latest?cb=20120701094058)
+
+* **Imperial Age:**
+
+ * **Two-Man Saw:** Cost: 200 Wood 300 Food, Researcht time: 100s, Effect: Once researched, it allows Villagers to gather wood 10% faster.
+
+
+   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/4/4d/Twomansaw.jpg/revision/latest?cb=20120701095625)
 
