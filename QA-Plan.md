@@ -9,7 +9,8 @@ The build in which the bug was found.
 
 
 ###Type
-Which 
+Which area the bug affects.  
+Art, code, UI... 
 
 ###Severity    
 The impact the bug has on the game.    
@@ -24,6 +25,11 @@ The priority defines how important is to fix the bug.
 * **High:** Must be fixed as early as possible.
 * **Normal:** Sould be fixed as soon as possible but it may be at the next release.
 * **Low:** Fixing this should be done after all the other proprity bugs are fixed.
+
+###Frequency
+How often the bug happens when doing the steps to reproduce.    
+Written in a  fraction format (X/Y).
+
 
 ###Steps to reproduce   
 Brief despcription on how to reproduce the bug.
