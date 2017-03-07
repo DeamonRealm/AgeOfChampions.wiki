@@ -122,4 +122,4 @@ The softwares we are going to use during the development are:
 
 
 
-## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Audio-Bible) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Tech-Document)[Resources](https://drive.google.com/open?id=0B6bSeQDw7KQcUkVua0lvU3RieTA)
+## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Audio-Bible) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Tech-Document)
