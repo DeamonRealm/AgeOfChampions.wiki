@@ -6,6 +6,7 @@
 
   * [Toops](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Troops)
 
+  * [Buildings](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Buildings)
 
   * [Technologies & Upgrades](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Technologies-&-Upgrades)
 
