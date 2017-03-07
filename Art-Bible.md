@@ -83,6 +83,7 @@ The color palettes used for all the units are the following ones: (imatges de pa
                        -Imperial
 
                        -[Building Sequence](https://drive.google.com/open?id=0B6bSeQDw7KQcRHd1NzQtMHhyNmc)
+
 -**Others**: TODO
 
                        -[Resources](https://drive.google.com/open?id=0B6bSeQDw7KQcUkVua0lvU3RieTA)
@@ -121,4 +122,4 @@ The softwares we are going to use during the development are:
 
 
 
-## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Audio-Bible) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Tech-Document)[Siege Onager](https://drive.google.com/open?id=0B6bSeQDw7KQcc1hYcDBrSVNqNEE)[Siege Onager](https://drive.google.com/open?id=0B6bSeQDw7KQcc1hYcDBrSVNqNEE)
+## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Audio-Bible) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Tech-Document)
