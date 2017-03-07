@@ -2,7 +2,7 @@ This document describes all the elements of art that will be include in our game
 
 ##Reference
 We took a lot of reference to get a lot of ideas of what we want. We took images from the movie “Lord of The Rings”, Warcraft,  Pretorians,… to help us in the process of making all the art we wanted to do.
-
+![](https://postimg.org/image/mswbvugab/)
 ##Style & Camera
 We want to created a game with a Pixel Art style and a 2d isometric vision. The camera can be moved to wherever the player wants to.
 
