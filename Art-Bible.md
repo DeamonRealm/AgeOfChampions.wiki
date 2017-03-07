@@ -68,8 +68,10 @@ The color palettes used for all the units are the following ones: (imatges de pa
 
                        -Battering Ram
            
-**-Buildings:**
-                       -Feudal
+
+-Buildings:               
+
+                       -Feudal
 
                        -Castle
 
@@ -77,11 +79,11 @@ The color palettes used for all the units are the following ones: (imatges de pa
 
                        -Imperial
 
-**-Others:**
+-**Others**:
 
                        -Animals.
 
-**Fonts**(quina font hem utilizat).
+##Fonts(quina font hem utilizat).
 
 ##Technical Guidelines
 The softwares we are going to use during the development are:
