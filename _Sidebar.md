@@ -8,6 +8,8 @@
   
   * [Buildings](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Buildings) 
 
+  * [Ages](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Ages)
+
 * [UI Document](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/UI-Document)
 
 * [Audio Bible](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Audio-Bible)
