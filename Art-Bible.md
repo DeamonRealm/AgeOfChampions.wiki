@@ -84,9 +84,9 @@ The color palettes used for all the units are the following ones: (imatges de pa
 
                        -[Building Sequence](https://drive.google.com/open?id=0B6bSeQDw7KQcRHd1NzQtMHhyNmc)
 
--**Others**: 
+-**Others**:
 
-                       -[Resources](https://drive.google.com/open?id=0B6bSeQDw7KQcUkVua0lvU3RieTA)
+                       -
 
                        -Animals.
 
@@ -122,4 +122,4 @@ The softwares we are going to use during the development are:
 
 
 
-## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Audio-Bible) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Tech-Document)
+## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Audio-Bible) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Tech-Document)[Resources](https://drive.google.com/open?id=0B6bSeQDw7KQcUkVua0lvU3RieTA)
