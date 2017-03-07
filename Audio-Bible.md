@@ -34,6 +34,8 @@ This list shows the sound effects we will be using in our game and when:
 
 -[Units](https://drive.google.com/drive/folders/0B6bSeQDw7KQcSTA4MzVlM2wyWXM): All the SFX for units (death, walk, …).
 
+-[Effects](https://drive.google.com/drive/folders/0B6bSeQDw7KQcYzdlWjZua1pGdU0): All the SFX for game objects and environment 
+
 ##Technical Guidelines
 Software we will be using are:
 -Audacity.
