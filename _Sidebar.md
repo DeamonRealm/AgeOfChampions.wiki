@@ -5,6 +5,8 @@
 * [GDD](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/GDD)
 
   * [Toops](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Troops)
+  
+  * [Buildings](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Buildings) 
 
 * [UI Document](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/UI-Document)
 
