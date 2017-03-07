@@ -74,13 +74,13 @@ The color palettes used for all the units are the following ones: (imatges de pa
 
 -**Buildings**:
 
-                       -Feudal
+                       -[Feudal](https://drive.google.com/open?id=0B6bSeQDw7KQcN2YyTzZucFowaGc)
 
-                       -Castle
+                       -[Castle](https://drive.google.com/open?id=0B6bSeQDw7KQcRklYY2wxdlRscUE)
 
-                       -Shared sprites
+                       -[Shared Sprites](https://drive.google.com/open?id=0B6bSeQDw7KQcSWJVbGgtUG5lTWs)
 
-                       -Imperial
+                       -[Imperial](https://drive.google.com/open?id=0B6bSeQDw7KQcb0J3dEhEYTdkdGM)
 
                        -[Building Sequence](https://drive.google.com/open?id=0B6bSeQDw7KQcRHd1NzQtMHhyNmc)
 
