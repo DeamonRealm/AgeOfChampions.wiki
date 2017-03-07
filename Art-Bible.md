@@ -1,4 +1,4 @@
-This document describes all the elements of art that will be include in our game, describing the visual look we want to achieve and why we took all these decisions. All the art included in this bible it's not the final art we will include in our game
+This document describes all the elements of art that will be include in our game, describing the visual look we want to achieve and why we took all these decisions. All the art included in this bible it's not the final art we will include in our game.
 
 ##Reference
 We took a lot of reference to get a lot of ideas of what we want. We took images from the movie “Lord of The Rings”, Warcraft,  Pretorians,… to help us in the process of making all the art we wanted to do.
@@ -22,7 +22,7 @@ The color palettes used for all the units are the following ones: (imatges de pa
            **-Champions:**
 
                        -[Mage](https://drive.google.com/open?id=0B6bSeQDw7KQcblRVQzRFM3UtZVU): He has the ability to open a portal that can teleport a limited units wherever the player wants, if it's inside the ability's radius.
-![](https://drive.google.com/open?id=0B6bSeQDw7KQcUFpfMXNscGw3Y2s)
+![](https://s11.postimg.org/eg7s3mrhv/Age_2fondo.jpg)
 
                        -[Archer](https://drive.google.com/open?id=0B6bSeQDw7KQcX1RibEJRV2ZVeU0):
 
