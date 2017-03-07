@@ -86,7 +86,7 @@ The color palettes used for all the units are the following ones: (imatges de pa
 
 -**Others**:
 
-                       -
+                       -[Resources](https://drive.google.com/open?id=0B6bSeQDw7KQcUkVua0lvU3RieTA)
 
                        -Animals.
 
