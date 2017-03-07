@@ -6,6 +6,8 @@ We took a lot of reference to get a lot of ideas of what we want. We took images
 ![](https://s29.postimg.org/y58xdmozb/Reference.jpg)
 ##Style & Camera
 We want to created a game with a Pixel Art style and a 2d isometric vision. The camera can be moved to wherever the player wants to.
+
+
 ![](https://msgpwebcdn.azureedge.net/ageofempires/wp-content/uploads/2015/07/3.jpg)
 ##Characters
 We want to give the player a wide options of units and units so we created them, trying to make them unique with a unique playstyle.
