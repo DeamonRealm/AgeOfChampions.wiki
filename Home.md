@@ -1,11 +1,7 @@
-# **Age of Empires 2: The Age of Kings**
+# **Age of Empires 2: The Age of Champions**
 ![1st Image](https://msgpwebcdn.azureedge.net/ageofempires/wp-content/uploads/2015/06/AOE2_boxdesktop.jpg)
 
-Age of Empires 2: The age of Kings is a RTS videogame originally developed by Ensemble Studios and published by Microsoft (PC).
 
-It is set at the Middle Age an there are 13 civilizations, even though subsequent updates(expansions) added 18 more civilizations till the date. Players want to collect resources, which they will use to build their cities and their armies to conquist their enemies.
-
-It can be played solo (vs IA or Campain) or multiplayer. It also has a map generator where players can create their own maps and play them.
 
 
 <p align="center">
@@ -18,7 +14,7 @@ It can be played solo (vs IA or Campain) or multiplayer. It also has a map gener
   Design-> <a href="https://github.com/Vinskky">Sebas Delgado</a><br>
   UI-> <a href="https://github.com/PereRifa">Pere Rifa</a><br>
   <br><br>
-  <img src="http://cdn.akamai.steamstatic.com/steam/apps/221380/ss_f196e3b1c70038e09140f12aebcfdf0ef57915b0.600x338.jpg?t=1486591372">
+  <img src="http://i.imgur.com/ZpmGdUM.jpg">
 </p>
 
 
@@ -30,5 +26,11 @@ It can be played solo (vs IA or Campain) or multiplayer. It also has a map gener
 ###6. [Tech Document](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Tech-Document)
 ###7. [QA Plan](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/QA-Plan)
 ###8. [Production Plan](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Production-Plan)
+
+<p align="center">
+<b>DISCLAIMER</b><br>
+</p>
+Age of Champions is a non-profit game for educational uses only, and is not intended for sales of any sort. It is in no way affliated with, or sponsored or approved, by Microsoft, Konami, Ensemble Studios or any of their respective affliates or licensees. We make no claim to any audio or art that is copyrighted. This work is produced solely for the personal enjoyment of ourself and other Age of Empires fans.
+
 
 ## [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/General-analysis-of-the-game)
