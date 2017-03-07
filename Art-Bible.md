@@ -1,3 +1,92 @@
-Art Bible
+This document describes all the elements of art that will be include in our game, describing the visual look we want to achieve and why we took all these decisions.
+
+##Reference
+We took a lot of reference to get a lot of ideas of what we want. We took images from the movie “Lord of The Rings”, Warcraft,  Pretorians,… to help us in the process of making all the art we wanted to do.
+
+##Style & Camera
+We want to created a game with a Pixel Art style and a 2d isometric vision. The camera can be moved to wherever the player wants to.
+
+##Characters
+We want to give the player a wide options of units and units so we created them, trying to make them unique with a unique playstyle.
+
+This lists shows a link with all the sprites & XML of the units and buildings that we will include in our game.
+The player’s units will be represented by blue, the enemies units will be red.
+
+The color palettes used for all the units are the following ones: (imatges de paletes utilitzades)
+
+-Units: (link a cada fitxer)
+           -Champions:
+
+                       -Mage
+
+                       -Archer
+
+                       -Defensor
+
+           -Standart:
+                       -Spearman
+
+                       -Pikeman
+
+                       -Paladin
+
+                       -Monk
+
+                       -Militia
+
+                       -Knight
+
+                       -Elite Skirmisher
+
+                       -Cavalry Archer
+
+                       -Cavalier
+
+                       -Archer
+
+                       -Arbalest
+
+                       -Villager
+
+           -Artillery:
+                       -Siege Ram
+
+                       -Siege Onager
+
+                       -Scorpion
+
+                       -Onager
+
+                       -Mangonel
+
+                       -Heavy Scorpion
+
+                       -Capped Ram
+
+                       -Battering Ram
+           
+-Buildings:
+                       -Feudal
+
+                       -Shared sprites
+
+                       -Imperial
+
+-Others:
+
+                       -Animals.
+
+Fonts(quina font hem utilizat).
+
+##Technical Guidelines
+The softwares we are going to use during the development are:
+
+-Photoshop
+
+-Texture Packer
+
+-Turtle Pack
+
+
 
 ## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Audio-Bible) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Tech-Document)
