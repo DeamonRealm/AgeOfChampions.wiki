@@ -1,0 +1,1 @@
+diferent ages explaining all upgrades and diferent pasives
