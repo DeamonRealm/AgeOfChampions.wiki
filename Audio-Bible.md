@@ -43,4 +43,7 @@ Software we will be using are:
 
 -Turtle Pack.
 
+-Converter for audio files.
+
+The format files for audio are: for SFX we will use .wav and for themes .ogg. 
 ## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/UI-Document) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Art-Bible)
