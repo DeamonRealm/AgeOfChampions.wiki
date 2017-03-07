@@ -20,10 +20,10 @@ All the classes respect the next structure:
 ##Branching Policy
 
 ####Several bugs case:
-- If the program has several bugs that have to be solved early on branch will be created to generate a safe framework where solve the critical bugs. Later the created branch will be merged with the master branch.
+- If the program has several bugs that have to be solved early a branch will be created to generate a safe framework where solve the critical bugs. Later the created branch will be merged with the master branch.
 
 ####Early release data case:
-- If there’s a early release data and is needed to adapt to program temporally to cover all the release contents a release branch will be created. The release branch wouldn’t be merged with the master branch later.
+- If there’s an early release data and is needed to adapt the program temporally to cover all the release contents a release branch will be created. The release branch wouldn’t be merged with the master branch later.
 
 
 ##Target Hardware
@@ -68,12 +68,13 @@ The code is structured around the App class which manages all the modules in the
 
 The next UML is a schematic representation of the game structure, so the UML don’t contain all the methods and attributes of the classes, just the most important to understand the general structure. 
 
-[UML](https://creately.com/diagram/izu1ovms1/oKw4bcZL9oZFohBJAHZbl9iO34=)
+[UML](https://creately.com/diagram/izz7f1ve1/mvNTVlt9THmKPxeH9Xbpevtqcw%3D=)
 
 ##Build Delivery Method
 Builds will be delivered in Github with the name of the version and a short description of the build like the version and the new contents. 
 
 Any build contains a readme text file where all the build contents are defined. Readme structure:
+- Mention of all the libraries used
 - Version of the game build
 - Contents of the previous build
 - Build new contents
@@ -154,4 +155,4 @@ Any build contains a readme text file where all the build contents are defined. 
 
         - General polishing
 
-- Release Date `15/05/2017`
+- Release Date `29/05/2017`
