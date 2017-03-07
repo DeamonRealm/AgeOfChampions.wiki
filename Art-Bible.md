@@ -1,21 +1,24 @@
-This document describes all the elements of art that will be include in our game, describing the visual look we want to achieve and why we took all these decisions. All the art included in this bible it's not the final art we will include in our game.
+This document describes all the elements of art that will be include in our game, describing the visual look we want to achieve and why we took all these decisions. 
+
+All the art included in this bible it's not the final art we will include in our game.
 
 ##Reference
-We took a lot of reference to get a lot of ideas of what we want. We took images from the movie “Lord of The Rings”, Warcraft,  Pretorians,… to help us in the process of making all the art we wanted to do.
+We took a lot of reference to get a lot of ideas of what style we want to achieved. We took images from the movie “Lord of The Rings”, Warcraft,  Pretorians,… to help us in development of creating all the art we wanted to do.
 
 ![](https://s29.postimg.org/y58xdmozb/Reference.jpg)
 ##Style & Camera
-We want to created a game with a Pixel Art style and a 2d isometric vision. The camera can be moved to wherever the player wants to.
+We want to créate a game with a Pixel Art style and a 2d isometric vision. The camera can be moved to wherever the player wants to.
 
 
 ![](https://msgpwebcdn.azureedge.net/ageofempires/wp-content/uploads/2015/07/3.jpg)
 ##Characters
-We want to give the player a wide options of units and units so we created them, trying to make them unique with a unique playstyle.
+We want to give the player a wide options of units and building so we created them, trying to make each one unique with a unique playstyle.
 
-This lists shows a link with all the sprites & XML of the units and buildings that we will include in our game.
 The player’s units will be represented by blue, the enemies units will be red.
 
 The color palettes used for all the units are the following ones: (imatges de paletes utilitzades)
+
+This lists shows a link with all the sprites & XML for the units and buildings that we will include in our game.
 
 -**Units**:(link a cada fitxer)
 
