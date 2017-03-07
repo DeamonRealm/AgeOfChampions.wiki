@@ -21,60 +21,60 @@ The color palettes used for all the units are the following ones: (imatges de pa
 
            **-Champions:**
 
-                       -Mage
+                       -[Mage](https://drive.google.com/open?id=0B6bSeQDw7KQcblRVQzRFM3UtZVU)
 
-                       -Archer
+                       -[Archer](https://drive.google.com/open?id=0B6bSeQDw7KQcX1RibEJRV2ZVeU0)
 
-                       -Defensor
+                       -[Defensor](https://drive.google.com/open?id=0B6bSeQDw7KQca0tXR25BX2lGcWM)
 
         **   -Standard:**
 
-                       -Spearman
+                       -[Spearman](https://drive.google.com/open?id=0B6bSeQDw7KQcN01oUk9jYmI3UFE)
 
-                       -Pikeman
+                       -[Pikeman](https://drive.google.com/open?id=0B6bSeQDw7KQcZVlTSk5PdmR0Rkk)
 
-                       -Paladin
+                       -[Paladin](https://drive.google.com/open?id=0B6bSeQDw7KQcNWZMclBUWEhRajQ)
 
-                       -Monk
+                       -[Monk](https://drive.google.com/open?id=0B6bSeQDw7KQcd0tRY3M5Zk5IYms)
 
-                       -Militia
+                       -[Militia](https://drive.google.com/open?id=0B_vwZQj2GeKOeXYxSzlkcmRLVFk)
 
-                       -Knight
+                       -[Knight](https://drive.google.com/open?id=0B6bSeQDw7KQcYkZ4cllZRTljN2M)
 
-                       -Elite Skirmisher
+                       -[Elite Skirmisher](https://drive.google.com/open?id=0B6bSeQDw7KQceTVqeUJ5SXk5VmM)
 
-                       -Cavalry Archer
+                       -[Cavalry Archer](https://drive.google.com/open?id=0B6bSeQDw7KQcdVVDbEVwYlJVNUE)
 
-                       -Cavalier
+                       -[Cavalier](https://drive.google.com/open?id=0B6bSeQDw7KQcMklBVTBkUXV0ZUk)
 
-                       -Archer
+                       -[Archer](https://drive.google.com/open?id=0B6bSeQDw7KQcTG9KdVl4VkF1V0E)
 
-                       -Arbalest
+                       -[Arbalest](https://drive.google.com/open?id=0B6bSeQDw7KQcWl9JcnZIbmhQejQ)
 
-                       -Villager
+                       -[Villager](https://drive.google.com/open?id=0B_vwZQj2GeKOeW45bVF0aThUSlk)
 
              -**Artillery**:
 
-                       -Siege Ram
+                       -[Siege Ram](https://drive.google.com/open?id=0B6bSeQDw7KQcaGtTLU92eHJFUjQ)
 
-                       -Siege Onager
+                       -[Siege Onager](https://drive.google.com/open?id=0B6bSeQDw7KQcc1hYcDBrSVNqNEE)
 
-                       -Scorpion
+                       -[Scorpion](https://drive.google.com/open?id=0B6bSeQDw7KQcOUtqZWNyZ001X0k)
 
-                       -Onager
+                       -[Onager](https://drive.google.com/open?id=0B6bSeQDw7KQcbG9VU3JXb08wcUE)
 
-                       -Mangonel
+                       -[Mangonel](https://drive.google.com/open?id=0B6bSeQDw7KQceXQxTThsU011N1U)
 
-                       -Heavy Scorpion
+                       -[Heavy Scorpion](https://drive.google.com/open?id=0B6bSeQDw7KQccUE3T3ZWQ2pHQWM)
 
-                       -Capped Ram
+                       -[Capped Ram](https://drive.google.com/open?id=0B6bSeQDw7KQcTjV2eWtsdXFpSjA)
 
-                       -Battering Ram
+                       -[Battering Ram](https://drive.google.com/drive/folders/0B6bSeQDw7KQcLVQxZFFCODBSRWM)
            
 
 -**Buildings**:
 
-                       -Feudal.
+                       -Feudal
 
                        -Castle
 
@@ -82,7 +82,10 @@ The color palettes used for all the units are the following ones: (imatges de pa
 
                        -Imperial
 
--**Others**:
+                       -[Building Sequence](https://drive.google.com/open?id=0B6bSeQDw7KQcRHd1NzQtMHhyNmc)
+-**Others**: TODO
+
+                       -[Resources](https://drive.google.com/open?id=0B6bSeQDw7KQcUkVua0lvU3RieTA)
 
                        -Animals.
 
@@ -118,4 +121,4 @@ The softwares we are going to use during the development are:
 
 
 
-## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Audio-Bible) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Tech-Document)
+## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Audio-Bible) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Tech-Document)[Siege Onager](https://drive.google.com/open?id=0B6bSeQDw7KQcc1hYcDBrSVNqNEE)[Siege Onager](https://drive.google.com/open?id=0B6bSeQDw7KQcc1hYcDBrSVNqNEE)
