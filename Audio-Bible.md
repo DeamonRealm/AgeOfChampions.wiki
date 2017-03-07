@@ -3,14 +3,14 @@
 ##AUDIO
 
 This document describes all the elements of audio that will be include in our game, Age of Champions 2 and when we will use them.
-It includes all the BSO (soundtrack) and all the effects with a link where the files can be found.
-The music included in this document it’s not made by use, all the credits to Microsoft, Konami and Ensemble Studios.
-The music itself it was composed by Stephen Rippy and Mc Mullan.
+*It includes all the BSO (soundtrack) and all the effects with a link where the files can be found.
+*The music included in this document it’s not made by use, all the credits to Microsoft, Konami and Ensemble Studios.
+*The music itself it was composed by Stephen Rippy and Mc Mullan.
 ##Themes (link a cada fitxer)
 Our game is set in the Middle Ages, so we will try to reproduce this age using multiple instruments from there like the harp, the lute, the flute, percussion instruments …  with a harmonic type of music. All these decisions are made to give the player the feeling of being in a completely different age increasing by a lot the gaming experience.  
-This list shows the themes we will be using in our game and when:
--Opening song: As AOE2_Opening will be reproduced when the game starts.
--Main Menu song: As AOE2_MainMenuMusic will be reproduce on the menu.
+*This list shows the themes we will be using in our game and when:
+*-Opening song: As AOE2_Opening will be reproduced when the game starts.
+*-Main Menu song: As AOE2_MainMenuMusic will be reproduce on the menu.
 -Music in game: From AOE2_Music1 to AOE2_Music10 will be reproduced in cycles until the end of the game.
 -Victory song: As AOE2_VictoryMusic will be reproduced when the player wins the game.
 -Losing song: As AOE2_DefeatMusic will be reproduced when the player lose the game.
