@@ -87,16 +87,16 @@ The color palettes used for all the units are the following ones: (imatges de pa
                        -Animals.
 
 ##Fonts
-
-Centaur MT (v1.0)
-Comic Sans MS (v5.11)
-Georgia (v5.57)
-Lucida Bright (v1.50)
-Lucida Blackletter (v1.50)
-Lucida Calligraphy (v1.60)
-Papyrus (v1.0)
-Poor Richard (v1.0)
-Viner Hand ITC (v1.01)
+The fonts we will be using in our game are:
+-Centaur MT (v1.0)
+-Comic Sans MS (v5.11)
+-Georgia (v5.57)
+-Lucida Bright (v1.50)
+-Lucida Blackletter (v1.50)
+-Lucida Calligraphy (v1.60)
+-Papyrus (v1.0)
+-Poor Richard (v1.0)
+-Viner Hand ITC (v1.01)
 
 ##Technical Guidelines
 The softwares we are going to use during the development are:
