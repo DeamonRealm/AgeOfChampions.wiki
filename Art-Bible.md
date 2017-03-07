@@ -27,11 +27,10 @@ The color palettes used for all the units are the following ones: (imatges de pa
 
                        -[Archer](https://drive.google.com/open?id=0B6bSeQDw7KQcX1RibEJRV2ZVeU0): Increases the range of allies units present in the area of effect for a period of time and has the ability to inflicts damage in área.
 
-![](https://s8.postimg.org/77137yqt1/Champ_Archer.jpg)
 
-                       -[Defensor](https://drive.google.com/open?id=0B6bSeQDw7KQca0tXR25BX2lGcWM):
+                       -[Defensor](https://drive.google.com/open?id=0B6bSeQDw7KQca0tXR25BX2lGcWM): Increase the defense of allies units presents in the área of effect.
 
-![](https://s7.postimg.org/thbho024b/Porta_Estandarte.jpg)
+
 
         **   -Standard:**
 
