@@ -26,11 +26,11 @@ This list shows the themes we will be using in our game and when:
 We will in the future create new sound effects for our new champs.
 This list shows the sound effects we will be using in our game and when:
 
--[Animals](https://drive.google.com/open?id=0B6bSeQDw7KQcSTA4MzVlM2wyWXM): All the SFX for all the fauna included in the game.
+-[Animals](https://drive.google.com/open?id=0B6bSeQDw7KQcc3E2ZnVEUzY4SDA): All the SFX for all the fauna included in the game.
 
--[Buildings](https://drive.google.com/open?id=0B6bSeQDw7KQcYzdlWjZua1pGdU0): All the SFX related with buildings.
+-[Buildings]()(https://drive.google.com/open?id=0B6bSeQDw7KQcSTA4MzVlM2wyWXM): All the SFX related with buildings.
 
--[Created_selected](https://drive.google.com/open?id=0B6bSeQDw7KQcTG5MbUdaZElaUTA): All the SFX when the player creates/selects units, buildings, artillery…
+-[Created_selected](https://drive.google.com/drive/folders/0B6bSeQDw7KQcTG5MbUdaZElaUTA): All the SFX when the player creates/selects units, buildings, artillery…
 
 -[Units](https://drive.google.com/open?id=0B6bSeQDw7KQcc3E2ZnVEUzY4SDA): All the SFX for units (death, walk, …).
 
