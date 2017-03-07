@@ -12,7 +12,7 @@ Our game is set in the Middle Ages, so we will try to reproduce this age using m
  
 This list shows the themes we will be using in our game and when:
 
--Opening song: As AOE2_Opening will be reproduced when the game starts.
+-[Opening song](https://drive.google.com/open?id=0B6bSeQDw7KQcamRiNVU0RUpfS2c): As AOE2_Opening will be reproduced when the game starts.
 
 -Main Menu song: As AOE2_MainMenuMusic will be reproduce on the menu.
 
