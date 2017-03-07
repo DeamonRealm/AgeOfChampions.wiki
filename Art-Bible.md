@@ -22,12 +22,16 @@ The color palettes used for all the units are the following ones: (imatges de pa
            **-Champions:**
 
                        -[Mage](https://drive.google.com/open?id=0B6bSeQDw7KQcblRVQzRFM3UtZVU): He has the ability to open a portal that can teleport a limited units wherever the player wants, if it's inside the ability's radius.
+
 ![](https://s11.postimg.org/eg7s3mrhv/Age_2fondo.jpg)
 
                        -[Archer](https://drive.google.com/open?id=0B6bSeQDw7KQcX1RibEJRV2ZVeU0): Increases the range of allies units present in the area of effect for a period of time and has the ability to inflicts damage in área.
+
 ![](https://s8.postimg.org/77137yqt1/Champ_Archer.jpg)
 
-                       -[Defensor](https://drive.google.com/open?id=0B6bSeQDw7KQca0tXR25BX2lGcWM):![](https://s7.postimg.org/thbho024b/Porta_Estandarte.jpg)
+                       -[Defensor](https://drive.google.com/open?id=0B6bSeQDw7KQca0tXR25BX2lGcWM):
+
+![](https://s7.postimg.org/thbho024b/Porta_Estandarte.jpg)
 
         **   -Standard:**
 
