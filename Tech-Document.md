@@ -4,14 +4,13 @@
 
 The code will respect all the next rules in order to generate a familiar code style for all the team members:
 
-- Defines are written in snake case and all caps. `Ex: #define MAX_VALUE`
-- Enums are written in snake case and all caps. `Ex: enum ENTIY_TYPE`
-- Classes can be written in camel case and snake case. `Ex: class AnimationBlock or Animation_Block`
-- Variables are written in snake case. `Ex: unsigned int rect_size`
-- Functions are written in camel case. `Ex: void RectSize()`
-- Module files are written in camel case. `Ex: FileSystem.h`
-- The rest of files are written in snake case. `Ex: Iso_Primitive.h`
-- Ternary operator can only be used in short lines. `Ex: IsEnemy() ? Damage() : Health `
+- `Defines` in  *snake_case* and *all caps* `Ex: #define MAX_VALUE`
+- `Enums` in *snake_case* and *all caps* `Ex: enum ENTIY_TYPE`
+- `Classes` in *CamelCase* or *snake_case* `Ex: class AnimationBlock | class Animation_Block`
+- `Variables` in *snake_case* `Ex: unsigned int rect_size`
+- `Functions` in *CamelCase* `Ex: void RectSize()`
+- `Module files` in *CamelCase* `Ex: FileSystem.h`
+- `Ternary Operator` can only be used in short lines. `Ex: IsEnemy() ? Damage() : Health() `
 
 All the classes respect the next structure:
 
@@ -85,17 +84,17 @@ Any build contains a readme text file where all the build contents are defined. 
 ###Vertical Slice 0.1:
 - Updates
 
-        - [0.1.1] All basic units sprites
+        - [0.0.1] All basic units sprites
 
-        - [0.1.2] Module Animation
+        - [0.0.2] Module Animation
 
-        - [0.1.3] Town Center Printed
+        - [0.0.3] Town Center Printed
 
-        - [0.1.4] Villager moving (arrow keys)
+        - [0.0.4] Villager moving (arrow keys)
 
-        - [0.1.5] Console
+        - [0.0.5] Console
 
-        - [0.1.6] Principal Menu UI
+        - [0.0.6] Principal Menu UI
 
 - Release Date `06/03/2017`
 
@@ -104,23 +103,23 @@ Any build contains a readme text file where all the build contents are defined. 
 ### Alpha 0.5:
 - Updates
 
-        - [0.5.1] Resources Recollection
+        - [0.4.1] Resources Recollection
 
-        - [0.5.2] Building
+        - [0.4.2] Building
 
-        - [0.5.3] Basic Units Factory
+        - [0.4.3] Basic Units Factory
 
-        - [0.5.4] Units Selection
+        - [0.4.4] Units Selection
 
-        - [0.5.5] UI selected units icons
+        - [0.4.5] UI selected units icons
 
-        - [0.5.6] Pathfinding 
+        - [0.4.6] Pathfinding 
 
-        - [0.5.7] Military Formations
+        - [0.4.7] Military Formations
 
-        - [0.5.8] Fight System
+        - [0.4.8] Fight System
 
-        - [0.5.9] Villager Audios
+        - [0.4.9] Villager Audios
 
 - Release Date `06/04/2017`
 
@@ -128,21 +127,21 @@ Any build contains a readme text file where all the build contents are defined. 
 ### Beta 0.8:
 - Updates
 
-        - [0.8.1] Enemy AI
+        - [0.7.1] Enemy AI
 
-        - [0.8.2] Champions
+        - [0.7.2] Champions
 
-        - [0.8.3] Fog of War
+        - [0.7.3] Fog of War
 
-        - [0.8.4] Portals
+        - [0.7.4] Portals
 
-        - [0.8.5] All Audio implemented
+        - [0.7.5] All Audio implemented
 
-        - [0.8.6] Minimap 
+        - [0.7.6] Minimap 
 
-        - [0.8.7] Buffs/Debuffs system
+        - [0.7.7] Buffs/Debuffs system
 
-        - [0.8.8] Market
+        - [0.7.8] Market
 
 
 - Release Date `15/05/2017`
@@ -151,8 +150,8 @@ Any build contains a readme text file where all the build contents are defined. 
 ### Gold 1.0:
 - Updates
 
-        - [1.0.1] All detected bugs fixed
+        - [0.9.7] All detected bugs fixed
 
-        - [1.0.2] General polishing
+        - [0.9.9] General polishing
 
 - Release Date `29/05/2017`
