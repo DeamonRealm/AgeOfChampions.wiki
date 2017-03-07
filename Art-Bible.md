@@ -69,7 +69,8 @@ The color palettes used for all the units are the following ones: (imatges de pa
                        -Battering Ram
            
 
--**Buildings**:            
+-**Buildings**:          
+  
    
                        -Feudal
 
