@@ -20,7 +20,7 @@ The color palettes used for all the units are the following ones: (imatges de pa
 
 This lists shows a link with all the sprites & XML for the units and buildings that we will include in our game.
 
--**Units**:(link a cada fitxer)
+-**Units**:
 
            **-Champions:**
 
