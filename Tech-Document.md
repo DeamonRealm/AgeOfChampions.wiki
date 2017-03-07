@@ -82,77 +82,77 @@ Any build contains a readme text file where all the build contents are defined. 
 
 ##Game Versions
 
-###Vertical Slice:
+###Vertical Slice 0.1:
 - Updates
 
-        - All basic units sprites
+        - [0.1.1] All basic units sprites
 
-        - Module Animation
+        - [0.1.2] Module Animation
 
-        - Town Center Printed
+        - [0.1.3] Town Center Printed
 
-        - Villager moving (arrow keys)
+        - [0.1.4] Villager moving (arrow keys)
 
-        - Console
+        - [0.1.5] Console
 
-        - Principal Menu UI
+        - [0.1.6] Principal Menu UI
 
 - Release Date `06/03/2017`
 
  
  
-### Alpha:
+### Alpha 0.5:
 - Updates
 
-        - Resources Recollection
+        - [0.5.1] Resources Recollection
 
-        - Building
+        - [0.5.2] Building
 
-        - Basic Units Factory
+        - [0.5.3] Basic Units Factory
 
-        - Units Selection
+        - [0.5.4] Units Selection
 
-        - UI selected units icons
+        - [0.5.5] UI selected units icons
 
-        - Pathfinding 
+        - [0.5.6] Pathfinding 
 
-        - Military Formations
+        - [0.5.7] Military Formations
 
-        - Fight System
+        - [0.5.8] Fight System
 
-        - Villager Audios
+        - [0.5.9] Villager Audios
 
 - Release Date `06/04/2017`
 
 
-### Beta:
+### Beta 0.8:
 - Updates
 
-        - Enemy AI
+        - [0.8.1] Enemy AI
 
-        - Champions
+        - [0.8.2] Champions
 
-        - Fog of War
+        - [0.8.3] Fog of War
 
-        - Portals
+        - [0.8.4] Portals
 
-        - All Audio implemented
+        - [0.8.5] All Audio implemented
 
-        - Minimap 
+        - [0.8.6] Minimap 
 
-        - Buffs/Debuffs system
+        - [0.8.7] Buffs/Debuffs system
 
-        - Market
+        - [0.8.8] Market
 
 
 - Release Date `15/05/2017`
 
 
-### Gold:
+### Gold 1.0:
 - Updates
 
-        - All detected bugs fixed
+        - [1.0.1] All detected bugs fixed
 
-        - General polishing
+        - [1.0.2] General polishing
 
 - Release Date `29/05/2017`
