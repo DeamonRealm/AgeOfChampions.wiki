@@ -28,7 +28,7 @@ This lists shows a link with all the sprites & XML for the units and buildings t
 
 ![](https://s11.postimg.org/eg7s3mrhv/Age_2fondo.jpg)
 
-                       -[Archer](https://drive.google.com/open?id=0B6bSeQDw7KQcX1RibEJRV2ZVeU0): Increases the range of allies units present in the area of effect for a period of time and has the ability to inflicts damage in área.
+                       -[Archer](https://drive.google.com/open?id=0B6bSeQDw7KQcX1RibEJRV2ZVeU0): Increases the range of allies units present in the area of effect for a period of time and has the ability to inflicts damage in area.
 
 
                        -[Defensor](https://drive.google.com/open?id=0B6bSeQDw7KQca0tXR25BX2lGcWM): Increase the defense of allies units presents in the área of effect.
