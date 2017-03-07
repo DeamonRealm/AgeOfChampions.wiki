@@ -426,4 +426,71 @@ The Elite Skirmisher is an anti-archer ranged unit in Age of Empires II that can
     * **Upgrade Cost:** 300 Wood, 450 Gold
     * **Upgrade Time:** 50s 
 
+* **Cavalry Archer:**
+
+ ![](http://vignette2.wikia.nocookie.net/ageofempires/images/d/d5/CavalryArcherIcon.jpg/revision/latest?cb=20151203064552)
+
+The Cavalry Archer is a mounted archer unit in Age of Empires II that can be trained at the Archery Range once the Castle Age is reached. Its high speed and ranged attack make it excellent harasser, a hit-and-runner, and a good counter for infantry units. With enough micromanagement, a small force of Cavalry Archers can take out whole contingents of foot-soldiers
+
+  * **Unit Info:**
+    * **Type:** Archer, Cavalry
+    * **Civilitzation:** Aztecs Incas Mayans
+    * **Age:** Castle Age
+    * **Trained At:** Archery Range
+    * **Training Time:** 34s
+  * **Training Cost:** 
+    * **Wood:** 40
+    * **Good:** 60
+  * **Stats:** 
+    * **Hit Points:** 50
+    * **Attack:** 6 pierce
+    * **Attack Bonuses:** +2 vs Spearman 
+    * **Rate Of Fire:** 2.03
+    * **Frame Delay:** 10
+    * **Range:** 4
+    * **Accuracy:** 50%
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 0
+    * **Armor Classes:** Archer Cavalry Archer Cavalry
+    * **Speed:** 1.4
+    * **Line Of Sight:** 5
+  * **Unit Evolution:** 
+    * **Upgrades to:** Heavy Cavalry Archer
+    * **Upgrade Cost:** 900 Food, 500 Gold
+    * **Upgrade Time:** 50s 
+
+* **Heavy Cavalry Archer:**
+
+ ![](http://vignette2.wikia.nocookie.net/ageofempires/images/9/98/HeavyCavArcherIcon.jpg/revision/latest?cb=20151203064547)
+
+The Heavy Cavalry Archer is a mounted archer unit in Age of Empires II that can be trained at the Archery Range once the Imperial Age is reached.
+
+  * **Unit Info:**
+    * **Type:** Cavalry Archer
+    * **Civilitzation:** All except Aztecs Incas Italians Malay Mayans Portuguese Teutons Vikings
+    * **Age:** Imperial Age
+    * **Trained At:** Archery Range
+    * **Training Time:** 27s
+  * **Training Cost:** 
+    * **Wood:** 40
+    * **Gold:** 60
+  * **Stats:** 
+    * **Hit Points:** 60
+    * **Attack:** 7 pierce
+    * **Attack Bonuses:** +2 vs Spearman 
+    * **Rate Of Fire:** 2.03
+    * **Frame Delay:** 10
+    * **Range:** 4
+    * **Accuracy:** 50%
+    * **Mele Armor:** 1
+    * **Pierce Armor:** 0
+    * **Armor Classes:** Archer Cavalry Archer Cavalry
+    * **Speed:** 1.4
+    * **Line Of Sight:** 6
+  * **Unit Evolution:** 
+    * **Upgrades From:** Cavalry Archer
+   
+
 ***
+
+
