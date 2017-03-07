@@ -14,19 +14,19 @@ This list shows the themes we will be using in our game and when:
 
 -[Opening song](https://drive.google.com/open?id=0B6bSeQDw7KQcamRiNVU0RUpfS2c): As AOE2_Opening will be reproduced when the game starts.
 
--Main Menu song: As AOE2_MainMenuMusic will be reproduce on the menu.
+-[Main Menu song](https://drive.google.com/open?id=0B6bSeQDw7KQcVFJvU3NuaUNFZDg): As AOE2_MainMenuMusic will be reproduce on the menu.
 
--Music in game: From AOE2_Music1 to AOE2_Music10 will be reproduced in cycles until the end of the game.
+-[Music in game](https://drive.google.com/drive/folders/0B6bSeQDw7KQcZEF1cnU2cmxIa0U): From AOE2_Music1 to AOE2_Music10 will be reproduced in cycles until the end of the game.
 
--Victory song: As AOE2_VictoryMusic will be reproduced when the player wins the game.
+-[Victory song](https://drive.google.com/open?id=0B6bSeQDw7KQca0QwUUhyM0F2Szg): As AOE2_VictoryMusic will be reproduced when the player wins the game.
 
--Losing song: As AOE2_DefeatMusic will be reproduced when the player lose the game.
+-[Losing song](https://drive.google.com/open?id=0B6bSeQDw7KQcVDJSU3Q3NkJaNzQ): As AOE2_DefeatMusic will be reproduced when the player lose the game.
 
 ##Sound Effects (link a cada fitxer)
 We will in the future create new sound effects for our new champs.
 This list shows the sound effects we will be using in our game and when:
 
--Animals: All the SFX for all the fauna included in the game.
+-[Animals](https://drive.google.com/open?id=0B6bSeQDw7KQcSTA4MzVlM2wyWXM): All the SFX for all the fauna included in the game.
 
 -Buildings: All the SFX related with buildings.
 
