@@ -3,6 +3,8 @@
 #**Classification**
 
 ###Title
+Brief description of the bug
+
 
 ###Build
 The build in which the bug was found.
@@ -14,10 +16,9 @@ Art, code, UI...
 
 ###Severity    
 The impact the bug has on the game.    
-* **Critical:** 
-* **Major:** 
-* **Minor:**
-
+* **Critical:** The bug causes the game to crash or makes game progress impossible.
+* **Major:** The bug has heavy impact on the gameplay, makeing proression a hard task or partially blocking it.
+* **Minor:** The bug has little to non effect on the gameplay.
 
 ###Priority   
 The priority defines how important is to fix the bug.  
