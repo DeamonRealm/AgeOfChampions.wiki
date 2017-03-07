@@ -6,11 +6,10 @@
 
   * [Toops](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Troops)
 
-  * [Champions](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Champions)
 
-  * [Ages](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Ages)
-  
-  * [Buildings](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Buildings) 
+  * [Technologies & Upgrades](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Technologies-&-Upgrades)
+
+  * [Champions](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Champions)
 
 * [UI Document](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/UI-Document)
 
