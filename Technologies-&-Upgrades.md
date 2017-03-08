@@ -85,3 +85,62 @@ Most of buildings in Age of Empires II have the ability to upgrade and improve u
 
    ![](http://vignette3.wikia.nocookie.net/ageofempires/images/4/4d/Twomansaw.jpg/revision/latest?cb=20120701095625)
 
+***
+
+* **Mining Camp**
+
+* **Feudal Age:**
+
+ * **Gold Mining:** Cost: 75 Wood 100 Food, Researcht time: 30s, Effect:  Once researched, it allows Villagers to gather gold 15% faster.
+
+   ![](http://vignette1.wikia.nocookie.net/ageofempires/images/2/21/Goldmining.jpg/revision/latest?cb=20120629111849)
+
+ * **Stone Mining:** Cost: 75 Wood 100 Food, Researcht time: 30s, Effect: Once researched, it allows Villagers to gather stone 15% faster.
+
+   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/0/00/Stonemining.jpg/revision/latest?cb=20120701082424)
+
+* **Castle Age:**
+
+ * **Gold Shaft Mining:** Cost: 150 Wood 200 Food, Researcht time: 75s, Effect: Once researched, it allows Villagers to gather gold 15% faster.
+
+   ![](http://vignette1.wikia.nocookie.net/ageofempires/images/1/14/Goldshaftmining.jpg/revision/latest?cb=20120629112536)
+
+ * **Stone Shaft Mining:** Cost: 150 Wood 200 Food, Researcht time: 75s, Effect: Once researched, it allows Villagers to gather stone 15% faster.
+
+   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/f/f9/Stone_Shaft_Mining.jpg/revision/latest?cb=20151126142035)
+
+***
+
+* **Barracks**
+
+* **Trainable Unit:** Militia, Man-at-arms, Spearman on Feudal Age. Long Swordman, Pikeman on Castle Age. Two-handed Swordsman, Halberdier, Champion on Imperial Age. 
+
+* **Feudal Age:**
+
+ * **Tracking:** Cost: 50 Food, Researcht time: 35s, Effect: Once researched, it increases the Line of Sight of all infantry units by +2.
+
+   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/f/f3/Tracking.jpg/revision/latest?cb=20120623071409)
+
+* **Castle Age:**
+
+ * **Squires:** Cost: 100 Food, Researcht time: 40s, Effect: Once researched, it increases infantry speed by +10%.
+
+   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/5/51/Squires.jpg/revision/latest?cb=20120623072311)
+
+ * **Arson:** Cost: 50 Gold 150 Food, Researcht time: 25s, Effect: Once researched, it increases the attack of all infantry units against buildings by +2.
+
+   ![](http://vignette4.wikia.nocookie.net/ageofempires/images/6/68/Arson.jpg/revision/latest?cb=20170107072051)
+
+***
+
+* **Market:**
+  * **Trainable Unit:** Trade Cart on Feudal Age
+
+* **Castle Age:**
+
+  * **Caravan:** Cost: 200 Gold 200 Food, Researcht time: 40s, Effect: Once researched, it allows Trade Carts and Trade Cogs to gather gold more quickly by moving 50% faster.
+
+    ![](http://vignette4.wikia.nocookie.net/ageofempires/images/4/41/CaravanII.png/revision/latest?cb=20170104073941)
+
+***
+
