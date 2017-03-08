@@ -3,6 +3,8 @@
 As an addon to the game we create 3 more unique units. This will be available once per Age so every advance of age will provide to the player a new storage
 
 
+Explain xp system and ability branches. 
+
 ***
 
 * **Mage:**
@@ -26,5 +28,15 @@ As an addon to the game we create 3 more unique units. This will be available on
  * **Speed:** 0.7
  * **Line of Sight:** 11
 
+* **Ability Branches:**
+  * **Level 1:**
+     * **X:**
+     * **Y:**
+  * **Level 2:**
+     * **X:**
+     * **Y:**
+  * **Level 3:**
+     * **X:**
+     * **Y:**
 ***
 
