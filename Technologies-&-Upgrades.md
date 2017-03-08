@@ -144,3 +144,73 @@ Most of buildings in Age of Empires II have the ability to upgrade and improve u
 
 ***
 
+* **Blacksmith:**
+
+* **Feudal Age:**
+
+  * **Padded Archer Armor:** Cost: 100 Food, Researcht time: 40s, Effect: Once researched, it increases the armor and pierce armor of all archers by +1.
+
+    ![](http://vignette1.wikia.nocookie.net/ageofempires/images/b/bd/Paddedarcherarmor.jpg/revision/latest?cb=20120621121450)
+
+  * **Fletching:** Cost: 50 Gold 100 Food, Researcht time: 30s, Effect: Once researched, it increases archer, Tower and Castle attack and range by +1.
+
+    ![](http://vignette4.wikia.nocookie.net/ageofempires/images/b/b5/Fletching.jpg/revision/latest?cb=20120621120415)
+
+  * **Forging:** Cost: 150 Food, Researcht time: 50s, Effect: Once researched, it increases infantry and cavalry attack by +1. 
+
+    ![](http://vignette3.wikia.nocookie.net/ageofempires/images/d/d9/Forging.jpg/revision/latest?cb=20120623114029)
+
+  * **Scale Barding Armor:** Cost: 150 Food, Researcht time: 45s, Effect: Once researched, it increases cavalry armor and pierce armor by +1. 
+
+    ![](http://vignette3.wikia.nocookie.net/ageofempires/images/5/56/Scalebardingarmor.jpg/revision/latest?cb=20120624084227)
+
+  * **Scale Mail Armor:** Cost: 100 Food, Researcht time: 40s, Effect: Once researched, it increases infantry armor and pierce armor by +1.
+
+    ![](http://vignette1.wikia.nocookie.net/ageofempires/images/1/1a/Scalemailarmor.jpg/revision/latest?cb=20120623084701)
+
+* **Castle Age:**
+
+  * **Leather Archer Armor:** Required Research: Padded Archer Armor, Cost: 150 Gold 150 Food, Researcht time: 55s, Effect:  Once researched, it increases the armor and pierce armor of all archers by +1. 
+
+    ![](http://vignette1.wikia.nocookie.net/ageofempires/images/f/f5/Leatherarcherarmor.jpg/revision/latest?cb=20120621121810)
+
+  * **Bodkin Arrow:** Required Research:Fletching Cost: 100 Gold 200 Food, Researcht time: 35s, Effect: Once researched, it increases archer, Tower and Castle attack and range by +1.
+
+    ![](http://vignette2.wikia.nocookie.net/ageofempires/images/4/40/Bodkinarrow.jpg/revision/latest?cb=20120621120849) 
+
+  * **Iron Casting:** Required Research: Forging, Cost: 120 Gold 220 Food, Researcht time: 75s, Effect:  Once researched, it increases infantry and cavalry attack by +1.
+
+    ![](http://vignette1.wikia.nocookie.net/ageofempires/images/8/82/Ironcasting.jpg/revision/latest?cb=20120623114805)
+
+  * **Chain Barding Armor:** Required Research: Scale Barding Armor Cost: 150 Gold 250 Food, Researcht time: 60s, Effect: Once researched, it increases cavalry armor and pierce armor by +1. 
+
+    ![](http://vignette1.wikia.nocookie.net/ageofempires/images/c/cb/Chainbardingarmor.jpg/revision/latest?cb=20120624090434)
+
+  * **Chain Mail Armor:** Required Research: Scale Mail Armor Cost: 100 Gold 200 Food, Researcht time: 55s, Effect: Once researched, it increases infantry armor and pierce armor by +1. 
+
+    ![](http://vignette4.wikia.nocookie.net/ageofempires/images/3/38/Chainmailarmor.jpg/revision/latest?cb=20120623084159)
+
+* **Imperial Age:**
+
+  * **Ring Archer Armor:** Required Research: Leather Archer Armor Cost: 250 Gold 250 Food, Researcht time: 70s, Effect: Once researched, it increases the armor and pierce armor of all archers by +1/+2.
+
+    ![](http://vignette4.wikia.nocookie.net/ageofempires/images/8/89/Ringarcherarmor.jpg/revision/latest?cb=20120621122346)
+
+  * **Bracer:** Required Research: Bodkin Arrow Cost: 200 Gold 300 Food, Researcht time: 40s, Effect: Once researched, it increases archer, Tower and Castle attack and range by +1.
+
+    ![](http://vignette4.wikia.nocookie.net/ageofempires/images/c/ca/Bracer.jpg/revision/latest?cb=20120621121137)
+
+  * **Blast Furnace:** Required Research: Iron Casting Cost: 225 Gold 275 Food, Researcht time:100s, Effect: Once researched, it increases infantry and cavalry attack by +2.
+
+    ![](http://vignette4.wikia.nocookie.net/ageofempires/images/8/8c/Blastfurnace.jpg/revision/latest?cb=20120623115932)
+
+  * **Plate Barding Armor:** Required Research: Chain Barding Armor Cost: 200 Gold 350 Food, Researcht time: 75s, Effect: Once researched, it increases cavalry armor and pierce armor by +1/+2. 
+
+    ![](http://vignette4.wikia.nocookie.net/ageofempires/images/3/36/Platebardingarmor.jpg/revision/latest?cb=20120624091653)
+
+  * **Plate Mail Armor:** Required Research: Chain Mail Armor Cost: 150 Gold 300 Food, Researcht time: 70s, Effect: Once researched, it increases infantry armor and pierce armor by +1/+2.
+  
+    ![](http://vignette2.wikia.nocookie.net/ageofempires/images/a/af/Platemailarmor.jpg/revision/latest?cb=20120623113546)
+
+***
+
