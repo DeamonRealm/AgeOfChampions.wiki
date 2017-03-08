@@ -214,3 +214,19 @@ Most of buildings in Age of Empires II have the ability to upgrade and improve u
 
 ***
 
+* **Archery Range:**
+
+  * **Trainable Units:** Archer, Skirmisher on Feudal Age. Crossbowman, Elite Skirmisher, Cavalry Archer on Castele Age. Arbalest, Heavy cavalry Archer on Imperial Age.
+
+* **Castle Age:**
+
+  * **Thumb Ring:** Cost: 250 Wood 300 Food, Researcht time: 45s, Effect: Once researched, all archers are able to fire faster and with 100% accuracy at an immobile target.
+
+   ![](http://vignette4.wikia.nocookie.net/ageofempires/images/9/94/Thumb_Ring.png/revision/latest?cb=20170108072040)
+
+* **Parthian Tactica:** Cost: 250 Gold 200 Food, Researcht time: 65s, Effect: Once researched, it improves Cavalry Archers, increasing their armor by +1/+2 and giving them an attack bonus of +4 against Pikemen.
+
+   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/9/9f/Parthian-Tactics.jpg/revision/latest?cb=20130316175658)
+
+***
+
