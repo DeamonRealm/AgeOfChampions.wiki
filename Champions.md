@@ -29,7 +29,7 @@ Explain xp system and ability branches.
  * **Line of Sight:** 11
 
 * **Ability Branches:**
-  * **Level 1:**
+  * **Level 1:** increases X hp etc..
      * **X:**
      * **Y:**
   * **Level 2:**
