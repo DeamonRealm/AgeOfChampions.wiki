@@ -51,7 +51,7 @@ Is a civilian unit in Age of Empires II that can be trained at the Town Center. 
 
 
 ***
-* **Military**
+* **Barracks**
 
  * **Militia:**
 
@@ -493,4 +493,176 @@ The Heavy Cavalry Archer is a mounted archer unit in Age of Empires II that can 
 
 ***
 
+* **Stable:**
 
+* **Scout Cavalry:**
+
+ ![](http://vignette1.wikia.nocookie.net/ageofempires/images/7/72/ScoutCavalryIcon.jpg/revision/latest?cb=20151203065724)
+
+The Scout Cavalry is a light cavalry unit in Age of Empires II that can be trained at the Stable. It has a weak attack, but they are quick and are effective against enemy Villagers and Archers from the Feudal Age on.
+
+  * **Unit Info:**
+    * **Type:** Cavalry
+    * **Civilitzation:** All civilizations
+    * **Age:** Feudal Age
+    * **Trained At:** Stable
+    * **Training Time:** 30s
+  * **Training Cost:** 
+    * **Food:** 80
+  * **Stats:** 
+    * **Hit Points:** 45
+    * **Attack:** 3 (+2 upon Feudal Age)
+    * **Attack Bonuses:** +6 vs Monk
+    * **Rate Of Fire:** 2.03
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 2
+    * **Armor Classes:** Cavalry
+    * **Speed:** 1.2 (+0.35 upon Feudal Age)
+    * **Line Of Sight:** 6 Feudal Age, 8 Castle Age, 10 Imperial Age
+  * **Unit Evolution:**
+    * **Upgrades to:** Light Cavalry
+    * **Upgrade Cost:** 150 Food, 50 Gold
+    * **Upgrade Time:** 45s 
+
+* **Light Cavalry:**
+
+ ![](http://vignette3.wikia.nocookie.net/ageofempires/images/e/ed/LightCavalryIcon.jpg/revision/latest?cb=20151203065718)
+
+The Light Cavalry is a fast unit with resistance to conversion that excels at taking down enemy archers, Monks, and siege weapons. Its combat abilities against other melee units such as other cavalry units or infantry is severely limited, though.
+
+  * **Unit Info:**
+    * **Type:** Cavalry
+    * **Civilitzation:** All civilizations
+    * **Age:** Castle Age
+    * **Trained At:** Stable
+    * **Training Time:** 30s
+  * **Training Cost:** 
+    * **Food:** 80
+  * **Stats:** 
+    * **Hit Points:** 60
+    * **Attack:** 7 mele
+    * **Attack Bonuses:** +10 vs Monk
+    * **Rate Of Fire:** 2.03
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 2
+    * **Armor Classes:** Cavalry
+    * **Speed:** 1.5
+    * **Line Of Sight:** 8 Castle Age, 10 Imperial Age
+  * **Unit Evolution:**
+    * **Upgrades From:** Scout Cavalry 
+    * **Upgrades to:** Hussar
+    * **Upgrade Cost:** 500 Food, 600 Gold
+    * **Upgrade Time:** 50s 
+
+* **Hussar:**
+
+ ![](http://vignette3.wikia.nocookie.net/ageofempires/images/2/28/HussarIcon.jpg/revision/latest?cb=20151203070311)
+
+The Hussar is a light cavalry unit in Age of Empires II: The Conquerors that can be trained at the Stable once the Imperial Age is reached. They are quick, have decent pierce armor and high Line of Sight as well as an innate resistance to conversion, and an attack bonus against Monks.
+
+  * **Unit Info:**
+    * **Type:** Cavalry
+    * **Civilitzation:** All civilizations
+    * **Age:** Imperial Age
+    * **Trained At:** Stable
+    * **Training Time:** 30s
+  * **Training Cost:** 
+    * **Food:** 80
+  * **Stats:** 
+    * **Hit Points:** 75
+    * **Attack:** 7 mele
+    * **Attack Bonuses:** +12 vs Monk
+    * **Rate Of Fire:** 1.93
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 2
+    * **Armor Classes:** Cavalry
+    * **Speed:** 1.5
+    * **Line Of Sight:** 10
+  * **Unit Evolution:**
+    * **Upgrades From:** Light Cavalry 
+
+* **Knight:**
+
+ ![](http://vignette3.wikia.nocookie.net/ageofempires/images/f/f3/KnightIcon.jpg/revision/latest?cb=20151203104639)
+
+The Knight is a heavy cavalry unit in Age of Empires II that can be trained at the Stable once the Castle Age is reached. Their ability to slaughter infantry, archers, lesser cavalry, and siege weapons is unparalleled in the Castle Age, where they often form the primary fighting force.
+
+  * **Unit Info:**
+    * **Type:** Cavalry
+    * **Civilitzation:** All civilizations
+    * **Age:** Castle Age
+    * **Trained At:** Stable
+    * **Training Time:** 30s
+  * **Training Cost:** 
+    * **Food:** 60
+    * **Gold:** 75
+  * **Stats:** 
+    * **Hit Points:** 100
+    * **Attack:** 10 mele
+    * **Rate Of Fire:** 1.83
+    * **Mele Armor:** 2
+    * **Pierce Armor:** 2
+    * **Armor Classes:** Cavalry
+    * **Speed:** 1.35
+    * **Line Of Sight:** 4
+  * **Unit Evolution:**
+    * **Upgrades to:** Cavalier
+    * **Upgrade Cost:** 300 Food, 300 Gold
+    * **Upgrade Time:** 100s 
+
+* **Cavalier:**
+
+ ![](http://vignette2.wikia.nocookie.net/ageofempires/images/8/80/CavalierIcon.jpg/revision/latest?cb=20151203104632)
+
+  * **Unit Info:**
+    * **Type:** Cavalry
+    * **Civilitzation:** All civilizations
+    * **Age:** Imperial Age
+    * **Trained At:** Stable
+    * **Training Time:** 30s
+  * **Training Cost:** 
+    * **Food:** 60
+    * **Gold:** 75
+  * **Stats:** 
+    * **Hit Points:** 120
+    * **Attack:** 12 mele
+    * **Rate Of Fire:** 1.83
+    * **Mele Armor:** 2
+    * **Pierce Armor:** 2
+    * **Armor Classes:** Cavalry
+    * **Speed:** 1.35
+    * **Line Of Sight:** 4
+  * **Unit Evolution:**
+    * **Upgrades From:** Knight
+    * **Upgrades to:** Paladin
+    * **Upgrade Cost:** 1300 Food, 750 Gold
+    * **Upgrade Time:** 170s 
+
+* **Paladin:**
+
+ ![](http://vignette2.wikia.nocookie.net/ageofempires/images/7/75/PaladinIcon.jpg/revision/latest?cb=20151203104938)
+
+The Paladin is a heavy cavalry unit in Age of Empires II that can be trained at the Stable once the Imperial Age is reached. Like most other cavalry, Paladins are very agile, though they cannot match the speed of Light Cavalry. They are effective for wiping out almost any unit in the game. However, they are susceptible to the weaknesses of all cavalry units.
+
+  * **Unit Info:**
+    * **Type:** Cavalry
+    * **Civilitzation:** All civilizations
+    * **Age:** Imperial Age
+    * **Trained At:** Stable
+    * **Training Time:** 30s
+  * **Training Cost:** 
+    * **Food:** 60
+    * **Gold:** 75
+  * **Stats:** 
+    * **Hit Points:** 160
+    * **Attack:** 14 mele
+    * **Rate Of Fire:** 1.93
+    * **Mele Armor:** 2
+    * **Pierce Armor:** 3
+    * **Armor Classes:** Cavalry
+    * **Speed:** 1.35
+    * **Line Of Sight:** 5
+  * **Unit Evolution:**
+    * **Upgrades From:** Cavalier
+
+***
