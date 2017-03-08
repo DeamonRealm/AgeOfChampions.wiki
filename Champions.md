@@ -7,6 +7,8 @@ As an addon to the game we create 3 more unique units. This will be available on
 
 * **Mage:**
 
+   ![](https://lh3.googleusercontent.com/Mh0y48N43_nXy2hpOCh3FHxOK5SCYLNRE1xb6yFIU-S0K77S3jSIbDmkQJ94s3MH0VrNY_OiPDNkMDU=w1920-h950)
+
  * **Unit info**
 
  * **Type:** Monk, Healer, Mage
