@@ -29,7 +29,7 @@ Develop diferent methods to achieve victory.
 The players objective will be kill all enemy units and destroy all buildings that can provide these units like a coquest mode on the original game. 
 
 **- Game progression:**
-Game pace will be defined in the three ages that we can find in the original game. The player will start in the feudal age and will be able to build and create his empire as fast as he can.
+Game pace will be defined in the three ages that we can find in the original game. The player will start in the feudal age and will be able to build and create his empire as fast as he can. On the follow pages there's the list of troops buildings and options that we give to the player to get diferent aproaches to the victory.
 
 
 
