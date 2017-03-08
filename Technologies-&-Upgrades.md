@@ -230,3 +230,21 @@ Most of buildings in Age of Empires II have the ability to upgrade and improve u
 
 ***
 
+* **Stable:** 
+
+  * **Trainable Units:** Scout Cavalry on Feudal Age. Light Cavalry, Knigth on Castle Age. Hussar, Cavalier on  Imperial Age. And Paladin that come from cavalier
+
+* **Feudal Age:**
+
+  * **Bloodlines:** Cost: 150 Food 100 Gold, Researcht time: 50s, Effect: Once researched, it increases the Hit Points of all mounted units by +20.
+
+   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/a/ac/Bloodlines.png/revision/latest?cb=20170108080106)
+
+* **Castle Age:**
+
+  * **Husbandry:** Cost: 150 Food, Researcht time: 40s, Effect: Once researched, it increases cavalry speed by +10%.
+
+   ![](http://vignette1.wikia.nocookie.net/ageofempires/images/3/39/Husbandry.jpg/revision/latest?cb=20120625085019)
+
+***
+
