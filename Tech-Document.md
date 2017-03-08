@@ -79,6 +79,22 @@ Any build contains a readme text file where all the build contents are defined. 
 - Build new contents
 - Controls
 
+##Libraries & Tools
+
+####Libraries 
+
+- This software principally uses [SDL](https://wiki.libsdl.org/FrontPage=) libraries.
+ 
+- XML data management uses [pugixml ](http://pugixml.org) library. 
+
+- Virtual file system is built with  [PhysFS](https://icculus.org/physfs/) library.
+
+####Tools
+
+- [Dr.Memory](http://www.drmemory.org/) is used to control all memory leaks.
+
+- [Broflier](https://github.com/bombomby/brofiler/wiki) is used to manage app timming.
+
 ##Game Versions
 
 ###Vertical Slice 0.1:
