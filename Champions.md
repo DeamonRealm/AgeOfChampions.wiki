@@ -7,3 +7,11 @@ As an addon to the game we create 3 more unique units. This will be available on
 
 * **Mage:**
 
+ * **Unit info**
+
+ * **Type:** Monk, Healer, Mage
+ * **Age:** Avaliable every age if there's slot for it
+ * **Trained At:** Town Center
+ * **Type:** 
+ * **Type:**
+ * **Type:**
