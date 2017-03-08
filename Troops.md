@@ -666,3 +666,74 @@ The Paladin is a heavy cavalry unit in Age of Empires II that can be trained at 
     * **Upgrades From:** Cavalier
 
 ***
+
+* **Siege Worshop**
+* **Battering Ram:**
+
+  ![](http://vignette1.wikia.nocookie.net/ageofempires/images/1/15/BatteringRamIcon.jpg/revision/latest?cb=20151204004303)
+
+The Battering Ram is a non-ranged siege unit in Age of Empires II that can be trained at the Siege Workshop. It has a huge attack bonus against buildings and is nearly impervious to arrow fire.
+
+  * **Unit Info:**
+    * **Type:** Siege Unit
+    * **Civilitzation:** All civilizations
+    * **Age:** Castle Age
+    * **Trained At:** Siege Worshop
+    * **Training Time:** 36s
+  * **Training Cost:** 
+    * **Wood:** 160
+    * **Gold:** 75
+  * **Stats:** 
+    * **Hit Points:** 175
+    * **Attack:** 2 mele
+    * **Attack Bonuses:** +125 vs Buildings, +40 vs Siege Weapons
+    * **Rate Of Fire:** 5
+    * **Mele Armor:** -3
+    * **Pierce Armor:** 180
+    * **Armor Classes:** Siege Weapon, Ram
+    * **Speed:** 0.5 (+0.05 per every unit garrisoned)
+    * **Garrison:** 4
+    * **Line Of Sight:** 3
+  * **Unit Evolution:**
+    * **Upgrades To:** Capped Ram
+    * **Upgrades Cost:** 300 Food
+    * **Upgrades Time:** 50 s
+
+* **Mangonel:**
+
+  ![](http://vignette4.wikia.nocookie.net/ageofempires/images/1/1c/MangonelIcon.jpg/revision/latest?cb=20151204005459)
+
+The Mangonel is a ranged siege unit in Age of Empires II that can be trained at the Siege Workshop. It is primarily used against large groups of enemies. Its high attack and splash damage make it a powerful unit, especially against archers and slow-moving units.
+
+  * **Unit Info:**
+    * **Type:** Siege Unit
+    * **Civilitzation:** All civilizations
+    * **Age:** Castle Age
+    * **Trained At:** Siege Worshop
+    * **Training Time:** 46s
+  * **Training Cost:** 
+    * **Wood:** 160
+    * **Gold:** 135
+  * **Stats:** 
+    * **Hit Points:** 50
+    * **Attack:** 40 mele
+    * **Attack Bonuses:** +35 vs Buildings, +12 vs Siege Weapons
+    * **Rate Of Fire:** 6
+    * **Range:** 7
+    * **Minimum Range:** 3
+    * **Accuracy:** 100%
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 6
+    * **Armor Classes:** Siege Weapon
+    * **Speed:** 0.6
+    * **Line Of Sight:** 9
+  * **Unit Evolution:**
+    * **Upgrades To:** Onager
+    * **Upgrades Cost:** 800 Food 500 Gold
+    * **Upgrades Time:** 75 s
+
+ * **Mangonel:**
+
+
+***
+
