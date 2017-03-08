@@ -31,35 +31,7 @@ The players objective will be kill all enemy units and destroy all buildings tha
 **- Game progression:**
 Game pace will be defined in the three ages that we can find in the original game. The player will start in the feudal age and will be able to build and create his empire as fast as he can.
 
-**Feudal Age:**
 
-In this era our player wil unlock the next things:
-
-* **1) Civilian Buildings:** [Blacksmith](http://ageofempires.wikia.com/wiki/Blacksmith), [Market](http://ageofempires.wikia.com/wiki/Market_(Age_of_Empires_II))
-
-* **2) Military Buildings:** [Archery Range](http://ageofempires.wikia.com/wiki/Archery_Range_(Age_of_Empires_II)), [Stable](http://ageofempires.wikia.com/wiki/Stable_(Age_of_Empires_II)) 
-
-* **3) Defensive Structure:** [Watch Tower](http://ageofempires.wikia.com/wiki/Watch_Tower_(Age_of_Empires_II)), [Gate](http://ageofempires.wikia.com/wiki/Gate_(Age_of_Empires_II)), [Stone Wall](http://ageofempires.wikia.com/wiki/Stone_Wall_(Age_of_Empires_II))
-
-**4) Technologies:**
-
-* **Tracking:** Technology form Barracka building. It increases the line of sight of all infantry units by +2.
-
-* **Bloodlines:** Technology from Stable. iIt increases the hit points of all mounted units by +20.
-
-* **Padded Archer Armor:** Technology from Blacksmith. It increases the armor and pierce armor of all archers by +1.
-
-* **Flethching:** Technology from Blacksmith. It increases archer, tower, castle attack range by +1. Town centers get +1 attack.
-
-* **Forging:** Technology from Blacksmith. It increases infantry and cavalry attack by +1. 
-
-* **Scale:** Technology from Blacksmith. It increases cavalry armor and pierce armor by +1.
-
-* **Scale Mail Armor:** Technology from Blacksmith. It increases infantry armor and pierce armor by +1.
-
-
-**5) **
-//TODO Define how many buildings units and other atributes will start the player when he joins to the game.
 
 
 
