@@ -12,6 +12,17 @@ As an addon to the game we create 3 more unique units. This will be available on
  * **Type:** Monk, Healer, Mage
  * **Age:** Avaliable every age if there's slot for it
  * **Trained At:** Town Center
- * **Type:** 
- * **Type:**
- * **Type:**
+ * **Training Time:** 153s
+* **Training Cost:**
+ * **Gold:** 300
+* **Stats**
+ * **Hit Points:** 90
+ * **Range:** 9
+ * **Mele Armor:** 0
+ * **Pierce Armor:** 0
+ * **Armor Classes:** Monk
+ * **Speed:** 0.7
+ * **Line of Sight:** 11
+
+***
+
