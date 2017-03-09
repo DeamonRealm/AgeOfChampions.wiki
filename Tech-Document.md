@@ -177,6 +177,6 @@ Any build contains a readme text file where all the build contents are defined. 
 
         - [0.9.7] All detected bugs fixed
 
-        - [0.9.9] General polishing
+        - [0.9.9] Polish
 
 - Release Date `29/05/2017`
