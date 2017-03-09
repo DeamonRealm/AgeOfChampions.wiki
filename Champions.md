@@ -7,9 +7,11 @@ The maximum level you can reach with a champion it's three however you start at 
 You only are allowed to have champions as slots for this yoiu have, but you can't repeat any of this champions and every slot will be open when you reach the next Age advance. So it will become a priority to know wich type of units o champion have the AI so you can counter the enemy troops.
 
 ***
-Every unit will give to the player 35 of experience if its near. If the champion is not near will spear between all the champions avaliables, and if there's only one champion this will recieve 20 of experience instead of the 35 mentioned before.
 
 * **Experience:**
+
+Every unit will give to the player 35 of experience if its near. If the champion is not near will spear between all the champions avaliables, and if there's only one champion this will recieve 20 of experience instead of the 35 mentioned before.
+
  * **Level 1:** to reach this level our champion has to achieve 500 points of xp
  * **Level 2:** to reach this level our champion has to achieve 1000 points of xp
  * **Level 3:** to reach this level our champion has to achieve 1500 points of xp
