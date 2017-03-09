@@ -43,4 +43,4 @@ Game pace will be defined in the three ages that we can find in the original gam
 
 
 
-## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/General-analysis-of-the-game) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/UI-Document)
+## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/General-analysis-of-the-game) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Troops)
