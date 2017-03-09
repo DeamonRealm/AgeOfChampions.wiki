@@ -9,7 +9,7 @@ We took a lot of reference to get a lot of ideas of what style we want to achiev
 ##Style & Camera
 We want to create a game with a Pixel Art style and a 2d isometric vision. The camera can be moved to wherever the player wants to.
 
-The world will be set in the Middle Ages, so we will recreate this Age using 
+The world will be set in the Middle Ages, so we will recreate this using buildings, weapons, armor... from this Age.
 
 
 ![](https://msgpwebcdn.azureedge.net/ageofempires/wp-content/uploads/2015/07/3.jpg)
