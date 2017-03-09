@@ -10,14 +10,11 @@ You only are allowed to have champions as slots for this yoiu have, but you can'
 
 * **Experience:**
 
-Every unit will give to the player 35 of experience if its near. If the champion is not near will spear between all the champions avaliables, and if there's only one champion this will recieve 20 of experience instead of the 35 mentioned before.
+Every unit will give to the player 35 of experience if its near. If the champion is not near will spear between all the champions avaliables, and if there's only one champion this will recieve 20 of experience instead of the 35 mentioned before. Once the champion reach a new level, he will restore his HP and the experience bar will set to zero again.
 
  * **Level 1:** to reach this level our champion has to achieve 500 points of xp
  * **Level 2:** to reach this level our champion has to achieve 1000 points of xp
  * **Level 3:** to reach this level our champion has to achieve 1500 points of xp
-
-Once the champion reach a new level, he will restore his HP and the xp bar will set to 0 again.
-
 
 ***
 
