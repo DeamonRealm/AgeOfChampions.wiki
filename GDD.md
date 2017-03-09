@@ -31,16 +31,26 @@ Develop diferent methods to achieve victory.
 ![](http://searchengineland.com/figz/wp-content/seloads/2014/08/strategy-plan-football-ss-1920.jpg)
 ***
 
-###3. Gameplay and Mechanics
-####3.1 Gameplay
+###3. Gameplay
 **- Main Objective:**
-The players objective will be kill all enemy units and destroy all buildings that can provide these units like a coquest mode on the original game. 
+The player will be facing against an oponent one versus one in an small map. In our case he can choose between Spanish and Briton units, the faction who will be drop will be the oponent of the player as an AI system. Once the player choose a faction the main objective of the game is create a good army and wipe all the enemy territory. That means that to go victorious you will have to destroy and kill all the buildings and enemy units. That's the way you conquer the territory as yours.
+
 
 **- Game progression:**
-Game pace will be defined in the three ages that we can find in the original game. The player will start in the feudal age and will be able to build and create his empire as fast as he can. On the follow pages there's the list of troops buildings and options that we give to the player to get diferent aproaches to the victory.
+Game pace will be defined in the three ages that we can find in the original game. The player will start in the feudal age and will be able to build and create his empire as fast as he can. In this age the player will found:
+   
+* **The next buildings:**
+   * **1 Town Center**
+   * **5 Houses**
+   * **1 Mill**
+   * **1 Barrack**
+   * **1 Archery range**
+   * **10 Villagers**
+   * **1 Scout Cavalry**
+   * **1000 Food, Wood, Stone**
 
+With this buildings he has to start to recolect, explore but that face from the original game will be faster than usual. The villagers will recolect 20% faster than usual and will build 10% more faster. So on the next two ages in the game the player can focus on he main objective and bring a good strategy to achive the victory. The map will be addapted to the 1 vs 1 situation with equality and good risk for advantage oportunities. 
 
-
-
+Also the other part that will give the game more activity are the champions who can be build arround an strategy/type of army etc. As we explain in the next pages.
 
 ## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/General-analysis-of-the-game) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Troops)
