@@ -80,4 +80,4 @@ The location of the portal are 10 range away. After 3 seconds, all allies near t
 
 ***
 
-## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Buildings) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Champions)
+## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Technologies-&-Upgrades) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/UI-document)
