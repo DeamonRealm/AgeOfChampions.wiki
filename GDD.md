@@ -1,7 +1,12 @@
-#Game Overview
+###1. Game Overview
 
+Age of Champions is a real-time strategy (RTS) videogame and his world is set in the Middle Ages. It contains two civilitzations: Españoles and ingleses, chosen by the player before the game starts. 
 
-###1. Game Pillars
+The aim of the player it's to destroy all the buldings that creates enemies units and all the enemies units alive.
+For this, the player has acces to a three champions, that will help him during the development of the game: the Warrior the Wizard and the Archer. Each of them have pros and cons, so the player will have to use them wisely.
+
+The gameplay it's like the original Age Of Empires II but including the possibilty to create new and unique champions, that will have a direct impact on the game, making it a lot more fun.
+###2. Game Pillars
 Age of empires II is one of the greatest RTS known to actual days. We want to achive the level of strategy from the original game and add a few new settings to the game so we can have more intense fight and have more fun remember this nostalgic game. 
 
 Before even start we will define our game pilars.
@@ -26,8 +31,8 @@ Develop diferent methods to achieve victory.
 ![](http://searchengineland.com/figz/wp-content/seloads/2014/08/strategy-plan-football-ss-1920.jpg)
 ***
 
-###2. Gameplay and Mechanics
-####2.1 Gameplay
+###3. Gameplay and Mechanics
+####3.1 Gameplay
 **- Main Objective:**
 The players objective will be kill all enemy units and destroy all buildings that can provide these units like a coquest mode on the original game. 
 
