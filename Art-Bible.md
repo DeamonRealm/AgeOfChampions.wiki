@@ -129,11 +129,12 @@ This lists shows a link with all the sprites & XML for the units and buildings t
 
                        -[Resources](https://drive.google.com/open?id=0B6bSeQDw7KQcSWgxSGllYjRoYWM)
 
-                       -[Boar](https://drive.google.com/open?id=0B6bSeQDw7KQcUEREYjVsMEV1OTg)
 
+##Animation
 
-                     
+For units we will use the following animations: Attack, Die, Dissapear, Idle and Walk.
 
+For animals we will use Attack, Decay, Die, Move and Stand.
 
 ##Fonts
 The fonts we will be using in our game are:
