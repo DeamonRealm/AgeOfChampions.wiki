@@ -1,7 +1,20 @@
 # **Champions**
 
-As an addon to the game we create 3 more unique units. This will be available once per Age so every advance of age will provide to the player a new storage.
+As an addon to the game we create three more unique units. This will be available once per Age so every advance of age will provide the player a new storage for champion. All this champions will be avaliable to train in the Town center. Also we can see that this units will adquire experience every time they or an ally units kill an oposite unit. If there's no champion near units the experience will spread equally to all the other champions avaliables on the field. 
 
+The maximum level you can reach with a champion it's three however you start at zero without any kind of ability, just better stats than a normal unit. Every time you gain a level with the champion a new possibility opens to the player. He will be able to choose between two different abilities. Both will follow different paths for exemple we have the wizzard wich branches spread between healer and more ultility focus abilities. Once you choose a path and gain level again you can pick the other ability from the other path without any problem. 
+
+You only are allowed to have champions as slots for this yoiu have, but you can't repeat any of this champions and every slot will be open when you reach the next Age advance. So it will become a priority to know wich type of units o champion have the AI so you can counter the enemy troops.
+
+***
+Every unit will give to the player 35 of experience if its near. If the champion is not near will spear between all the champions avaliables, and if there's only one champion this will recieve 20 of experience instead of the 35 mentioned before.
+
+* **Experience:**
+ * **Level 1:** to reach this level our champion has to achieve 500 points of xp
+ * **Level 2:** to reach this level our champion has to achieve 1000 points of xp
+ * **Level 3:** to reach this level our champion has to achieve 1500 points of xp
+
+Once the champion reach a new level, he will restore his HP and the xp bar will set to 0 again.
 
 
 ***
