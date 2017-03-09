@@ -9,7 +9,7 @@ Explain xp system and ability branches.
 
 * **Wizard:**
 
-   ![](https://lh3.googleusercontent.com/Mh0y48N43_nXy2hpOCh3FHxOK5SCYLNRE1xb6yFIU-S0K77S3jSIbDmkQJ94s3MH0VrNY_OiPDNkMDU=w1920-h950)
+   ![]()
 
  * **Unit info**
 
@@ -46,7 +46,7 @@ The location of the portal are 10 range away. After 3 seconds, all allies near t
 
 * **Warrior:**
 
-   ![](https://lh3.googleusercontent.com/Mh0y48N43_nXy2hpOCh3FHxOK5SCYLNRE1xb6yFIU-S0K77S3jSIbDmkQJ94s3MH0VrNY_OiPDNkMDU=w1920-h950)
+   ![]()
 
  * **Unit info**
 
