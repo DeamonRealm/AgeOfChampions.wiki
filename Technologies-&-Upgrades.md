@@ -297,3 +297,40 @@ Most of buildings in Age of Empires II have the ability to upgrade and improve u
 ***
 
 * **University:**
+* **Avaliable Units:** Guard Tower, Keep, Fortidied Wall
+
+* **Castle Age:**
+ * **Masonry:** Cost: 175 Wood 150 Food, Researcht time: 50s, Effect: Once researched, buildings +10% HP, +1 armor, +1 pierce armor, +3 building armor
+
+   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/c/cb/Masonry.jpg/revision/latest?cb=20120621082524)
+
+ * **Murder Holes:** Cost: 200 Food 100 Stone, Researcht time: 60s, Effect: Once researched, removes Towers and Castles minimum range
+
+   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/1/1d/Murderholes.jpg/revision/latest?cb=20120621075334)
+
+
+ * **Ballisitics:** Cost: 300 Wood 175 Gold, Researcht time: 60s, Effect: Once researched, improves missile unit's accuracy at moving targets
+
+   ![](http://vignette1.wikia.nocookie.net/ageofempires/images/b/b4/Ballistics.jpg/revision/latest?cb=20120621084532)
+
+
+* **Imperial Age:**
+
+ * **Architecture:** Required Research: Masonry Cost: 200 Wood 300 Food, Researcht time: 70s, Effect: Once researched, it strengthens buildings by providing +10% hit points, +1 armor, +1 pierce armor, and +3 building armor.
+
+   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/1/12/Architecture.jpg/revision/latest?cb=20120621115708)
+
+
+ * **Siege Engineers:** Cost: 200 Gold, Researcht time: 75s, Effect: Once researched, it increases the range of siege units by +1 (except Rams) as well as their attack against buildings by +20%
+
+   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/c/c2/Siegeengineers.jpg/revision/latest?cb=20120621122837)
+
+
+ * **Arrowalita:** Cost: 250 Wood 250 Food, Researcht time: 25s, Effect: Once researched, it gives Watch Towers/Guard Towers/Keeps +1/+2/+3 attack.
+
+   ![](http://vignette1.wikia.nocookie.net/ageofempires/images/7/76/Arrowlits.jpg/revision/latest?cb=20151117195607)
+
+
+***
+
+
