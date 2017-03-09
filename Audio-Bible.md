@@ -12,15 +12,15 @@ Our game is set in the Middle Ages, so we will try to reproduce this age using m
  
 This list shows the themes we will be using in our game and when:
 
--[Opening song](https://drive.google.com/open?id=0B6bSeQDw7KQcamRiNVU0RUpfS2c): As AOE2_Opening will be reproduced when the game starts.
+-[Opening song](https://drive.google.com/open?id=0B6bSeQDw7KQcZFdLWkxnS1JjQTQ): As AOE2_Opening will be reproduced when the game starts.
 
--[Main Menu song](https://drive.google.com/open?id=0B6bSeQDw7KQcVFJvU3NuaUNFZDg): As AOE2_MainMenuMusic will be reproduce on the menu.
+-[Main Menu song](https://drive.google.com/open?id=0B6bSeQDw7KQcR3JzbHEtY1p2NHc): As AOE2_MainMenuMusic will be reproduce on the menu.
 
--[Music in game](https://drive.google.com/drive/folders/0B6bSeQDw7KQcZEF1cnU2cmxIa0U): From AOE2_Music1 to AOE2_Music10 will be reproduced in cycles until the end of the game.
+-[Music in game](https://drive.google.com/drive/folders/0B6bSeQDw7KQcM2lZRnFsSF9KVm8): From AOE2_Music1 to AOE2_Music10 will be reproduced in cycles until the end of the game.
 
--[Victory song](https://drive.google.com/open?id=0B6bSeQDw7KQca0QwUUhyM0F2Szg): As AOE2_VictoryMusic will be reproduced when the player wins the game.
+-[Victory song](https://drive.google.com/open?id=0B6bSeQDw7KQcdXlWZ3pBaENXZlU): As AOE2_VictoryMusic will be reproduced when the player wins the game.
 
--[Losing song](https://drive.google.com/open?id=0B6bSeQDw7KQcVDJSU3Q3NkJaNzQ): As AOE2_DefeatMusic will be reproduced when the player lose the game.
+-[Losing song](https://drive.google.com/open?id=0B6bSeQDw7KQcaGdKemprVl81WXM): As AOE2_DefeatMusic will be reproduced when the player lose the game.
 
 ##Sound Effects 
 We will in the future create new sound effects for our new champs.
