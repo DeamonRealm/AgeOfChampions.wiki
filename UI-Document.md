@@ -56,7 +56,7 @@ When Age of Champions is started, the initial screen or main menu will appear wi
 
 ![](http://i.imgur.com/AMh2tgQ.png)
 
-### buttons:
+### Buttons:
 
 Single Player: active single player options (Standard Game and Load Game).
 Credits: shows an image related to game information, members, original game and acknowledgement.
