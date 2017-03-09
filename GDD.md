@@ -1,4 +1,5 @@
-###1. Game Overview
+####Game Overview
+###1. Game Pillars
 Age of empires II is one of the greatest RTS known to actual days. We want to achive the level of strategy from the original game and add a few new settings to the game so we can have more intense fight and have more fun remember this nostalgic game. 
 
 Before even start we will define our game pilars.
