@@ -7,7 +7,8 @@ We took a lot of reference to get a lot of ideas of what style we want to achiev
 
 ![](https://s29.postimg.org/y58xdmozb/Reference.jpg)
 ##Style & Camera
-We want to créate a game with a Pixel Art style and a 2d isometric vision. The camera can be moved to wherever the player wants to.
+We want to create a game with a Pixel Art style and a 2d isometric vision. The camera can be moved to wherever the player wants to.
+The world will be set in the Middle Ages, so we will recreate this Age using 
 
 
 ![](https://msgpwebcdn.azureedge.net/ageofempires/wp-content/uploads/2015/07/3.jpg)
@@ -34,9 +35,11 @@ This lists shows a link with all the sprites & XML for the units and buildings t
 
 ![](https://s2.postimg.org/ie5qsrl15/Color_Archer.jpg)
 
-                       -[Defensor](https://drive.google.com/open?id=0B6bSeQDw7KQca0tXR25BX2lGcWM): Increase the defense of allies units presents in the área of effect.
+                       -[Defensor](https://drive.google.com/open?id=0B6bSeQDw7KQca0tXR25BX2lGcWM): Increase the defense of allies units presents in the area of effect.
 
 ![](https://s15.postimg.org/kx7b1vz7f/Color_Portaestandarte.jpg)
+
+                       -[Warrior](https://drive.google.com/open?id=0B6bSeQDw7KQca0tXR25BX2lGcWM): Increase the attack of allies units presents in the area of effect.
 
 
 
