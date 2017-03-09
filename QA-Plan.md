@@ -27,6 +27,9 @@ During the release of an important version of the game several external test wil
 
 #**Classification**
 
+Alongside with github issues we will be using waffle.io tool to help us organize how the issues are fixed.   
+If you want to help us find bugs you can enter on out [Waffle.io board](https://waffle.io/DeamonRealm/Age_of_Empires_II/join).
+
 ###Title
 Brief description of the bug
 
