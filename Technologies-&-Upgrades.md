@@ -368,4 +368,4 @@ Most of buildings in Age of Empires II have the ability to upgrade and improve u
 
 ***
  
-## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/UI-Document) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Art-Bible)
+## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Buildings) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Champions)
