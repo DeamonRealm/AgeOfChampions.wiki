@@ -126,6 +126,7 @@ To make things easy we’ll split In-Game UI (HUD) in four panels by functionali
 
 ![](http://i.imgur.com/tRsNTpX.png)
 
+#
 ### Game Panel:
 
 It have two own panels:
@@ -150,48 +151,54 @@ Pause the game and displays all available options. The options we want to give a
 
 ![Imgur](http://i.imgur.com/dfnijFm.png)
 
+#
 ### Action Panel:
 
 Located at the bottom left from the game scene, it contains different actions for every element types. There are 3 different panels:
 
-Villager Panel: specific for villager, commands are focused on constructions available to 	build.
-Unit Panel: military commands, such as form, defend or attack.
-Buildings Panels: actions related to unit or buildings updates and production of units.
+- Villager Panel: specific for villager, commands are focused on constructions available to build.
+- Unit Panel: military commands, such as form, defend or attack. 
+- Buildings Panels: actions related to unit or buildings updates and production of units.
+
+Note: to let the player notice the action selected, the mouse texture will be changed acording to the action.
 
 ![](http://i.imgur.com/mMX3M9F.png)
 
+#
 ### Selection Panel:
 
 Depending of the element type one or other profile will be shown at this panel.
 
 Profiles: 
 
-Single Unit: the panel will show a full profile, the information it tell us are: unit icon, name, 	life and life bar, attack, armour, resources carried (villagers), civilization, player and 	diplomacy.
+- Single Unit: the panel will show a full profile, the information it tell us are: unit icon, name, life and life bar, attack, armour, resources carried (villagers), civilization, player and diplomacy.
 
-Group Selected: if more than one unit is selected, it will print the units selected icon and life 	bar in a row line or two if there’s a lot of them. Only own units can be selected as group.
+- Group Selected: if more than one unit is selected, it will print the units selected icon and life bar in a row line or two if there’s a lot of them. Only own units can be selected as group.
 	
-Buildings: only one building can be selected. Panel displays basic profile, similar to Single 	Unit profile, it can have production queue, similar to group selected display.
+- Buildings: only one building can be selected. Panel displays basic profile, similar to Single Unit profile, it can have production queue, similar to group selected display.
 
 Note that the information shown change with the unit and building type.
 
 ![](http://i.imgur.com/TBe5pRd.png)
 
+#
 ### Mini Map Panel:
 
 Located in the bottom right of the game screen. Map with different options, some of them display information adobe the mini map as text.
 
 Map view:
-	Visible area: area inside the range of view of units/buildings.
-	Seen area: area explored by the units but outside the range of view of the player.
-	Unexplored area: painted in black is the zone the player haven’t explored yet.
+- Visible area: area inside the range of view of units/buildings.
+- Seen area: area explored by the units but outside the range of view of the player.
+- Unexplored area: painted in black is the zone the player haven’t explored yet.
 
 It have different options that can change what the player see with the map.
 
 Information displayed:
-	Normal: shows map view, units, buildings and resources, displays player and opponent score.
-	Units: only show basic map view with units, also display player units adobe mini map.
-	Resources: only show basic map view plus resources seen, displays units focused on getting resources.
+- Normal: shows map view, units, buildings and resources, displays player and opponent score.
+- Units: only show basic map view with units, also display player units adobe mini map.
+- Resources: only show basic map view plus resources seen, displays units focused on getting resources.
 
 ![](http://i.imgur.com/AUZwhtL.png)
 
+#
 ## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/General-analysis-of-the-game) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Audio-Bible)
