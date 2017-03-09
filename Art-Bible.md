@@ -98,13 +98,13 @@ This lists shows a link with all the sprites & XML for the units and buildings t
 
 -**Buildings**:
 
-                       -[Feudal](https://drive.google.com/open?id=0B6bSeQDw7KQcN2YyTzZucFowaGc)
+                       -[Feudal](https://drive.google.com/open?id=0B6bSeQDw7KQcZkZZenIzajFQWWc)
 
-                       -[Castle](https://drive.google.com/open?id=0B6bSeQDw7KQcRklYY2wxdlRscUE)
+                       -[Castle](https://drive.google.com/open?id=0B6bSeQDw7KQcY1BmS3pJTENvS0U)
 
-                       -[Shared Sprites](https://drive.google.com/open?id=0B6bSeQDw7KQcSWJVbGgtUG5lTWs)
+                       -[Shared Sprites](https://drive.google.com/open?id=0B6bSeQDw7KQcazVsc0FTX01NTEE)
 
-                       -[Imperial](https://drive.google.com/open?id=0B6bSeQDw7KQcb0J3dEhEYTdkdGM)
+                       -[Imperial](https://drive.google.com/open?id=0B6bSeQDw7KQcdHZ0UGFCOUY0Szg)
 
                        -[Building Sequence](https://drive.google.com/open?id=0B6bSeQDw7KQcRHd1NzQtMHhyNmc)
 
