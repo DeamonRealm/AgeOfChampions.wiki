@@ -67,11 +67,13 @@ This lists shows a link with all the sprites & XML for the units and buildings t
 
 
            **-New Units:**
+
                        -[Defensor](https://drive.google.com/open?id=0B6bSeQDw7KQca0tXR25BX2lGcWM): Increase the defense of allies units presents in the area of effect.
 
 ![](https://s15.postimg.org/kx7b1vz7f/Color_Portaestandarte.jpg)
 
    **   -Specific Units:**
+
                        -[Long Bow](https://drive.google.com/open?id=0B6bSeQDw7KQcejZlblF1X2xiaVU)
 
 
