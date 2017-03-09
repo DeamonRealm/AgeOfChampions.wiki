@@ -1,6 +1,6 @@
 ###1. Game Overview
 
-Age of Champions is a real-time strategy (RTS) videogame and his world is set in the Middle Ages. It contains two civilitzations: Españoles and ingleses, chosen by the player before the game starts. 
+Age of Champions is a real-time strategy (RTS) videogame and his world is set in the Middle Ages. It contains two civilitzations: Spanish and Britans, chosen by the player before the game starts. 
 
 The aim of the player it's to destroy all the buldings that creates enemies units and all the enemies units alive.
 For this, the player has acces to a three champions, that will help him during the development of the game: the Warrior the Wizard and the Archer. Each of them have pros and cons, so the player will have to use them wisely.
