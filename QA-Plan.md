@@ -21,9 +21,15 @@ During the release of an important version of the game several external test wil
 #**Workflow** 
 ![QA_workflow1](http://i.imgur.com/riYRVVA.jpg)
 
+When the development team makes a release the team will  start a release bug-hunt to find all the bugs we can, in the case that we find a critical bug it will be communicated to the QA head, when the QA head confirms that it is indeed a critical bug he will call the code head in order to fix the bug as quickly has possible and make a new release to act as a patch of the previous one.  
+If the bug found is considered as non-critical the bug will be send to the issues backlog where the QA head will make sure that is not a duplicate or a false report and then mark it as ready to be fixed, the development team will then fix it for the next release or leave it depending on its priority.
 
+In the case that an external test is made the procedure when handling bugs will be the same as the one for the release bug-hunt.
 
 ![QA_workflow2](http://i.imgur.com/5gLKigy.jpg)
+
+The workflow on the weekly test will be a little different from the other ones, since it won't usually match with the release date.  
+The weekly test will be used as a tool to ensure that the progress made during development phases has as less bugs as possible, so it will be done in parallel with de development. During the time of the weekly test the QA head and another team member if it is necessary will be testing the current state of the project, when a non-critical bug is found they will make sure that is not a duplicate, mark it as ready ti fix and send it back to the development team to handle it depending on its priority. When the bug found is considered critical the QA head will contact the code head to stop current development and focus their efforts on fixing the bug.
 
 #**Classification**
 
