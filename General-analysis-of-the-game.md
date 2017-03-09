@@ -10,14 +10,23 @@ Aoe2 used to compete vs Starcraft and Warcraft III for the first place of the RT
  
 ## Technical profile 
 
-**Minimum system requirements**
+**Minimum system requirements (HD edition)** 
 
-* **CPU**: Intel Pentium 166MHz or better.
-* **OS**: Microsoft® Windows® 95/98/Me/XP/NT.
-* **RAM**: 32 MB.
-* **Disk**: 250 MB.
-* **Video Card**: GPU with 800x600 and 256-color support and 2MB VRAM.
+* **CPU**: Pentium 4 1.3GHz(Intel) or Athlon MP(AMD).
+* **OS**: Win Xp 32.
+* **RAM**: 1 GB.
+* **Disk**: 2 GB.
+* **Video Card**: GeForce 6200(NVIDIA) or Radeon X1300 256MB(AMD).
 
+**Recommended system requirements (HD edition)** 
+
+* **CPU**: Celeron E1200 Dual-Core 1.6GHz(Intel) or Athlon 64 X2 Dual Core 3600+(AMD).
+* **OS**: Win Vista 32.
+* **RAM**: 2 GB.
+* **Disk**: 2 GB.
+* **Video Card**: GeForce 6600 GT(NVIDIA) or Radeon HD 4350(AMD).
+
+#
 ## Hisory of the game
 
 * **Original creators**: Ensemble Studios.
