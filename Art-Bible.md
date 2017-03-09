@@ -109,7 +109,7 @@ This lists shows a link with all the sprites & XML for the units and buildings t
 
                        -[Resources](https://drive.google.com/open?id=0B6bSeQDw7KQcSWgxSGllYjRoYWM)
 
-                       -Animals:
+                       -**Animals**:
               
                                   -[Boar](https://drive.google.com/open?id=0B6bSeQDw7KQcUEREYjVsMEV1OTg)
 
