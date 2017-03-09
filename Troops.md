@@ -862,3 +862,98 @@ The Siege Onager is a ranged siege unit in Age of Empires II that can be trained
 
 ***
 
+* **Monastery:**
+
+* **Monk:**
+
+   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/e/ee/MonkIcon.jpg/revision/latest?cb=20151208013958)
+
+The Monk is a special unit in Age of Empires II that can be trained at the Monastery. Lacking all means of attack, they still hold a position of power as they are one of only two units being able to convert other units to the player's side (the other being the Missionary). Additionally, the Monk can heal all allied units or their own.
+
+ * **Unit info**
+ * **Type:** Monk, Healer
+ * **Age:** Castle Age
+ * **Trained At:** Monastery
+ * **Training Time:** 51s
+* **Training Cost:**
+ * **Gold:** 100
+* **Stats**
+ * **Hit Points:** 30
+ * **Rate Of Fire:** 62
+ * **Range:** 9
+ * **Mele Armor:** 0
+ * **Pierce Armor:** 0
+ * **Armor Classes:** Monk
+ * **Speed:** 0.7
+ * **Line of Sight:** 11
+
+***
+
+* **Castle**
+
+* **Longbowman:**
+
+   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/0/0c/LongbowmanIcon.jpg/revision/latest?cb=20151203024824)
+
+The Longbowman is the unique unit of the Britons in Age of Empires II. It is a foot archer with a very long range. Longbowmen can be upgraded to Elite Longbowmen in the Imperial Age.
+
+ * **Unit info**
+ * **Type:** Archer
+ * **Civilization:** Britons
+ * **Age:** Castle Age
+ * **Trained At:** Castle
+ * **Training Time:** 18s
+* **Training Cost:**
+ * **Gold:** 40
+ * **Wood:** 35
+* **Stats**
+ * **Hit Points:** 35, 40(elite)
+ * **Attack:** 6, 7(elite) pierce
+ * **Rate Of Fire:** 2.03
+ * **Frame Delay:** 5
+ * **Range:** 5, 6 (elite)
+ * **Mele Armor:** 0
+ * **Pierce Armor:** 0, 1(elite)
+ * **Armor Classes:** Archer, Unique Unit
+ * **Speed:** 0.96
+ * **Line of Sight:** 7, 8 (Elite)
+* **Unit Evolution:**
+    * **Upgrades To:** Elite Longbowman
+    * **Upgrades Cost:** 850 Food 850 Gold
+    * **Upgrades Time:** 60 s
+
+* **Conquistador:**
+
+   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/f/fe/ConquistadorIcon.jpg/revision/latest?cb=20151203034712)
+
+The Conquistador is the unique unit of the Spanish in Age of Empires II: The Conquerors. It is a mounted gunpowder unit with high armor. Conquistadors can be upgraded to Elite Conquistadors in the Imperial Age.
+
+ * **Unit info**
+ * **Type:** Cavalry, Gunpowder Unit
+ * **Civilization:** Spanish
+ * **Age:** Castle Age
+ * **Trained At:** Castle
+ * **Training Time:** 24s
+* **Training Cost:**
+ * **Food:** 60
+ * **Gold:** 70
+* **Stats**
+ * **Hit Points:** 55, 70(elite)
+ * **Attack:** 16, 18(elite) pierce
+ * **Attack Bonuses:** +4, +6(elite) vs Ram | +2(elite) vs Building
+ * **Rate Of Fire:** 2.93
+ * **Frame Delay:** 4
+ * **Range:** 6
+ * **Accuracy:** 65%, 70%(elite)
+ * **Mele Armor:** 2
+ * **Pierce Armor:** 2
+ * **Armor Classes:** Archer, Cavalry, Gunpowder Unit, Unique Unit
+ * **Speed:** 1.3
+ * **Line of Sight:** 8, 9 (Elite)
+* **Unit Evolution:**
+    * **Upgrades To:** Elite Conquistador
+    * **Upgrades Cost:** 1200 Food 600 Gold
+    * **Upgrades Time:** 60 s
+
+***
+
