@@ -5,7 +5,7 @@ Age of Champions is a real-time strategy (RTS) videogame and his world is set in
 The aim of the player it's to destroy all the buldings that creates enemies units and all the enemies units alive.
 For this, the player has acces to a three champions, that will help him during the development of the game: the Warrior the Wizard and the Archer. Each of them have pros and cons, so the player will have to use them wisely.
 
-The gameplay it's like the original Age Of Empires II but including the possibilty to create new and unique champions, that will have a direct impact on the game, making it a lot more fun.
+The gameplay it's like the original Age Of Empires II but including the possibilty to create new and unique champions, that will have a direct impact on the course of the game, making it a lot more fun.
 ###2. Game Pillars
 Age of empires II is one of the greatest RTS known to actual days. We want to achive the level of strategy from the original game and add a few new settings to the game so we can have more intense fight and have more fun remember this nostalgic game. 
 
