@@ -32,10 +32,12 @@ This lists shows a link with all the sprites & XML for the units and buildings t
 
                        -[Archer](https://drive.google.com/open?id=0B6bSeQDw7KQcX1RibEJRV2ZVeU0): Increases the range of allies units present in the area of effect for a period of time and has the ability to inflicts damage in area.
 
-![](https://s2.postimg.org/ie5qsrl15/Color_Archer.jpg)
+![](https://s17.postimg.org/6kmg0zv4v/Archer.jpg)
             
 
                        -[Warrior](https://drive.google.com/open?id=0B6bSeQDw7KQcQmtLTGY0OUlBRnc): Increase the attack dealt from the allies units presents in the area of effect.
+
+![](https://s17.postimg.org/jwatmzfsf/Warrior.jpg)
 
 
 
