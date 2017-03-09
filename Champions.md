@@ -76,6 +76,6 @@ The location of the portal are 10 range away. After 3 seconds, all allies near t
      * **Y:** Gain the ability to rapididly slash his sword, creating a concussive wind that deals 20 damage to surrounding enemies. Cooldown is 10 seconds.
   * **Level 3:**
      * **X:** Gain the ability to taunt nearby enemies within 2 range from him during 2s, all the damage dealt it's block by a 50% and he adds for his attack an additional 5% for every 20 damage he suffered while taunting. Cooldown is 15 seconds.
-     * **Y:** His damage dealt while using the ability is increased by a 100%. Cooldown is 10 seconds.
+     * **Y:** Now the warrior has lust bar, when this is full he become a beast, killing every unit attacked by him. He lost this effect in 10 seconds. The warrior keeps loosing lust if he's not in combat, either doing or taking damage.
 
 ***
