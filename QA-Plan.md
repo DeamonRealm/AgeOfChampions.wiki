@@ -19,6 +19,11 @@ During the release of an important version of the game several external test wil
 
 
 #**Workflow** 
+![QA_workflow1](http://i.imgur.com/riYRVVA.jpg)
+
+
+
+![QA_workflow2](http://i.imgur.com/5gLKigy.jpg)
 
 #**Classification**
 
