@@ -79,3 +79,5 @@ The location of the portal are 10 range away. After 3 seconds, all allies near t
      * **Y:** Now the warrior has lust bar, when this is full he become a beast, killing every unit attacked by him. He lost this effect in 10 seconds. The warrior keeps loosing lust if he's not in combat, either doing or taking damage.
 
 ***
+
+## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Buildings) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Champions)
