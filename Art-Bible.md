@@ -41,21 +41,21 @@ This lists shows a link with all the sprites & XML for the units and buildings t
 
         **   -Standard:**
 
-                       -[Spearman](https://drive.google.com/open?id=0B6bSeQDw7KQcN01oUk9jYmI3UFE)
+                       -[Spearman](https://drive.google.com/open?id=0B6bSeQDw7KQcV0JhTlc0U08xcTQ)
 
-                       -[Pikeman](https://drive.google.com/open?id=0B6bSeQDw7KQcZVlTSk5PdmR0Rkk)
+                       -[Pikeman](https://drive.google.com/open?id=0B6bSeQDw7KQcM3pTZnc0N0RRRW8)
 
-                       -[Paladin](https://drive.google.com/open?id=0B6bSeQDw7KQcNWZMclBUWEhRajQ)
+                       -[Paladin](https://drive.google.com/open?id=0B6bSeQDw7KQcNDlHeVFvd3V2NU0)
 
-                       -[Monk](https://drive.google.com/open?id=0B6bSeQDw7KQcd0tRY3M5Zk5IYms)
+                       -[Monk](https://drive.google.com/open?id=0B6bSeQDw7KQccmdXZnlZUkZ2Sms)
 
-                       -[Militia](https://drive.google.com/open?id=0B_vwZQj2GeKOeXYxSzlkcmRLVFk)
+                       -[Militia](https://drive.google.com/open?id=0B_vwZQj2GeKOSkU0azdDbVV5VWc)
 
-                       -[Knight](https://drive.google.com/open?id=0B6bSeQDw7KQcYkZ4cllZRTljN2M)
+                       -[Knight](https://drive.google.com/open?id=0B6bSeQDw7KQcZFpENGZCRHh4WVE)
 
-                       -[Elite Skirmisher](https://drive.google.com/open?id=0B6bSeQDw7KQceTVqeUJ5SXk5VmM)
+                       -[Elite Skirmisher](https://drive.google.com/open?id=0B6bSeQDw7KQcbm9YZVMxcnZROFE)
 
-                       -[Cavalry Archer](https://drive.google.com/open?id=0B6bSeQDw7KQcdVVDbEVwYlJVNUE)
+                       -[Cavalry Archer](https://drive.google.com/open?id=0B6bSeQDw7KQcdlk1SXVOampTSGc)
 
                        -[Cavalier](https://drive.google.com/open?id=0B6bSeQDw7KQcMklBVTBkUXV0ZUk)
 
@@ -106,11 +106,11 @@ This lists shows a link with all the sprites & XML for the units and buildings t
 
                        -[Imperial](https://drive.google.com/open?id=0B6bSeQDw7KQcdHZ0UGFCOUY0Szg)
 
-                       -[Building Sequence](https://drive.google.com/open?id=0B6bSeQDw7KQcRHd1NzQtMHhyNmc)
+                       -[Building Sequence](https://drive.google.com/open?id=0B6bSeQDw7KQcRy1TSUc3bTVBakE)
 
 -**Others**:
 
-                       -[Resources](https://drive.google.com/open?id=0B6bSeQDw7KQcUkVua0lvU3RieTA)
+                       -[Resources](https://drive.google.com/open?id=0B6bSeQDw7KQcSWgxSGllYjRoYWM)
 
                        -Animals.
 
