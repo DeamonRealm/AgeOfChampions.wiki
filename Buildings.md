@@ -477,4 +477,4 @@ As we explain before in this gameplay we are going to start playing at feudal ag
 
 ***
 
-## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/GDD) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Buildings)
+## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Troops) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Technologies-&-Upgrades)
