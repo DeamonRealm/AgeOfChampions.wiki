@@ -28,9 +28,7 @@ This lists shows a link with all the sprites & XML for the units and buildings t
 
                        -[Mage](https://drive.google.com/open?id=0B6bSeQDw7KQcblRVQzRFM3UtZVU): He has the ability to open a portal that can teleport a limited units wherever the player wants, if it's inside the ability's radius.
 
-![](https://s11.postimg.org/eg7s3mrhv/Age_2fondo.jpg)
-
-![](https://s13.postimg.org/ttzb0eovr/Color_Mage.jpg)
+![](https://s21.postimg.org/cbq4gjut3/Mage.jpg)
 
                        -[Archer](https://drive.google.com/open?id=0B6bSeQDw7KQcX1RibEJRV2ZVeU0): Increases the range of allies units present in the area of effect for a period of time and has the ability to inflicts damage in area.
 
