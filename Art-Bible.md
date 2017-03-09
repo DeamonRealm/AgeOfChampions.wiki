@@ -40,7 +40,7 @@ This lists shows a link with all the sprites & XML for the units and buildings t
 
 ![](https://s15.postimg.org/kx7b1vz7f/Color_Portaestandarte.jpg)
 
-                       -[Warrior](https://drive.google.com/open?id=0B6bSeQDw7KQca0tXR25BX2lGcWM): Increase the attack dealt from the allies units presents in the area of effect.
+                       -[Warrior](https://drive.google.com/open?id=0B6bSeQDw7KQcQmtLTGY0OUlBRnc): Increase the attack dealt from the allies units presents in the area of effect.
 
 
 
