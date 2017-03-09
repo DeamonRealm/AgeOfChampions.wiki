@@ -127,27 +127,27 @@ Any build contains a readme text file where all the build contents are defined. 
 
         - [0.4.4] Units Selection
 
-        - [0.4.5] UI selected units icons
+        - [0.4.5] Fog of War
 
-        - [0.4.6] Pathfinding 
+        - [0.4.6] UI selected units icons
 
-        - [0.4.7] Military Formations
+        - [0.4.7] Pathfinding 
 
-        - [0.4.8] Fight System
+        - [0.4.8] Military Formations
+
+        - [0.4.9] Fight System
 
         - [0.4.9] Villager Audios
 
 - Release Date `06/04/2017`
 
 
-### Beta 0.8:
+### Alpha 0.8:
 - Updates
 
         - [0.7.1] Enemy AI
 
         - [0.7.2] Champions
-
-        - [0.7.3] Fog of War
 
         - [0.7.4] Portals
 
@@ -161,6 +161,15 @@ Any build contains a readme text file where all the build contents are defined. 
 
 
 - Release Date `15/05/2017`
+
+### Beta 0.9
+- Updates
+
+        - [0.8.1] Audio & Animation polished
+
+        - [0.8.2] All champions abilities polished
+
+        - [0.8.3] All key test reached
 
 
 ### Gold 1.0:
