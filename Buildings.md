@@ -475,3 +475,6 @@ As we explain before in this gameplay we are going to start playing at feudal ag
 * **Building Evolution**
   * **Upgraded From:** Guard Tower
 
+***
+
+## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/GDD) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Buildings)
