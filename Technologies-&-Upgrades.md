@@ -248,3 +248,51 @@ Most of buildings in Age of Empires II have the ability to upgrade and improve u
 
 ***
 
+* **Monastery:**
+ * **Trainable Unit:** Monk 
+
+* **Castle Age:**
+ * **Redemption:** Cost: 475 Gold, Researcht time: 50s, Effect: Once researched, it allows Monks and Missionaries to convert enemy siege weapons and buildings, except for Farms, Fish Traps, Castles, Monasteries, Walls, Gates, Town Centers, and Wonders.
+
+   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/8/83/Redemption.jpg/revision/latest?cb=20120621124626)
+
+ * **Atonement:** Cost: 325 Gold, Researcht time: 40s, Effect: Once researched, it enables Monks and Missionaries to convert enemy Monks and Missionaries.
+
+   ![](Once researched, it enables Monks and Missionaries to convert enemy Monks and Missionaries.)
+
+ * **Hebal Medicine:** Cost: 350 Gold, Researcht time: 35s, Effect:  Once researched, it increases the healing speed of garrisoned units by 300%, so they heal four times as fast.
+
+   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/0/05/Herbalmedicine.png/revision/latest?cb=20161223173034)
+
+ * **Heresy:** Cost: 150 Food 100 Gold, Researcht time: 50s, Effect: Once researched, Converted units/buildings die/are destroyed instead of taking the enemy's color
+
+
+   ![](http://vignette4.wikia.nocookie.net/ageofempires/images/7/7c/Heresy.png/revision/latest?cb=20161223171652)
+
+ * **Sanctity:** Cost: 120 Gold, Researcht time: 60s, Effect: Once researched, it increases the hit points of Monks and Missionaries by +15.
+
+   ![](http://vignette4.wikia.nocookie.net/ageofempires/images/6/68/Sanctity.jpg/revision/latest?cb=20120621124337)
+
+ * **Fervor:** Cost: 140 Gold, Researcht time: 50s, Effect: Once researched, it increases the movement speed of Monks and Missionaries by 15%.
+
+   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/f/fb/Fervor.jpg/revision/latest?cb=20120621124050)
+
+* **Imperial Age:**
+ * **Faith:** Cost: 750 Food 1000 Gold, Researcht time: 60s, Effect: Increases conversion resistance. The chance that a Monk has per second to complete the conversion is also lowered by 67%.
+
+   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/8/8b/Faith.jpg/revision/latest?cb=20120622095506)
+
+ * **Ilumination:** Cost: 120 Gold, Researcht time: 65s, Effect: Once researched, Monks and Missionaries need 46% less time to regain their faith after a successful conversion, enabling them to perform another conversion after 33 instead of 62 seconds.
+
+   ![](http://vignette1.wikia.nocookie.net/ageofempires/images/6/64/Illumination.jpg/revision/latest?cb=20120622094058)
+
+ * **Block Printing:** Cost: 200 Gold, Researcht time: 55s, Effect: Once researched, it increases the conversion range of Monks and Missionaries by +3.
+
+   ![](http://vignette4.wikia.nocookie.net/ageofempires/images/6/69/Blockprinting.jpg/revision/latest?cb=20120622093707)
+
+ * **Theocracy:** Cost: 200 Gold, Researcht time: 75s, Effect: Once researched, only one Monk or Missionary in a group needs to rest after a successful conversion instead of all of them.
+
+   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/2/25/Theocracy.png/revision/latest?cb=20161223172736)
+
+***
+
