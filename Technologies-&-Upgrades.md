@@ -333,4 +333,39 @@ Most of buildings in Age of Empires II have the ability to upgrade and improve u
 
 ***
 
+* **Castle:** 
+ * **Avaliable Units:** Conquistador, Longbowman
 
+* **Castle Age:**
+
+ * **Yaomen: (Britons)** Cost: 750 Wood 450 Gold, Researcht time: 60s, Effect: Once researched, it increases foot archer range by +1 and Tower attack by +2.
+
+   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/a/a6/CastleAgeUnique.png/revision/latest?cb=20131117122036)
+
+ * **Inquisition: (Spanish)** Cost: 100 Food 300 Gold, Researcht time: 40s, Effect: Once researched, it lowers the time their Monks and Missionaries need for a successful conversion. The minimum and maximum times needed for conversion are lowered by about 1 second for units and about 7 seconds for buildings.
+
+   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/a/a6/CastleAgeUnique.png/revision/latest?cb=20131117122036)
+
+* **Imperial Age:**
+
+ * **Hoardings** Cost: 400 Wood 400 Food, Researcht time: 75s, Effect: Once researched, it increases the hit points of Castles by 21%, making them even harder to take down, especially when combined with Masonry and Architecture.
+
+   ![](http://vignette4.wikia.nocookie.net/ageofempires/images/6/64/Hoardings.jpg/revision/latest?cb=20120621115549)
+
+ * **Sappers** Cost: 200 Gold 400 Food,  Researcht time: 10s, Effect:  Once researched, it grants Villagers +15 attack against buildings. That makes Villagers far more effective when it comes to destroying enemy buildings. 
+
+   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/f/f9/Sappers.jpg/revision/latest?cb=20120703152823)
+
+ * **Conscription** Cost: 150 Wood 150 Food, Researcht time: 60s, Effect: Once researched, Barracks, Archery Range, Stable, and Castle units train 33% faster
+
+   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/1/13/Conscription.jpg/revision/latest?cb=20120703141130)
+
+
+ * **Spies** Cost: 200 Gold per enemy Villager, Researcht time: 1s, Effect: Once researched, See enemy's Line of Sight
+
+   ![](http://vignette1.wikia.nocookie.net/ageofempires/images/b/bf/Spiestreason.jpg/revision/latest?cb=20120703141842)
+
+
+***
+ 
+## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/UI-Document) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Art-Bible)
