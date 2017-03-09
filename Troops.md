@@ -732,8 +732,133 @@ The Mangonel is a ranged siege unit in Age of Empires II that can be trained at 
     * **Upgrades Cost:** 800 Food 500 Gold
     * **Upgrades Time:** 75 s
 
- * **Mangonel:**
+ * **Capped Ram:**
 
+
+  ![](http://vignette3.wikia.nocookie.net/ageofempires/images/4/4c/CappedRamIcon.jpg/revision/latest?cb=20151204004258)
+
+The Capped Ram is a non-ranged siege unit in Age of Empires II that can be trained at the Siege Workshop once the Imperial Age is reached. Other than the Battering Ram, the head of the Ram is now capped with a metal head, thus making it stronger against buildings. 
+
+  * **Unit Info:**
+    * **Type:** Siege Unit
+    * **Civilitzation:** All civilizations
+    * **Age:** Imperial Age
+    * **Trained At:** Siege Worshop
+    * **Training Time:** 36s
+  * **Training Cost:** 
+    * **Wood:** 160
+    * **Gold:** 75
+  * **Stats:** 
+    * **Hit Points:** 200
+    * **Attack:** 3 mele
+    * **Attack Bonuses:** +150vs Buildings, +50 vs Siege Weapons
+    * **Rate Of Fire:** 5
+    * **Mele Armor:** -3
+    * **Pierce Armor:** 190
+    * **Armor Classes:** Siege Weapon, Ram(+1)
+    * **Speed:** 0.5
+    * **Garrison:** 5
+    * **Line Of Sight:** 3
+  * **Unit Evolution:**
+    * **Upgraded From:** Battering Ram
+    * **Upgrades To:** Siege Ram
+    * **Upgrades Cost:** 1000 Food 
+    * **Upgrades Time:** 75 s
+
+* **Onager:**
+
+  ![](http://vignette1.wikia.nocookie.net/ageofempires/images/c/c0/OnagerIcon.jpg/revision/latest?cb=20151204005506)
+
+The Onager is a ranged siege unit in Age of Empires II that can be trained at the Siege Workshop once the Imperial Age is reached. It is primarily used against large groups of enemies. Its high attack and splash damage make it a powerful unit, especially against archers and slow-moving units.
+
+  * **Unit Info:**
+    * **Type:** Siege Unit
+    * **Civilitzation:** All civilizations
+    * **Age:** Imperial Age
+    * **Trained At:** Siege Worshop
+    * **Training Time:** 46s
+  * **Training Cost:** 
+    * **Wood:** 160
+    * **Gold:** 135
+  * **Stats:** 
+    * **Hit Points:** 60
+    * **Attack:** 50 mele
+    * **Attack Bonuses:** +45 vs Buildings, +12 vs Siege Weapons
+    * **Rate Of Fire:** 6
+    * **Range:** 8
+    * **Minimum Range:** 3
+    * **Accuracy:** 100%
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 7
+    * **Armor Classes:** Siege Weapon
+    * **Speed:** 0.6
+    * **Line Of Sight:** 10
+  * **Unit Evolution:**
+    * **Upgraded From:** Mangonel
+    * **Upgrades To:** Siege Onager
+    * **Upgrades Cost:** 1450 Food 1000 Gold
+    * **Upgrades Time:** 150 s
+
+* **Siege Ram:**
+
+
+  ![](http://vignette1.wikia.nocookie.net/ageofempires/images/0/04/SiegeRamIcon.jpg/revision/latest?cb=20151204004619)
+
+The Siege Ram is a non-ranged siege unit in Age of Empires II that can be trained at the Siege Workshop once the Imperial Age is reached. The wet hides have been replaced by metal roof armor for increased durability and strength. It is stronger than the Capped Ram, slightly faster, has an increased splash damage radius, and can garrison up to six foot units (infantry, archers, or Villagers), but only infantry units improve the speed and attack against buildings. 
+
+  * **Unit Info:**
+    * **Type:** Siege Unit
+    * **Civilitzation:** All civilizations
+    * **Age:** Imperial Age
+    * **Trained At:** Siege Worshop
+    * **Training Time:** 36s
+  * **Training Cost:** 
+    * **Wood:** 160
+    * **Gold:** 75
+  * **Stats:** 
+    * **Hit Points:** 270
+    * **Attack:** 4 mele
+    * **Attack Bonuses:** +200vs Buildings, +65 vs Siege Weapons
+    * **Rate Of Fire:** 5
+    * **Mele Armor:** -3
+    * **Pierce Armor:** 195
+    * **Armor Classes:** Siege Weapon, Ram(+2)
+    * **Speed:** 0.6
+    * **Garrison:** 6
+    * **Line Of Sight:** 3
+  * **Unit Evolution:**
+    * **Upgraded From:** Capped Ram
+
+* **Siege Onager:**
+
+  ![](http://vignette1.wikia.nocookie.net/ageofempires/images/f/f1/SiegeOnagerIcon.jpg/revision/latest?cb=20151204005813)
+
+The Siege Onager is a ranged siege unit in Age of Empires II that can be trained at the Siege Workshop once the Imperial Age is reached. It is primarily used against large groups of enemies. Its high attack and splash damage make it a powerful unit, especially against archers and slow-moving units
+
+  * **Unit Info:**
+    * **Type:** Siege Unit
+    * **Civilitzation:** All civilizations
+    * **Age:** Imperial Age
+    * **Trained At:** Siege Worshop
+    * **Training Time:** 46s
+  * **Training Cost:** 
+    * **Wood:** 160
+    * **Gold:** 135
+  * **Stats:** 
+    * **Hit Points:** 70
+    * **Attack:** 75 mele
+    * **Attack Bonuses:** +60 vs Buildings, +12 vs Siege Weapons
+    * **Rate Of Fire:** 6
+    * **Range:** 8
+    * **Minimum Range:** 3
+    * **Accuracy:** 100%
+    * **Mele Armor:** 0
+    * **Pierce Armor:** 8
+    * **Armor Classes:** Siege Weapon
+    * **Speed:** 0.6
+    * **Line Of Sight:** 10
+  * **Unit Evolution:**
+    * **Upgraded From:** Onager
 
 ***
 
