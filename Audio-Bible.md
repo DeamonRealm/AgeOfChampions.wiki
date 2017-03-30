@@ -7,7 +7,7 @@ The music included in this document it’s not made by use, all the credits to M
 
 The music itself it was composed by Stephen Rippy and Mc Mullan.
 
-##Themes 
+## Themes 
 Our game is set in the Middle Ages, so we will try to reproduce this age using multiple instruments from there like the harp, the lute, the flute, percussion instruments …  with a harmonic type of music. All these decisions are made to give the player the feeling of being in a completely different age increasing by a lot the gaming experience. 
  
 This list shows the themes we will be using in our game and when:
@@ -22,7 +22,7 @@ This list shows the themes we will be using in our game and when:
 
 -[Losing song](https://drive.google.com/open?id=0B6bSeQDw7KQcaGdKemprVl81WXM): As AOE2_DefeatMusic will be reproduced when the player lose the game.
 
-##Sound Effects 
+## Sound Effects 
 We will in the future create new sound effects for our new champs.
 This list shows the sound effects we will be using in our game and when:
 
@@ -36,7 +36,7 @@ This list shows the sound effects we will be using in our game and when:
 
 -[Effects](https://drive.google.com/drive/folders/0B6bSeQDw7KQcYzdlWjZua1pGdU0): All the SFX for game objects and environment.
 
-##Technical Guidelines
+## Technical Guidelines
 Software we will be using are:
 
 -Audacity.
