@@ -133,17 +133,6 @@ Most of buildings in Age of Empires II have the ability to upgrade and improve u
 
 ***
 
-* **Market:**
-  * **Trainable Unit:** Trade Cart on Feudal Age
-
-* **Castle Age:**
-
-  * **Caravan:** Cost: 200 Gold 200 Food, Researcht time: 40s, Effect: Once researched, it allows Trade Carts and Trade Cogs to gather gold more quickly by moving 50% faster.
-
-    ![](http://vignette4.wikia.nocookie.net/ageofempires/images/4/41/CaravanII.png/revision/latest?cb=20170104073941)
-
-***
-
 * **Blacksmith:**
 
 * **Feudal Age:**
@@ -319,16 +308,6 @@ Most of buildings in Age of Empires II have the ability to upgrade and improve u
  * **Architecture:** Required Research: Masonry Cost: 200 Wood 300 Food, Researcht time: 70s, Effect: Once researched, it strengthens buildings by providing +10% hit points, +1 armor, +1 pierce armor, and +3 building armor.
 
    ![](http://vignette2.wikia.nocookie.net/ageofempires/images/1/12/Architecture.jpg/revision/latest?cb=20120621115708)
-
-
- * **Siege Engineers:** Cost: 200 Gold, Researcht time: 75s, Effect: Once researched, it increases the range of siege units by +1 (except Rams) as well as their attack against buildings by +20%
-
-   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/c/c2/Siegeengineers.jpg/revision/latest?cb=20120621122837)
-
-
- * **Arrowalita:** Cost: 250 Wood 250 Food, Researcht time: 25s, Effect: Once researched, it gives Watch Towers/Guard Towers/Keeps +1/+2/+3 attack.
-
-   ![](http://vignette1.wikia.nocookie.net/ageofempires/images/7/76/Arrowlits.jpg/revision/latest?cb=20151117195607)
 
 
 ***
