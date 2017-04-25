@@ -142,61 +142,6 @@ As we explain before in this gameplay we are going to start playing at feudal ag
    * **Armor Classes:** Building, Standard Building
    * **Line of Sight:** 6
 
-* **Palisade Wall:**
-
- ![](http://vignette2.wikia.nocookie.net/ageofempires/images/d/d8/Palisadewallicon.png/revision/latest?cb=20170112124139)
-
-* **Building Info:**
-   * **Type:** Wall
-   * **Civilizations:** All civilizations
-   * **Use:** delay enemy units
-   * **Construction Time:** 6s
-* **Cost:**
-   * **Wood:** 2
-* **Stats:**
-  * **Hit Points:** 250
-   * **Mele Armor:** 2
-   * **Pierce Armor:** 5
-   * **Armor Classes:** Building, Standard Building, Wall and Gate
-   * **Line of Sight:** 2
-
-* **Outpost:**
-
- ![](http://vignette1.wikia.nocookie.net/ageofempires/images/c/c3/Outposticon.png/revision/latest?cb=20170112091400)
-
-* **Building Info:**
-   * **Type:** Tower
-   * **Civilizations:** All civilizations
-   * **Use:** Watches its sorroundings
-   * **Construction Time:** 15s
-* **Cost:**
-   * **Wood:** 25
-   * **Stone:** 5
-* **Stats:**
-  * **Hit Points:** 500
-   * **Mele Armor:** 0
-   * **Pierce Armor:** 0
-   * **Armor Classes:** Building, Standard Building, Wall and Gate
-   * **Line of Sight:** Feudal Age 8, Castle Age 10, Imperial Age 12
-
-* **Market:**
-
- ![](http://vignette3.wikia.nocookie.net/ageofempires/images/a/ac/Marketicon.png/revision/latest?cb=20170104065202)
-
-* **Building Info:**
-   * **Type:** Economic
-   * **Civilizations:** All civilizations
-   * **Use:** Exchange and send resources, Trade with trade carts, Researc trade improvements
-   * **Construction Time:** 50s
-* **Cost:**
-   * **Wood:** 175
-* **Stats:**
-  * **Hit Points:** Feudal Age 1800, Castle Age 2100, Imperial Age 2100
-   * **Mele Armor:** Feudal Age 1, Castle Age 2, Imperial Age 3
-   * **Pierce Armor:** Feudal Age 8, Castle Age 9, Imperial Age 10
-   * **Armor Classes:** Building, Standard Building
-   * **Line of Sight:** 6
-
 * **Blacksmith:**
 
  ![](http://vignette3.wikia.nocookie.net/ageofempires/images/c/ce/Blacksmithicon.png/revision/latest?cb=20170105071141)
@@ -255,58 +200,6 @@ As we explain before in this gameplay we are going to start playing at feudal ag
    * **Armor Classes:** Building, Standard Building
    * **Line of Sight:** 6
 
-* **Stone Wall:**
-
- ![](http://vignette2.wikia.nocookie.net/ageofempires/images/d/d8/Palisadewallicon.png/revision/latest?cb=20170112124139)
-
-* **Building Info:**
-   * **Type:** Wall
-   * **Civilizations:** All civilizations
-   * **Use:** delay enemy units
-   * **Construction Time:** 10s
-* **Cost:**
-   * **Stone:** 5
-* **Stats:**
-  * **Hit Points:** Feudal Age 900, Castle Age 1800, Imperial Age 1800
-   * **Mele Armor:** 8
-   * **Pierce Armor:** 10
-   * **Armor Classes:** Building(+16), Standard Building,Stone defense, Wall and Gate
-   * **Line of Sight:** 2
-* **Building Evolution**
-  * **Upgrade to:** Fortifierd Wall 
-  * **Upgrade cost:** 200 Food, 100 Wood
-  * **Upgrade time:** 50s
-
-* **Watch Tower:**
-
- ![](http://vignette3.wikia.nocookie.net/ageofempires/images/f/fd/Watchtowericon.png/revision/latest?cb=20170122055406)
-
-* **Building Info:**
-   * **Type:** Tower
-   * **Civilizations:** All civilizations
-   * **Use:** Attack enemies at sight
-   * **Construction Time:** 80s
-* **Cost:**
-   * **Wood:** 25
-   * **Stone:** 125
-* **Stats:**
-  * **Hit Points:** 1020
-   * **Garrison:** 5
-   * **Attack:** 5  pierce
-   * **Attack Bonuses:** +2 vs Spearmen
-   * **Rate of fire:** 2.03
-   * **Range:** 8
-   * **Minimum Range:** 1
-   * **Accuracy:** 100%
-   * **Mele Armor:** 1
-   * **Pierce Armor:** 7
-   * **Armor Classes:** Building(+16), Standard Building,Stone defense
-   * **Line of Sight:** 10
-* **Building Evolution**
-  * **Upgrade to:** Guard Tower 
-  * **Upgrade cost:** 100 Food, 250 Wood
-  * **Upgrade time:** 30s
-
 ***
 
 * **Castle Age**
@@ -348,25 +241,6 @@ As we explain before in this gameplay we are going to start playing at feudal ag
    * **Armor Classes:** Building, Standard Building
    * **Line of Sight:** 6
 
-* **Siege Workshop:**
-
- ![](http://vignette3.wikia.nocookie.net/ageofempires/images/2/20/Siegeworkshopicon.png/revision/latest?cb=20170108083633)
-
-* **Building Info:**
-   * **Type:** Military
-   * **Civilizations:** All civilizations
-   * **Use:** trains and upgrades siege units
-   * **Construction Time:** 40s
-* **Cost:**
-   * **Wood:** 200
-* **Stats:**
-  * **Hit Points:** Castle Age 1800, Imperial Age 2100
-   * **Garrison:** 10
-   * **Mele Armor:** Castle Age 2, Imperial Age 3
-   * **Pierce Armor:** Castle Age 9, Imperial Age 10
-   * **Armor Classes:** Building, Standard Building
-   * **Line of Sight:** 6
-
 * **Castle:**
 
  ![](http://vignette2.wikia.nocookie.net/ageofempires/images/6/6e/Castleicon.png/revision/latest?cb=20170110192133)
@@ -392,56 +266,6 @@ As we explain before in this gameplay we are going to start playing at feudal ag
    * **Armor Classes:** Building(+8), Standard Building,Castle
    * **Line of Sight:** 11
 
-* **Fortified Wall:**
-
- ![](http://vignette4.wikia.nocookie.net/ageofempires/images/c/cb/Stonewallicon.png/revision/latest?cb=20170121153459)
-
-* **Building Info:**
-   * **Type:** Wall
-   * **Civilizations:** All civilizations
-   * **Use:** delay enemy units
-   * **Construction Time:** 10s
-* **Cost:**
-   * **Stone:** 5
-* **Stats:**
-  * **Hit Points:** 3000
-   * **Mele Armor:** 12
-   * **Pierce Armor:** 12
-   * **Armor Classes:** Building(+24), Standard Building,Stone defense, Wall and Gate
-   * **Line of Sight:** 2
-* **Building Evolution**
-  * **Upgrade From:** Stone Wall 
-
-* **Guard Tower:**
-
- ![](http://vignette3.wikia.nocookie.net/ageofempires/images/f/fd/Watchtowericon.png/revision/latest?cb=20170122055406)
-
-* **Building Info:**
-   * **Type:** Tower
-   * **Civilizations:** All civilizations
-   * **Use:** Attacks enemies at sight
-   * **Construction Time:** 80s
-* **Cost:**
-   * **Wood:** 25
-   * **Stone:** 125
-* **Stats:**
-  * **Hit Points:** 1500
-   * **Garrison:** 5
-   * **Attack:** 7  pierce
-   * **Attack Bonuses:** +2 vs Spearmen
-   * **Rate of fire:** 2.03
-   * **Range:** 8
-   * **Minimum Range:** 1
-   * **Accuracy:** 100%
-   * **Mele Armor:** 2
-   * **Pierce Armor:** 8
-   * **Armor Classes:** Building, Standard Building,Castle
-   * **Line of Sight:** 10
-* **Building Evolution**
-  * **Upgraded From:** Watch Tower
-  * **Upgraded to:** Keep
-  * **Upgrade cost:** 500 Food, 350 Wood
-  * **Upgrade time:** 75s
 
 ***
 
