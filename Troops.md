@@ -34,18 +34,15 @@ Is a civilian unit in Age of Empires II that can be trained at the Town Center. 
    * **Civilitzation:** All civilizations
    * **Age:** Dark Age
    * **Trained At:** Town Center
-   * **Training Time:** 25s
+   * **Training Time:** 3s
  * **Training Cost:** 
    * **Food:** 50
  * **Stats:** 
    * **Hit Points:** 25
    * **Attack:** 3 melee
-   * **Attack Bonuses:** +6 vs Stone Defense | +3 vs Buildings
    * **Rate Of Fire:** 2.03
    * **Range:** 0
-   * **Mele Armor:** 0
-   * **Range:** 0
-   * **Pierce Armor:** 0
+   * **Defense:** 0
    * **Speed:** 0.8
    * **Line Of Sight:** 4
 
@@ -64,7 +61,7 @@ The Militia is an infantry unit in Age of Empires II that can be trained at the 
     * **Civilitzation:** All civilizations
     * **Age:** Dark Age
     * **Trained At:** Barracks
-    * **Training Time:** 21s
+    * **Training Time:** 8s
   * **Training Cost:** 
     * **Food:** 60
     * **Gold:** 20
@@ -72,9 +69,7 @@ The Militia is an infantry unit in Age of Empires II that can be trained at the 
     * **Hit Points:** 40
     * **Attack:** 4 melee
     * **Rate Of Fire:** 2.03
-    * **Mele Armor:** 0
-    * **Range:** 0
-    * **Pierce Armor:** 1
+    * **Defense:** 1
     * **Speed:** 0.9
     * **Line Of Sight:** 4
   * **Unit Evolution:** 
@@ -93,14 +88,13 @@ The Man-at-Arms is an infantry unit in Age of Empires II that can be trained at 
     * **Civilitzation:** All civilizations
     * **Age:** Feudal Age
     * **Trained At:** Barracks
-    * **Training Time:** 21s
+    * **Training Time:** 8s
   * **Training Cost:** 
     * **Food:** 60
     * **Gold:** 20
   * **Stats:** 
     * **Hit Points:** 45
     * **Attack:** 6 melee
-    * **Attack Bonuses:** +2 vs Eagle Warrior | +2 vs Standard Building
     * **Rate Of Fire:** 2.03
     * **Mele Armor:** 0
     * **Pierce Armor:** 1
@@ -124,17 +118,15 @@ The Long Swordsman is an infantry unit in Age of Empires II that can be trained 
     * **Civilitzation:** All civilizations
     * **Age:** Castle Age
     * **Trained At:** Barracks
-    * **Training Time:** 21s
+    * **Training Time:** 8s
   * **Training Cost:** 
     * **Food:** 60
     * **Gold:** 20
   * **Stats:** 
     * **Hit Points:** 60
     * **Attack:** 9 melee
-    * **Attack Bonuses:** +6 vs Eagle Warrior | +3 vs Standard Building
     * **Rate Of Fire:** 2.03
-    * **Mele Armor:** 0
-    * **Pierce Armor:** 1
+    * **Defense:** 1
     * **Armor Classes:** Infantry
     * **Speed:** 0.9
     * **Line Of Sight:** 4
@@ -155,17 +147,15 @@ The Champion is an infantry unit in Age of Empires II that can be trained at the
     * **Civilitzation:** All civilizations
     * **Age:** Imperial Age
     * **Trained At:** Barracks
-    * **Training Time:** 21s
+    * **Training Time:** 8s
   * **Training Cost:** 
     * **Food:** 60
     * **Gold:** 20
   * **Stats:** 
     * **Hit Points:** 70
     * **Attack:** 13 melee
-    * **Attack Bonuses:** +8 vs Eagle Warrior | +4 vs Standard Building
     * **Rate Of Fire:** 2.03
-    * **Mele Armor:** 1
-    * **Pierce Armor:** 1
+    * **Defense:** 1
     * **Armor Classes:** Infantry
     * **Speed:** 0.9
     * **Line Of Sight:** 5
@@ -183,17 +173,15 @@ The Spearman is an infantry unit in Age of Empires II that can be trained at the
     * **Civilitzation:** All civilizations
     * **Age:** Feudal Age
     * **Trained At:** Barracks
-    * **Training Time:** 21s
+    * **Training Time:** 8s
   * **Training Cost:** 
     * **Wood:** 25
     * **Food:** 35
   * **Stats:** 
     * **Hit Points:** 45
     * **Attack:** 3 melee
-    * **Attack Bonuses:** +15 vs Cavalry | +15 vs War Elephant |+9 vs Camel | +1 vs Eagle Warrior | +1 vs Standard Building
     * **Rate Of Fire:** 3.03
-    * **Mele Armor:** 0
-    * **Pierce Armor:** 0
+    * **Defense:** 0
     * **Armor Classes:** Infantry Spearman
     * **Speed:** 1
     * **Line Of Sight:** 4
@@ -213,17 +201,15 @@ The Pikeman is an infantry unit in Age of Empires II that can be trained at the 
     * **Civilitzation:** All civilizations
     * **Age:** Castle Age
     * **Trained At:** Barracks
-    * **Training Time:** 22s
+    * **Training Time:** 8s
   * **Training Cost:** 
     * **Wood:** 25
     * **Food:** 35
   * **Stats:** 
     * **Hit Points:** 55
     * **Attack:** 4 melee
-    * **Attack Bonuses:** +25 vs War Elephant | +22 vs Cavalry | +16 vs Camel | +1 vs Eagle Warrior |+1 vs Standard Building
     * **Rate Of Fire:** 3.05
-    * **Mele Armor:** 0
-    * **Pierce Armor:** 0
+    * **Defense:** 0
     * **Armor Classes:** Infantry Spearman
     * **Speed:** 1
     * **Line Of Sight:** 4
@@ -244,17 +230,15 @@ The Halberdier is an infantry unit in Age of Empires II: The Conquerors that can
     * **Civilitzation:** All civilizations
     * **Age:** Imperial Age
     * **Trained At:** Barracks
-    * **Training Time:** 22s
+    * **Training Time:** 8s
   * **Training Cost:** 
     * **Wood:** 25
     * **Food:** 35
   * **Stats:** 
     * **Hit Points:** 60
     * **Attack:** 6 melee
-    * **Attack Bonuses:** +32 vs Cavalry | +28 vs War Elephant | +17 vs Camel | +1 vs Eagle Warrior | +1 vs Standard Building
     * **Rate Of Fire:** 3.05
-    * **Mele Armor:** 0
-    * **Pierce Armor:** 0
+    * **Defense:** 0
     * **Armor Classes:** Infantry Spearman
     * **Speed:** 1
     * **Line Of Sight:** 4
@@ -277,20 +261,17 @@ The Archer is an archer unit in Age of Empires II that can be trained at the Arc
     * **Civilitzation:** All civilizations
     * **Age:** Feudal Age
     * **Trained At:** Archery Range
-    * **Training Time:** 35s
+    * **Training Time:** 10s
   * **Training Cost:** 
     * **Wood:** 25
     * **Gold:** 45
   * **Stats:** 
     * **Hit Points:** 30
     * **Attack:** 4 pierce
-    * **Attack Bonuses:** +3 vs Spearman
     * **Rate Of Fire:** 2.03
     * **Frame Delay:** 5
     * **Range:** 4
-    * **Accuracy:** 80%
-    * **Mele Armor:** 0
-    * **Pierce Armor:** 1
+    * **Defense:** 1
     * **Speed:** 0.96
     * **Line Of Sight:** 6
   * **Unit Evolution:** 
@@ -309,20 +290,17 @@ The Crossbowman is an archer unit in Age of Empires II that can be trained at th
     * **Civilitzation:** All civilizations
     * **Age:** Castle Age
     * **Trained At:** Archery Range
-    * **Training Time:** 27s
+    * **Training Time:** 9s
   * **Training Cost:** 
     * **Wood:** 25
     * **Gold:** 45
   * **Stats:** 
     * **Hit Points:** 35
     * **Attack:** 5 pierce
-    * **Attack Bonuses:** +3 vs Spearman
     * **Rate Of Fire:** 2.03
     * **Frame Delay:** 5
     * **Range:** 5
-    * **Accuracy:** 85%
-    * **Mele Armor:** 0
-    * **Pierce Armor:** 0
+    * **Defense:** 0
     * **Speed:** 0.96
     * **Line Of Sight:** 7
   * **Unit Evolution:** 
@@ -342,20 +320,17 @@ The Arbalest is an archer unit in Age of Empires II that can be trained at the A
     * **Civilitzation:** All civilizations
     * **Age:** Imperial Age
     * **Trained At:** Archery Range
-    * **Training Time:** 27s
+    * **Training Time:** 9s
   * **Training Cost:** 
     * **Wood:** 25
     * **Gold:** 45
   * **Stats:** 
     * **Hit Points:** 40
     * **Attack:** 6 pierce
-    * **Attack Bonuses:** +3 vs Spearman
     * **Rate Of Fire:** 2.03
     * **Frame Delay:** 5
     * **Range:** 5
-    * **Accuracy:** 90%
-    * **Mele Armor:** 0
-    * **Pierce Armor:** 0
+    * **Defense:** 0
     * **Speed:** 0.96
     * **Line Of Sight:** 7
   * **Unit Evolution:** 
@@ -372,20 +347,17 @@ The Skirmisher is an anti-archer ranged unit in Age of Empires II that can be tr
     * **Civilitzation:** All civilizations
     * **Age:** Feudal Age
     * **Trained At:** Archery Range
-    * **Training Time:** 22s
+    * **Training Time:** 8s
   * **Training Cost:** 
     * **Wood:** 35
     * **Food:** 25
   * **Stats:** 
     * **Hit Points:** 30
     * **Attack:** 2 pierce
-    * **Attack Bonuses:** +3 vs Spearman | +3 vs Spearman
     * **Rate Of Fire:** 3.05
     * **Frame Delay:** 5
     * **Range:** 4
-    * **Accuracy:** 90%
-    * **Mele Armor:** 0
-    * **Pierce Armor:** 3
+    * **Defense:** 3
     * **Speed:** 0.96
     * **Line Of Sight:** 6
   * **Unit Evolution:** 
@@ -404,20 +376,17 @@ The Elite Skirmisher is an anti-archer ranged unit in Age of Empires II that can
     * **Civilitzation:** All civilizations
     * **Age:** Feudal Age
     * **Trained At:** Archery Range
-    * **Training Time:** 22s
+    * **Training Time:** 8s
   * **Training Cost:** 
     * **Wood:** 35
     * **Food:** 25
   * **Stats:** 
     * **Hit Points:** 35
     * **Attack:** 3 pierce
-    * **Attack Bonuses:** +4 vs Spearman | +3 vs Archer | +2 vs Cavalry Archer
     * **Rate Of Fire:** 3.05
     * **Frame Delay:** 5
     * **Range:** 5
-    * **Accuracy:** 90%
-    * **Mele Armor:** 0
-    * **Pierce Armor:** 4
+    * **Defense:** 4
     * **Speed:** 0.96
     * **Line Of Sight:** 7
   * **Unit Evolution:** 
@@ -437,20 +406,16 @@ The Cavalry Archer is a mounted archer unit in Age of Empires II that can be tra
     * **Civilitzation:** Aztecs Incas Mayans
     * **Age:** Castle Age
     * **Trained At:** Archery Range
-    * **Training Time:** 34s
+    * **Training Time:** 10s
   * **Training Cost:** 
     * **Wood:** 40
     * **Good:** 60
   * **Stats:** 
     * **Hit Points:** 50
     * **Attack:** 6 pierce
-    * **Attack Bonuses:** +2 vs Spearman 
     * **Rate Of Fire:** 2.03
-    * **Frame Delay:** 10
     * **Range:** 4
-    * **Accuracy:** 50%
-    * **Mele Armor:** 0
-    * **Pierce Armor:** 0
+    * **Defense:** 0
     * **Armor Classes:** Archer Cavalry Archer Cavalry
     * **Speed:** 1.4
     * **Line Of Sight:** 5
@@ -467,23 +432,19 @@ The Heavy Cavalry Archer is a mounted archer unit in Age of Empires II that can 
 
   * **Unit Info:**
     * **Type:** Cavalry Archer
-    * **Civilitzation:** All except Aztecs Incas Italians Malay Mayans Portuguese Teutons Vikings
     * **Age:** Imperial Age
     * **Trained At:** Archery Range
-    * **Training Time:** 27s
+    * **Training Time:** 9s
   * **Training Cost:** 
     * **Wood:** 40
     * **Gold:** 60
   * **Stats:** 
     * **Hit Points:** 60
     * **Attack:** 7 pierce
-    * **Attack Bonuses:** +2 vs Spearman 
     * **Rate Of Fire:** 2.03
     * **Frame Delay:** 10
     * **Range:** 4
-    * **Accuracy:** 50%
-    * **Mele Armor:** 1
-    * **Pierce Armor:** 0
+    * **Defense:** 1
     * **Armor Classes:** Archer Cavalry Archer Cavalry
     * **Speed:** 1.4
     * **Line Of Sight:** 6
@@ -506,7 +467,7 @@ The Knight is a heavy cavalry unit in Age of Empires II that can be trained at t
     * **Civilitzation:** All civilizations
     * **Age:** Castle Age
     * **Trained At:** Stable
-    * **Training Time:** 30s
+    * **Training Time:** 10s
   * **Training Cost:** 
     * **Food:** 60
     * **Gold:** 75
@@ -533,7 +494,7 @@ The Knight is a heavy cavalry unit in Age of Empires II that can be trained at t
     * **Civilitzation:** All civilizations
     * **Age:** Imperial Age
     * **Trained At:** Stable
-    * **Training Time:** 30s
+    * **Training Time:** 10s
   * **Training Cost:** 
     * **Food:** 60
     * **Gold:** 75
@@ -541,8 +502,7 @@ The Knight is a heavy cavalry unit in Age of Empires II that can be trained at t
     * **Hit Points:** 120
     * **Attack:** 12 mele
     * **Rate Of Fire:** 1.83
-    * **Mele Armor:** 2
-    * **Pierce Armor:** 2
+    * **Defense:** 2
     * **Armor Classes:** Cavalry
     * **Speed:** 1.35
     * **Line Of Sight:** 4
@@ -563,7 +523,7 @@ The Paladin is a heavy cavalry unit in Age of Empires II that can be trained at 
     * **Civilitzation:** All civilizations
     * **Age:** Imperial Age
     * **Trained At:** Stable
-    * **Training Time:** 30s
+    * **Training Time:** 10s
   * **Training Cost:** 
     * **Food:** 60
     * **Gold:** 75
@@ -571,8 +531,7 @@ The Paladin is a heavy cavalry unit in Age of Empires II that can be trained at 
     * **Hit Points:** 160
     * **Attack:** 14 mele
     * **Rate Of Fire:** 1.93
-    * **Mele Armor:** 2
-    * **Pierce Armor:** 3
+    * **Defense:** 3
     * **Armor Classes:** Cavalry
     * **Speed:** 1.35
     * **Line Of Sight:** 5
@@ -593,15 +552,15 @@ The Monk is a special unit in Age of Empires II that can be trained at the Monas
  * **Type:** Monk, Healer
  * **Age:** Castle Age
  * **Trained At:** Monastery
- * **Training Time:** 51s
+ * **Training Time:** 10s
 * **Training Cost:**
  * **Gold:** 100
 * **Stats**
  * **Hit Points:** 30
- * **Rate Of Fire:** 62
+ * **Attack Healing:** 5
+ * **Rate Of Fire:** 3.05
  * **Range:** 9
- * **Mele Armor:** 0
- * **Pierce Armor:** 0
+ * **Defense:** 0
  * **Armor Classes:** Monk
  * **Speed:** 0.7
  * **Line of Sight:** 11
@@ -621,7 +580,7 @@ The Longbowman is the unique unit of the Britons in Age of Empires II. It is a f
  * **Civilization:** Britons
  * **Age:** Castle Age
  * **Trained At:** Castle
- * **Training Time:** 18s
+ * **Training Time:** 3s
 * **Training Cost:**
  * **Gold:** 40
  * **Wood:** 35
@@ -631,8 +590,7 @@ The Longbowman is the unique unit of the Britons in Age of Empires II. It is a f
  * **Rate Of Fire:** 2.03
  * **Frame Delay:** 5
  * **Range:** 5, 6 (elite)
- * **Mele Armor:** 0
- * **Pierce Armor:** 0, 1(elite)
+ * **Defense:** 1
  * **Armor Classes:** Archer, Unique Unit
  * **Speed:** 0.96
  * **Line of Sight:** 7, 8 (Elite)
@@ -659,13 +617,10 @@ The Conquistador is the unique unit of the Spanish in Age of Empires II: The Con
 * **Stats**
  * **Hit Points:** 55, 70(elite)
  * **Attack:** 16, 18(elite) pierce
- * **Attack Bonuses:** +4, +6(elite) vs Ram | +2(elite) vs Building
  * **Rate Of Fire:** 2.93
  * **Frame Delay:** 4
  * **Range:** 6
- * **Accuracy:** 65%, 70%(elite)
- * **Mele Armor:** 2
- * **Pierce Armor:** 2
+ * **Defense:** 2
  * **Armor Classes:** Archer, Cavalry, Gunpowder Unit, Unique Unit
  * **Speed:** 1.3
  * **Line of Sight:** 8, 9 (Elite)
