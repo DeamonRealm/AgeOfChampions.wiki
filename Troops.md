@@ -136,6 +136,34 @@ The Long Swordsman is an infantry unit in Age of Empires II that can be trained 
     * **Upgrade Cost:** 300 Food, 100 Gold
     * **Upgrade Time:** 75s
 
+* **Two-Handed Swordman:**
+
+ ![](https://vignette1.wikia.nocookie.net/ageofempires/images/5/5c/2HandedswordsmanIcon.jpg/revision/latest?cb=20151202185935)
+
+The Two-Handed Swordman can be trained at the Barracks once the Imperial Age is reached. It is the fourth tier upgrade of the Militia line. 
+
+  * **Unit Info:**
+    * **Type:** Infantry
+    * **Civilitzation:** All civilizations
+    * **Age:** Imperial Age
+    * **Trained At:** Barracks
+    * **Training Time:** 8s
+  * **Training Cost:** 
+    * **Food:** 60
+    * **Gold:** 20
+  * **Stats:** 
+    * **Hit Points:** 60
+    * **Attack:** 12 melee
+    * **Rate Of Fire:** 2.03
+    * **Defense:** 1
+    * **Armor Classes:** Infantry
+    * **Speed:** 0.9
+    * **Line Of Sight:** 5
+  * **Unit Evolution:** 
+    * **Upgrades from:** Long Swordman
+    * **Upgrades to:** Champion
+    * **Upgrade Cost:** 750 Food, 350 Gold
+    * **Upgrade Time:** 75s
 * **Champion:**
 
  ![](http://vignette3.wikia.nocookie.net/ageofempires/images/7/71/LongswordsManIcon.jpg/revision/latest?cb=20151202185246)
