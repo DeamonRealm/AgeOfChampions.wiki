@@ -41,29 +41,6 @@ Most of buildings in Age of Empires II have the ability to upgrade and improve u
 
 ***
 
-* **Mill**
-
-* **Feudal Age:**
-
- * **Horse Collar:** Cost: 75 Wood 75 Food, Researcht time: 20s, Effect: Farms provide +75 food (for a total of 250) before they need to be reseeded.
-
-   ![](http://vignette1.wikia.nocookie.net/ageofempires/images/5/5a/Horsecollar.jpg/revision/latest?cb=20120702085619)
-
-* **Castle Age:**
-
- * **Heavy Plow:** Cost: 125 Wood 125 Food, Researcht time: 40s, Effect: it gives Farms +125 food (for a total of 375) and allows Villagers to carry +1 food.
-
-   ![](http://vignette4.wikia.nocookie.net/ageofempires/images/b/b0/Heavyplow.jpg/revision/latest?cb=20120703074443)
-
-* **Imperial Age:**
-
- * **Crop Rotation:** Cost: 250 Wood 250 Food, Researcht time: 70s, Effect: Once researched, it gives Farms +175 food (for a total of 550) before they need to be reseeded.
-
-
-   ![](http://vignette4.wikia.nocookie.net/ageofempires/images/2/21/Croprotation.jpg/revision/latest?cb=20120703111821)
-
-***
-
 * **Lumber Camp**
 
 * **Feudal Age:**
