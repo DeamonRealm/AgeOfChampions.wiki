@@ -92,24 +92,6 @@ Most of buildings in Age of Empires II have the ability to upgrade and improve u
 
 * **Trainable Unit:** Militia, Man-at-arms, Spearman on Feudal Age. Long Swordman, Pikeman on Castle Age. Two-handed Swordsman, Halberdier, Champion on Imperial Age. 
 
-* **Feudal Age:**
-
- * **Tracking:** Cost: 50 Food, Researcht time: 35s, Effect: Once researched, it increases the Line of Sight of all infantry units by +2.
-
-   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/f/f3/Tracking.jpg/revision/latest?cb=20120623071409)
-
-* **Castle Age:**
-
- * **Squires:** Cost: 100 Food, Researcht time: 40s, Effect: Once researched, it increases infantry speed by +10%.
-
-   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/5/51/Squires.jpg/revision/latest?cb=20120623072311)
-
- * **Arson:** Cost: 50 Gold 150 Food, Researcht time: 25s, Effect: Once researched, it increases the attack of all infantry units against buildings by +2.
-
-   ![](http://vignette4.wikia.nocookie.net/ageofempires/images/6/68/Arson.jpg/revision/latest?cb=20170107072051)
-
-***
-
 * **Blacksmith:**
 
 * **Feudal Age:**
@@ -190,10 +172,6 @@ Most of buildings in Age of Empires II have the ability to upgrade and improve u
 
    ![](http://vignette4.wikia.nocookie.net/ageofempires/images/9/94/Thumb_Ring.png/revision/latest?cb=20170108072040)
 
-* **Parthian Tactica:** Cost: 250 Gold 200 Food, Researcht time: 65s, Effect: Once researched, it improves Cavalry Archers, increasing their armor by +1/+2 and giving them an attack bonus of +4 against Pikemen.
-
-   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/9/9f/Parthian-Tactics.jpg/revision/latest?cb=20130316175658)
-
 ***
 
 * **Stable:** 
@@ -211,116 +189,6 @@ Most of buildings in Age of Empires II have the ability to upgrade and improve u
   * **Husbandry:** Cost: 150 Food, Researcht time: 40s, Effect: Once researched, it increases cavalry speed by +10%.
 
    ![](http://vignette1.wikia.nocookie.net/ageofempires/images/3/39/Husbandry.jpg/revision/latest?cb=20120625085019)
-
-***
-
-* **Monastery:**
- * **Trainable Unit:** Monk 
-
-* **Castle Age:**
- * **Redemption:** Cost: 475 Gold, Researcht time: 50s, Effect: Once researched, it allows Monks and Missionaries to convert enemy siege weapons and buildings, except for Farms, Fish Traps, Castles, Monasteries, Walls, Gates, Town Centers, and Wonders.
-
-   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/8/83/Redemption.jpg/revision/latest?cb=20120621124626)
-
- * **Atonement:** Cost: 325 Gold, Researcht time: 40s, Effect: Once researched, it enables Monks and Missionaries to convert enemy Monks and Missionaries.
-
-   ![](Once researched, it enables Monks and Missionaries to convert enemy Monks and Missionaries.)
-
- * **Hebal Medicine:** Cost: 350 Gold, Researcht time: 35s, Effect:  Once researched, it increases the healing speed of garrisoned units by 300%, so they heal four times as fast.
-
-   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/0/05/Herbalmedicine.png/revision/latest?cb=20161223173034)
-
- * **Heresy:** Cost: 150 Food 100 Gold, Researcht time: 50s, Effect: Once researched, Converted units/buildings die/are destroyed instead of taking the enemy's color
-
-
-   ![](http://vignette4.wikia.nocookie.net/ageofempires/images/7/7c/Heresy.png/revision/latest?cb=20161223171652)
-
- * **Sanctity:** Cost: 120 Gold, Researcht time: 60s, Effect: Once researched, it increases the hit points of Monks and Missionaries by +15.
-
-   ![](http://vignette4.wikia.nocookie.net/ageofempires/images/6/68/Sanctity.jpg/revision/latest?cb=20120621124337)
-
- * **Fervor:** Cost: 140 Gold, Researcht time: 50s, Effect: Once researched, it increases the movement speed of Monks and Missionaries by 15%.
-
-   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/f/fb/Fervor.jpg/revision/latest?cb=20120621124050)
-
-* **Imperial Age:**
- * **Faith:** Cost: 750 Food 1000 Gold, Researcht time: 60s, Effect: Increases conversion resistance. The chance that a Monk has per second to complete the conversion is also lowered by 67%.
-
-   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/8/8b/Faith.jpg/revision/latest?cb=20120622095506)
-
- * **Ilumination:** Cost: 120 Gold, Researcht time: 65s, Effect: Once researched, Monks and Missionaries need 46% less time to regain their faith after a successful conversion, enabling them to perform another conversion after 33 instead of 62 seconds.
-
-   ![](http://vignette1.wikia.nocookie.net/ageofempires/images/6/64/Illumination.jpg/revision/latest?cb=20120622094058)
-
- * **Block Printing:** Cost: 200 Gold, Researcht time: 55s, Effect: Once researched, it increases the conversion range of Monks and Missionaries by +3.
-
-   ![](http://vignette4.wikia.nocookie.net/ageofempires/images/6/69/Blockprinting.jpg/revision/latest?cb=20120622093707)
-
- * **Theocracy:** Cost: 200 Gold, Researcht time: 75s, Effect: Once researched, only one Monk or Missionary in a group needs to rest after a successful conversion instead of all of them.
-
-   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/2/25/Theocracy.png/revision/latest?cb=20161223172736)
-
-***
-
-* **University:**
-* **Avaliable Units:** Guard Tower, Keep, Fortidied Wall
-
-* **Castle Age:**
- * **Masonry:** Cost: 175 Wood 150 Food, Researcht time: 50s, Effect: Once researched, buildings +10% HP, +1 armor, +1 pierce armor, +3 building armor
-
-   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/c/cb/Masonry.jpg/revision/latest?cb=20120621082524)
-
- * **Murder Holes:** Cost: 200 Food 100 Stone, Researcht time: 60s, Effect: Once researched, removes Towers and Castles minimum range
-
-   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/1/1d/Murderholes.jpg/revision/latest?cb=20120621075334)
-
-
- * **Ballisitics:** Cost: 300 Wood 175 Gold, Researcht time: 60s, Effect: Once researched, improves missile unit's accuracy at moving targets
-
-   ![](http://vignette1.wikia.nocookie.net/ageofempires/images/b/b4/Ballistics.jpg/revision/latest?cb=20120621084532)
-
-
-* **Imperial Age:**
-
- * **Architecture:** Required Research: Masonry Cost: 200 Wood 300 Food, Researcht time: 70s, Effect: Once researched, it strengthens buildings by providing +10% hit points, +1 armor, +1 pierce armor, and +3 building armor.
-
-   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/1/12/Architecture.jpg/revision/latest?cb=20120621115708)
-
-
-***
-
-* **Castle:** 
- * **Avaliable Units:** Conquistador, Longbowman
-
-* **Castle Age:**
-
- * **Yaomen: (Britons)** Cost: 750 Wood 450 Gold, Researcht time: 60s, Effect: Once researched, it increases foot archer range by +1 and Tower attack by +2.
-
-   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/a/a6/CastleAgeUnique.png/revision/latest?cb=20131117122036)
-
- * **Inquisition: (Spanish)** Cost: 100 Food 300 Gold, Researcht time: 40s, Effect: Once researched, it lowers the time their Monks and Missionaries need for a successful conversion. The minimum and maximum times needed for conversion are lowered by about 1 second for units and about 7 seconds for buildings.
-
-   ![](http://vignette3.wikia.nocookie.net/ageofempires/images/a/a6/CastleAgeUnique.png/revision/latest?cb=20131117122036)
-
-* **Imperial Age:**
-
- * **Hoardings** Cost: 400 Wood 400 Food, Researcht time: 75s, Effect: Once researched, it increases the hit points of Castles by 21%, making them even harder to take down, especially when combined with Masonry and Architecture.
-
-   ![](http://vignette4.wikia.nocookie.net/ageofempires/images/6/64/Hoardings.jpg/revision/latest?cb=20120621115549)
-
- * **Sappers** Cost: 200 Gold 400 Food,  Researcht time: 10s, Effect:  Once researched, it grants Villagers +15 attack against buildings. That makes Villagers far more effective when it comes to destroying enemy buildings. 
-
-   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/f/f9/Sappers.jpg/revision/latest?cb=20120703152823)
-
- * **Conscription** Cost: 150 Wood 150 Food, Researcht time: 60s, Effect: Once researched, Barracks, Archery Range, Stable, and Castle units train 33% faster
-
-   ![](http://vignette2.wikia.nocookie.net/ageofempires/images/1/13/Conscription.jpg/revision/latest?cb=20120703141130)
-
-
- * **Spies** Cost: 200 Gold per enemy Villager, Researcht time: 1s, Effect: Once researched, See enemy's Line of Sight
-
-   ![](http://vignette1.wikia.nocookie.net/ageofempires/images/b/bf/Spiestreason.jpg/revision/latest?cb=20120703141842)
-
 
 ***
  
