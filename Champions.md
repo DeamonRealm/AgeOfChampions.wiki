@@ -10,86 +10,110 @@ You only are allowed to have champions as slots for this yoiu have, but you can'
 
 * **Experience:**
 
-Every unit will give to the player 35 of experience if its near. If the champion is not near will spear between all the champions avaliables, and if there's only one champion this will recieve 20 of experience instead of the 35 mentioned before. Once the champion reach a new level, he will restore his HP and the experience bar will set to zero again.
+Every unit will give to the player 50 of experience.
 
- * **Level 1:** to reach this level our champion has to achieve 500 points of xp
- * **Level 2:** to reach this level our champion has to achieve 1000 points of xp
- * **Level 3:** to reach this level our champion has to achieve 1500 points of xp
+ * **Level 1:** to reach this level our champion has to achieve 50 points of xp
+ * **Level 2:** to reach this level our champion has to achieve 150 points of xp
+ * **Level 3:** to reach this level our champion has to achieve 450 points of xp
 
 ***
 
 * **Wizard:**
 
-   ![](https://s17.postimg.org/qptouga0f/Mague.jpg)
 
  * **Unit info**
 
  * **Type:** Monk, Heroe
- * **Age:** Avaliable every age if there's slot for it
+ * **Age:** Avaliable every age 
  * **Trained At:** Town Center
- * **Training Time:** 153s
+ * **Training Time:** 4s
 * **Training Cost:**
- * **Gold:** 300
+ * **Gold:** 60
+ * **Food:** 50
 * **Stats**
- * **Hit Points:** 90 + 5 for each level
+ * **Hit Points:** 120 + 5 for each level
  * **Range:** 9 + 1 for each level
- * **Mele Armor:** 0 + 0.1 for each level
- * **Pierce Armor:** 0 + 0.1 for each level
+ * **Defense:** 1 + 1 for each level
  * **Armor Classes:** Monk
- * **Speed:** 0.7 + 0.1 for each level
- * **Line of Sight:** 11 + 1 for each level
+ * **Speed:** 0.8 + 0.1 for each level
 
 
 * **Ability Branches:**
-  * **Level 1:** increases X hp etc..
-     * **X:** Gain the ability to create a nearby portal. After a few seconds, allies standing near the portal are teleported to the target location. Cooldown is 60 seconds.
-The location of the portal are 10 range away. After 3 seconds, all allies near the portal are teleported to that location, if the Wizard died before he teleported, the teleported is cancelled. 
-     * **Y:** Gain the ability to create an area within 3 range that heals allies for 10% based to allies base healt each second.
-  * **Level 2:**
-     * **X:**The location of the portal is increased by 10 more range. Cooldown is 45 seconds.
+  * **Level 1:** Add a buff to an ally unit.
+     * **Vision up:** Wizard applies one buff to allies units inside a circle, this buff increase the vision range x2
 
-     * **Y:**The heal is increased by 5% more and the radius go up to 4.
+     * **Vitality up:** Wizard applies one buff to allies units inside a circle, this buff increase the maximum life 20%
+  * **Level 2:**
+     * **Heal:**Wizard applies one healing to allies units inside a circle, it heals for 20 hp.
+
+     * **Teleport:** Wizard teletransport units inside one circle to another point choosen by tha player
   * **Level 3:**
-     * **X:**The location of the portal is increased by 10 more range. Cooldown is 30 seconds.
-     * **Y:**The heal is increased by 5% more and the radius go up to 5.
+     * **Revive:**Revive ally units dead inside the circle.
+     * **Thunder:**Thunder strikes inside an area and deals 40hp to enemy units inside of it.
 
 ***
 
 * **Warrior:**
 
-   ![](https://s30.postimg.org/o04t1w7y9/Warrior.jpg)
 
  * **Unit info**
 
  * **Type:** Infantry, Heroe
- * **Age:** Avaliable every age if there's slot for it
+ * **Age:** Avaliable every age 
  * **Trained At:** Town Center
  * **Training Time:** 63s
 * **Training Cost:**
  * **Gold:** 60
- * **Food:** 180
+ * **Food:** 50
 * **Stats**
- * **Hit Points:** 210 + 30 for each level
- * **Attack:** 13 mele + 4 for each level
- * **Attack Bonuses:** +4 vs Standard Building
- * **Rate Of Fire:** 2.03 + 0.5 for each level
- * **Mele Armor:** 1 + 0.3 for each level
- * **Pierce Armor:** 2.1 + 0.25 for each level
+ * **Hit Points:** 120 + 1for each level
+ * **Attack:** 9 mele + 1 for each level
+ * **Rate Of Fire:** 2.03
+ * **defense:** 1 + 1 for each level
  * **Armor Classes:** Infantry 
- * **Speed:** 0.9 + 0.5 for each level
- * **Line of Sight:** 5 - 2 for each level
+ * **Speed:** 0.8 
 
 * **Ability Branches:**
-  * **Level 1:** 
-     * **X:** Gain the ability to increase the damage dealt by an ally within 3 range by 20%.
-     * **Y:** Gain the ability to increase the armor of an ally within 3 range by 20%.
+  * **Level 1:** Add buff to ally unit
+     * **Strenght buff:** Gain the ability to increase the damage dealt by an ally within 3 range by 20%.
+     * **Defense buff:** Gain the ability to increase the armor of an ally within 3 range by 20%.
   * **Level 2:**
-     * **X:** Gain the ability to stun nearby enemies within 2 range from him during 1s. Cooldown is 15 seconds.
-     * **Y:** Gain the ability to rapididly slash his sword, creating a concussive wind that deals 20 damage to surrounding enemies. Cooldown is 10 seconds.
+     * **Stun:** Gain the ability to stun nearby enemies within 2 range from him during 2s. Cooldown is 15 seconds.
+     * **Slash:** Gain the ability to rapididly slash his sword, creating a concussive wind that deals 20 damage to surrounding enemies. Cooldown is 10 seconds.
   * **Level 3:**
-     * **X:** Gain the ability to taunt nearby enemies within 2 range from him during 2s, all the damage dealt it's block by a 50% and he adds for his attack an additional 5% for every 20 damage he suffered while taunting. Cooldown is 15 seconds.
-     * **Y:** Now the warrior has lust bar, when this is full he become a beast, killing every unit attacked by him. He lost this effect in 10 seconds. The warrior keeps loosing lust if he's not in combat, either doing or taking damage.
+     * **Agro:** Gain the ability to taunt nearby enemies within 2 range from him during 12s, all the damage dealt it's block by a 50%.
+     * **One hit:** He one-shot any enemy unit during 12 seconds.
+***
 
+* **Hunter:**
+
+ * **Unit info**
+
+ * **Type:** Archery, Heroe
+ * **Age:** Avaliable every age 
+ * **Trained At:** Town Center
+ * **Training Time:** 4s
+* **Training Cost:**
+ * **Gold:** 60
+ * **Food:** 50
+* **Stats**
+ * **Hit Points:** 120 + 1for each level
+ * **Attack:** 9 distance + 1 for each level
+ * **Rate Of Fire:** 2.03
+ * **defense:** 1 + 1 for each level
+ * **Armor Classes:** Infantry 
+ * **Speed:** 0.8 
+
+* **Ability Branches:**
+  * **Level 1:** Add buff to ally unit
+     * **Rate of fire:** Gain the ability to increase the rate of fire by an ally within 3 range by 20%.
+     * **Vision range:** Gain the ability to increase his own vision range by 20%.
+  * **Level 2:**
+     * **Multi-shoot:** Hits in a cone area enemy units and apply 10 damage.
+     * **Smoke-shoot:** Hits in a little circle area enemy units and apply 20 damage.
+  * **Level 3:**
+     * **Dragon:** Spawn 2 dragons and hits an area for 30 damage.
+     * **Laser:** Shots a laser arrow and hits for 70 to all enemy units situated in a row.
 ***
 
 ## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Technologies-&-Upgrades) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/UI-document)
