@@ -53,4 +53,4 @@ With this buildings he has to start to recolect, explore but that face from the 
 
 Also the other part that will give the game more activity are the champions who can be build arround an strategy/type of army etc. As we explain in the next pages.
 
-## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/General-analysis-of-the-game) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Troops)
+## [Previous](https://github.com/DeamonRealm/AgeOfChampions/wiki/Tutorial) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Troops)
