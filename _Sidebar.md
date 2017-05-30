@@ -2,7 +2,7 @@
 
 * [General analysis of the game](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/General-analysis-of-the-game)
 
-* [Tutorial] (https://github.com/DeamonRealm/AgeOfChampions/wiki/Tutorial)
+* [Tutorial](https://github.com/DeamonRealm/AgeOfChampions/wiki/Tutorial)
 
 * [GDD](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/GDD)
 
