@@ -40,4 +40,4 @@ AoE2: The African Kingdoms (November 5, 2015).
 Aoe2: Rise of Rajas (December 16, 2016).
 
 
-## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Welcom-page) [Next](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/GDD)
+## [Previous](https://github.com/DeamonRealm/Age_of_Empires_II/wiki/Welcom-page) [Next](https://github.com/DeamonRealm/AgeOfChampions/wiki/Tutorial)
